@@ -1,4 +1,4 @@
-// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7 (6 soal).
+// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7 & Part 39 (14 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['profesionalisme'] = {
@@ -181,6 +181,246 @@
             "teks": "Tidak menghadiri rapat maupun proyek karena yakin bawahan bisa menangani keduanya.",
             "bobot": 1,
             "pembahasan": "Pilihan ini adalah pilihan paling tidak tepat karena tidak menghadiri keduanya menunjukkan kurangnya tanggung jawab dan keterlibatan dalam tugas kepemimpinan sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mendapat dua perintah untuk menghadiri rapat yang sama-sama penting dan dijadwalkan pada waktu yang bersamaan. Kedua rapat tersebut berkaitan dengan pekerjaan yang membutuhkan kehadiran Anda. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menghadiri rapat yang paling berkaitan dengan tugas utama Anda saat ini.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menggunakan pertimbangan pekerjaan, namun prioritas ditentukan sendiri, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta rekan mewakili salah satu rapat lalu meminta hasil pembahasannya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena berusaha memastikan kedua rapat tetap terwakili, tetapi keputusan tersebut sebaiknya tetap diketahui atasan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menghubungi atasan untuk menjelaskan situasi dan meminta penentuan prioritas rapat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda menyampaikan benturan tugas kepada atasan dan meminta arahan mengenai prioritas sehingga keputusan tetap sesuai kebutuhan organisasi. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Memilih rapat yang undangannya diterima lebih dahulu agar tidak mengubah rencana.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena waktu penerimaan undangan tidak selalu menunjukkan tingkat kepentingan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membagi waktu untuk menghadiri kedua rapat meskipun hanya sebagian pembahasan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membagi kehadiran dapat menyebabkan Anda tidak mengikuti pembahasan secara utuh pada kedua rapat, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru menjabat sebagai gubernur. Seorang vendor lama yang telah bertahun-tahun bekerja sama dengan pemerintah provinsi menawarkan sejumlah uang agar kontraknya kembali diperpanjang tanpa mengikuti proses seleksi. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menolak tawaran dan meminta seluruh proses kerja sama dilakukan secara terbuka.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah menjaga transparansi dan menolak keuntungan pribadi, tetapi belum melakukan tindak lanjut terhadap indikasi pelanggaran, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menunda pembicaraan dengan vendor sampai evaluasi kontrak sebelumnya selesai dilakukan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya menunda keputusan tanpa menangani perilaku vendor, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta tim pengadaan menilai kembali kinerja vendor sebelum menentukan keputusan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena evaluasi vendor tetap penting, tetapi belum menjawab persoalan utama berupa upaya suap, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menolak tawaran serta melaporkan upaya tersebut melalui mekanisme yang berlaku.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak hanya menolak suap, tetapi juga menindaklanjuti upaya tersebut melalui mekanisme resmi sehingga dapat mencegah pelanggaran serupa. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Menghentikan komunikasi pribadi dengan vendor agar tidak menimbulkan konflik kepentingan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membatasi komunikasi tidak cukup untuk menyelesaikan dugaan pelanggaran yang sudah terjadi, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda seorang mahasiswa aktif dalam organisasi kampus. Menjelang ujian semester, beberapa tugas organisasi juga harus diselesaikan dan mulai mengganggu waktu belajar. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengurangi seluruh kegiatan organisasi hingga seluruh ujian semester selesai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu fokus pada akademik, namun seluruh tanggung jawab organisasi langsung dihentikan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyusun prioritas dan jadwal lalu membagi tugas organisasi secara proporsional.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda menyusun prioritas secara terencana sekaligus tetap menjalankan tanggung jawab organisasi melalui pembagian tugas yang wajar, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta anggota lain mengambil sebagian besar tugas agar Anda fokus belajar.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena terlalu banyak mengalihkan tanggung jawab kepada orang lain, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Tetap menjalankan semua kegiatan dengan mengurangi waktu istirahat sementara.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengorbankan waktu istirahat secara terus-menerus dapat menurunkan kualitas belajar dan pekerjaan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menentukan beberapa kegiatan organisasi yang dapat ditunda setelah masa ujian.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menunjukkan kemampuan menentukan kegiatan yang dapat ditunda, tetapi belum selengkap pengelolaan jadwal dan pembagian tugas, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda sedang menyelesaikan tugas penting yang harus dikirim hari itu. Tiba-tiba keluarga mengabarkan bahwa ayah Anda dalam kondisi kritis setelah mengalami kecelakaan dan sedang dibawa ke rumah sakit. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Segera meninggalkan pekerjaan tanpa memberi informasi karena kondisi keluarga mendesak.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kondisi memang mendesak, tetapi meninggalkan pekerjaan tanpa informasi dapat mengganggu organisasi, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyelesaikan pekerjaan terlebih dahulu agar tanggung jawab profesional tidak terbengkalai.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengabaikan keadaan keluarga yang bersifat kritis demi menyelesaikan pekerjaan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghubungi atasan menjelaskan keadaan lalu mengatur pengalihan tugas sebelum pergi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tetap bertanggung jawab dengan memberi tahu atasan tentang kondisi tersebut dan memastikan pekerjaan dialihkan sebelum meninggalkan tempat kerja, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta rekan menjaga pekerjaan sementara sambil menunggu kabar kondisi ayah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena berusaha menjaga keberlanjutan pekerjaan, tetapi koordinasi sebaiknya tetap dilakukan dengan atasan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengirim pekerjaan yang sudah tersedia lalu segera menuju rumah sakit.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap memperhatikan tugas sebelum pergi, namun pekerjaan mungkin belum benar-benar siap diserahkan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda merupakan petugas medis di posko bencana. Saat menuju tenda medis untuk menangani pasien dalam kondisi darurat, Anda melihat seorang anak menangis karena terpisah dari keluarganya. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menenangkan anak sebentar lalu mengantarnya sendiri mencari keluarganya terlebih dahulu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengutamakan pencarian keluarga dapat menunda penanganan pasien darurat, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta anak tetap berada di tempat kemudian melanjutkan penanganan pasien darurat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meninggalkan anak tanpa memastikan adanya pendamping dapat menimbulkan risiko baru, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengarahkan anak tersebut kepada petugas lain sambil tetap menuju tenda medis.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena Anda tetap memprioritaskan pasien darurat, tetapi belum memastikan anak benar-benar sampai kepada petugas yang akan mendampinginya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menghubungi petugas lain untuk menemani anak lalu memastikan bantuan segera datang.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda memastikan anak mendapat pendamping sekaligus tetap memprioritaskan pasien darurat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membawa anak menuju tenda medis agar tetap berada dalam pengawasan petugas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena anak tetap berada dalam pengawasan, tetapi membawa anak ke area medis dapat mengganggu proses penanganan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah manajer personalia. Hasil evaluasi menunjukkan sebagian anggota tim masih kesulitan menggunakan teknologi baru yang mulai diterapkan perusahaan sehingga produktivitas belum optimal. Tindakan Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menyelenggarakan pelatihan berdasarkan kebutuhan lalu mengevaluasi perkembangan setiap anggota.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena peningkatan kemampuan dilakukan berdasarkan kebutuhan nyata dan dilanjutkan dengan evaluasi sehingga perkembangan setiap anggota dapat diukur. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Membagikan panduan penggunaan teknologi agar anggota dapat mempelajarinya secara mandiri.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan sumber belajar, namun keberhasilannya sangat bergantung pada kemampuan belajar mandiri, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menunjuk anggota yang lebih mahir untuk membantu rekan yang mengalami kesulitan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pendampingan dari rekan yang lebih mahir dapat membantu proses belajar, tetapi hasilnya bisa berbeda-beda tanpa program yang terstruktur, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memberikan target penggunaan teknologi agar seluruh anggota lebih cepat beradaptasi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberikan target tanpa dukungan pengembangan kompetensi yang cukup, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengalihkan pekerjaan berbasis teknologi kepada anggota yang sudah lebih menguasainya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya memindahkan pekerjaan dan tidak meningkatkan kemampuan anggota yang masih tertinggal, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda sedang memeriksa laporan yang akan dipresentasikan kepada pimpinan. Beberapa menit sebelum rapat dimulai, Anda menemukan satu data penting salah input dan dapat memengaruhi kesimpulan laporan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memperbaiki data secara cepat lalu menggunakan hasil terbaru dalam presentasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena segera melakukan perbaikan, tetapi perubahan penting sebaiknya tetap diinformasikan kepada pihak yang menggunakan laporan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Tetap menggunakan laporan karena kesalahan hanya terdapat pada satu bagian.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membiarkan kesalahan yang diketahui dapat memengaruhi kualitas keputusan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menjelaskan adanya kesalahan kepada tim lalu meminta presentasi ditunda sementara.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan keterbukaan terhadap kesalahan, namun penundaan belum tentu diperlukan apabila koreksi dapat dilakukan dengan cepat, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memverifikasi data yang benar lalu menginformasikan koreksi kepada pihak terkait.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda memastikan terlebih dahulu kebenaran data kemudian menyampaikan koreksi kepada pihak terkait sehingga keputusan tidak dibuat berdasarkan informasi yang keliru. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Menyampaikan laporan lebih dahulu lalu memberikan koreksi setelah rapat selesai.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena informasi yang salah tetap berpotensi digunakan selama rapat, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bekerja dalam tim yang memiliki target mingguan. Salah satu rekan beberapa kali terlambat menyerahkan bagiannya sehingga pekerjaan anggota lain ikut tertunda, meskipun hasil kerjanya sebenarnya cukup baik. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membantu menyelesaikan bagian pekerjaannya setiap kali terjadi keterlambatan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena terlalu sering membantu dapat menimbulkan ketergantungan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyampaikan masalah tersebut langsung kepada atasan agar segera ditindaklanjuti.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena melibatkan atasan dapat diperlukan apabila masalah terus berulang, tetapi sebaiknya komunikasi langsung dilakukan terlebih dahulu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengajak berdiskusi mengenai kendala lalu menyepakati cara kerja yang lebih efektif.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda berusaha memahami penyebab keterlambatan sekaligus menyusun solusi yang dapat meningkatkan kinerja ke depan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkannya setiap mendekati tenggat agar pekerjaan selesai sesuai jadwal.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pengingat dapat membantu menjaga ketepatan waktu, tetapi belum menyelesaikan penyebab keterlambatan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyesuaikan jadwal tim agar keterlambatannya tidak terlalu memengaruhi anggota lain.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tim justru menyesuaikan diri dengan keterlambatan tanpa memperbaiki masalah utama, sehingga mendapat skor 1."
           }
         ]
       }
