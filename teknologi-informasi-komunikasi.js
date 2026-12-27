@@ -1,4 +1,4 @@
-// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7 (8 soal).
+// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7 & Part 39 (16 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['teknologi-informasi-komunikasi'] = {
@@ -241,6 +241,246 @@
             "teks": "Mengabaikan masalah data karena merasa tidak relevan.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena mengabaikan masalah data bisa menyebabkan kesalahan besar dalam pengambilan keputusan sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menerima email yang terlihat seperti berasal dari bagian IT dan meminta Anda segera mengganti kata sandi melalui tautan yang disediakan. Namun, alamat pengirim terlihat sedikit berbeda dari alamat resmi kantor. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membuka tautan untuk memastikan apakah halaman tersebut benar milik kantor.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membuka tautan yang belum terverifikasi dapat membahayakan akun dan sistem kantor, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengabaikan email tersebut lalu menghapusnya agar tidak menimbulkan risiko.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menghindari risiko pribadi, namun tidak melakukan verifikasi atau pelaporan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memeriksa keaslian email melalui kanal resmi dan melaporkannya jika mencurigakan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak hanya menghindari tautan mencurigakan, tetapi juga memverifikasi informasi melalui kanal resmi dan melaporkannya apabila terindikasi sebagai phishing, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meneruskan email kepada rekan lain untuk menanyakan apakah mereka menerimanya juga.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena meneruskan email mencurigakan dapat memperluas risiko, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengganti kata sandi melalui situs resmi kantor tanpa menggunakan tautan tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mengganti kata sandi melalui situs resmi merupakan langkah aman, tetapi belum membantu organisasi menangani ancaman yang berpotensi menyasar pegawai lain, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menerima WhatsApp mengatasnamakan tim IT yang meminta verifikasi akun kantor melalui tautan agar akun tidak diblokir. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengonfirmasi melalui kontak resmi IT dan melaporkan pesan mencurigakan tersebut.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memverifikasi melalui jalur resmi sekaligus membantu tim IT menindaklanjuti ancaman, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memblokir nomor pengirim dan menghapus pesan untuk menghindari salah klik.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena melindungi diri, tetapi menghapus informasi yang dapat membantu pemeriksaan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menanyakan kepada rekan apakah mereka juga menerima pesan serupa.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pengalaman rekan belum membuktikan keaslian pesan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membalas pesan untuk meminta penjelasan mengenai alasan pemblokiran akun.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meminta kepastian kepada pengirim yang justru perlu diverifikasi sehingga membuka peluang manipulasi lebih lanjut. Jadi, pilihan ini mendapat skor 1."
+          },
+          {
+            "teks": "Memeriksa pemberitahuan melalui portal resmi kantor dengan mengetik alamatnya sendiri.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memeriksa informasi secara aman, tetapi belum melaporkan pesan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda diminta membuat ringkasan laporan dalam waktu singkat. Rekan menyarankan menggunakan aplikasi AI agar pekerjaan lebih cepat, tetapi laporan tersebut memuat data internal yang tidak boleh disebarluaskan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menggunakan AI dan menghapus nama instansi dari dokumen sebelum diunggah.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menghapus nama instansi belum tentu cukup untuk melindungi data internal, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menggunakan AI hanya pada bagian umum yang tidak memuat informasi sensitif.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membatasi penggunaan AI pada informasi yang tidak sensitif merupakan langkah cukup aman, tetapi tetap perlu memastikan bahwa penggunaannya diperbolehkan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyalin seluruh laporan agar AI dapat menghasilkan ringkasan yang lebih akurat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengunggah seluruh laporan dapat membahayakan kerahasiaan informasi organisasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memeriksa kebijakan penggunaan AI lalu memakainya hanya jika sesuai aturan keamanan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena penggunaan teknologi harus disesuaikan dengan kebijakan organisasi dan tingkat sensitivitas informasi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Tidak menggunakan AI sama sekali dan menyelesaikan seluruh ringkasan secara manual.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena aman dari sisi kerahasiaan, namun belum memanfaatkan teknologi secara optimal, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Tim Anda menyimpan dokumen proyek pada penyimpanan daring bersama. Seorang rekan tidak sengaja menghapus folder penting beberapa jam sebelum dokumen akan digunakan dalam rapat. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta tim membuat ulang dokumen yang hilang agar pekerjaan tetap berjalan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membuat ulang dokumen membutuhkan waktu dan tenaga lebih besar sebelum upaya pemulihan dilakukan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memeriksa fitur pemulihan lalu memastikan versi terbaru dokumen dapat dikembalikan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena fitur pemulihan memungkinkan versi terbaru dokumen dikembalikan dengan cepat sebelum rapat dimulai, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menggunakan dokumen lama yang tersimpan di perangkat pribadi sebagai pengganti.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena dokumen lama dapat digunakan sebagai alternatif sementara, namun berisiko tidak memuat pembaruan terbaru, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menghubungi bagian IT dan menunggu mereka memulihkan seluruh dokumen tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena bagian IT berkompeten memulihkan dokumen, tetapi hanya menunggu berisiko membuat dokumen belum tersedia saat rapat, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menegur rekan yang menghapus folder agar lebih berhati-hati menggunakan penyimpanan bersama.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya menegur rekan tanpa membantu menyelesaikan kehilangan dokumen yang sedang mendesak, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda sedang mempresentasikan hasil kerja kepada pimpinan melalui pertemuan daring. Tiba-tiba koneksi internet kantor terputus, sedangkan bagian terpenting presentasi belum disampaikan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menunggu koneksi kembali normal karena presentasi akan lebih baik jika dilanjutkan seperti semula.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya menunggu tanpa upaya mengatasi kendala, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghubungi peserta melalui pesan dan meminta rapat dijadwalkan ulang.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menjadwalkan ulang terlalu cepat dilakukan sebelum mencoba solusi alternatif, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menggunakan koneksi cadangan lalu melanjutkan presentasi yang telah disiapkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda telah memiliki alternatif koneksi dan dapat melanjutkan kegiatan dengan gangguan minimal, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengirimkan materi presentasi kepada peserta agar tetap dapat dipelajari sementara.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memastikan informasi tetap dapat diterima peserta, tetapi interaksi presentasi belum dapat dilanjutkan secara penuh, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekan melanjutkan presentasi menggunakan perangkat dan koneksinya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pekerjaan dapat diteruskan, namun bergantung pada kesiapan rekan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Setiap minggu Anda harus memasukkan ratusan data yang formatnya sama ke dalam laporan. Anda mengetahui bahwa sebagian proses tersebut sebenarnya dapat diotomatisasi menggunakan fitur pada aplikasi yang tersedia di kantor. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mencoba otomatisasi pada sebagian data lalu membandingkan hasilnya sebelum diterapkan penuh.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda melakukan pengujian terlebih dahulu sebelum menerapkan otomatisasi secara luas sehingga manfaat teknologi dapat diperoleh tanpa mengabaikan ketepatan hasil. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengusulkan penggunaan otomatisasi kepada atasan sebelum mencoba fitur tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menunjukkan inisiatif dan tetap memperhatikan kewenangan, tetapi belum memberikan bukti bahwa solusi tersebut efektif, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Tetap mengerjakan secara manual agar tidak terjadi kesalahan akibat penggunaan fitur baru.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena terlalu mempertahankan cara manual meskipun tersedia solusi yang lebih efisien, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta rekan yang mahir teknologi mengerjakan bagian tersebut setiap minggu.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya memindahkan pekerjaan kepada orang lain tanpa meningkatkan kemampuan atau proses kerja, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mempelajari fitur otomatisasi dan menggunakannya hanya ketika jumlah data sangat banyak.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena sudah memanfaatkan teknologi, namun penggunaannya belum konsisten, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam grup kerja beredar tangkapan layar yang menyebutkan adanya perubahan jadwal penting dari pimpinan. Beberapa rekan langsung menyebarkannya ke grup lain, tetapi Anda belum menemukan pengumuman resmi mengenai perubahan tersebut. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan rekan untuk menunggu informasi resmi sebelum menyebarkan kabar tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah penyebaran lebih lanjut, tetapi belum memastikan kebenaran informasi tersebut, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menghapus tangkapan layar dari perangkat agar tidak ikut menyebarkan informasi yang salah.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya mencegah diri sendiri menyebarkan informasi tanpa membantu meluruskan keadaan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menghubungi sumber resmi untuk memverifikasi lalu menyampaikan hasilnya kepada grup.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda melakukan verifikasi kepada sumber yang berwenang kemudian menyampaikan informasi yang benar kepada anggota grup sehingga dapat menghentikan penyebaran informasi yang belum pasti. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Menanyakan kepada rekan yang pertama kali mengirim informasi mengenai sumbernya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mencari sumber awal merupakan langkah yang berguna, namun sumber pertama belum tentu merupakan pihak yang berwenang, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meneruskan informasi dengan catatan bahwa kebenarannya masih perlu dikonfirmasi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena informasi yang belum terverifikasi tetap dapat menyebar meskipun disertai catatan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru diterima bekerja di sebuah perusahaan yang mewajibkan pegawai menggunakan perangkat pribadi sesuai spesifikasi tertentu. Setelah mulai bekerja, Anda mengetahui perangkat yang dimiliki tidak mendukung beberapa aplikasi utama yang dibutuhkan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menggunakan aplikasi alternatif agar pekerjaan tetap dapat dilakukan sementara.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pekerjaan tetap dapat dilakukan, namun aplikasi alternatif belum tentu mendukung seluruh kebutuhan kerja, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminjam perangkat rekan sampai perangkat Anda dapat digunakan kembali.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya menjadi solusi sementara dan dapat mengganggu pekerjaan rekan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Berkonsultasi dengan perusahaan mengenai solusi yang tersedia, lalu menyiapkan perangkat yang sesuai spesifikasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena berkonsultasi lebih dahulu memastikan kebutuhan dan kemungkinan solusi dari perusahaan sebelum mengeluarkan biaya, sedangkan kesiapan menyediakan perangkat yang sesuai menunjukkan tanggung jawab, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mencoba meningkatkan spesifikasi perangkat agar mampu menjalankan aplikasi kerja.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena meningkatkan spesifikasi perangkat merupakan solusi yang cukup efektif, tetapi keberhasilannya bergantung pada kemampuan perangkat lama untuk ditingkatkan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menunda pekerjaan sampai tersedia perangkat yang dapat digunakan untuk bekerja.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menunda pekerjaan tanpa mencari solusi menunjukkan kemampuan adaptasi teknologi yang kurang baik, sehingga mendapat skor 1."
           }
         ]
       }
