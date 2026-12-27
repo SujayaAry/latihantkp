@@ -1,4 +1,4 @@
-// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7 (8 soal).
+// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7 & Part 39 (17 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['anti-radikalisme'] = {
@@ -241,6 +241,276 @@
             "teks": "Menjelaskan ketentuan hukum dan ancaman sanksi secara rinci agar masyarakat mengetahui konsekuensi dari tindakan radikalisme.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena hanya menekankan aturan dan sanksi hukum tanpa membangun kesadaran tentang pentingnya toleransi dan pencegahan radikalisme sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengikuti demonstrasi damai untuk menyampaikan kritik terhadap suatu kebijakan pemerintah. Di tengah aksi, beberapa orang mulai mengajak peserta merusak fasilitas umum dan melawan petugas agar tuntutan lebih diperhatikan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menjauh dari kelompok tersebut sambil tetap mengikuti aksi yang berlangsung tertib.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menjaga diri agar tidak terlibat, namun belum berkontribusi menghentikan provokasi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan peserta di sekitar agar tidak mengikuti ajakan melakukan kekerasan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah peserta lain mengikuti ajakan kekerasan, tetapi belum melibatkan pihak yang dapat melakukan penanganan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mendokumentasikan ajakan tersebut kemudian menyebarkannya agar masyarakat lebih waspada.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena dokumentasi dapat berguna, tetapi menyebarkannya sendiri berisiko memperluas provokasi tanpa konteks, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menolak ajakan provokatif dan melaporkannya kepada koordinator atau petugas yang berwenang.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tetap menghormati hak menyampaikan pendapat, tetapi secara tegas menolak provokasi dan melibatkan pihak yang memiliki kewenangan untuk mencegah tindakan berkembang lebih jauh, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meninggalkan seluruh kegiatan demonstrasi agar tidak ikut terlibat dalam kericuhan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya menghindari situasi tanpa membantu mencegah potensi kekerasan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Pemerintah mengeluarkan kebijakan yang menimbulkan pro dan kontra. Dalam grup komunitas, seorang anggota mulai menyatakan bahwa kekerasan merupakan satu-satunya cara agar pemerintah membatalkan kebijakan tersebut. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengajak anggota membahas kebijakan berdasarkan data dan menggunakan jalur aspirasi yang sah.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mengarahkan perbedaan pendapat kepada diskusi berbasis fakta sekaligus jalur penyampaian aspirasi yang sah sehingga kritik tetap dapat dilakukan tanpa mendorong tindakan ekstrem. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkan bahwa kritik dapat disampaikan tanpa melakukan tindakan yang merugikan pihak lain.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena secara jelas menolak kekerasan, tetapi belum memberikan alternatif penyampaian aspirasi yang lengkap, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menghentikan sementara pembahasan kebijakan agar perdebatan dalam grup tidak semakin panas.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya meredam perdebatan sementara, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengabaikan pernyataan tersebut karena setiap anggota memiliki kebebasan menyampaikan pendapat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena kebebasan berpendapat tidak berarti membiarkan ajakan melakukan kekerasan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menyarankan anggota menyampaikan ketidakpuasan melalui forum resmi yang telah tersedia.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menawarkan jalur resmi, namun belum menyentuh pola pikir yang membenarkan kekerasan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengetahui suatu kelompok di luar kampus mulai mendekati mahasiswa baru melalui kegiatan diskusi tertutup. Beberapa senior menyampaikan bahwa kelompok tersebut sering menyebarkan pandangan intoleran dan mengajak anggotanya menolak aturan negara. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengajak mahasiswa baru mengikuti lebih banyak kegiatan kampus yang bersifat positif.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan lingkungan pergaulan yang positif, namun belum menyelesaikan dugaan perekrutan yang sedang berlangsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyampaikan informasi tersebut kepada pihak kampus agar dapat diverifikasi dan ditindaklanjuti.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena informasi disampaikan kepada pihak kampus agar dapat diverifikasi dan ditindaklanjuti sesuai prosedur. Langkah ini bertanggung jawab, tepat sasaran, dan mencegah perekrutan berkembang lebih luas. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkan mahasiswa baru agar berhati-hati terhadap kelompok yang belum mereka kenal.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan pencegahan langsung kepada mahasiswa baru, tetapi belum melibatkan pihak kampus untuk menangani kelompok tersebut, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengadakan diskusi mengenai pentingnya sikap kritis terhadap berbagai ideologi yang berkembang.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena diskusi mengenai sikap kritis bermanfaat, tetapi masih bersifat umum, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengikuti kegiatan kelompok tersebut untuk mengetahui secara langsung aktivitas mereka.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena melakukan penyelidikan sendiri memiliki keterbatasan dan dapat menimbulkan risiko tanpa penanganan pihak berwenang, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Seorang rekan sering terlihat membaca buku yang membahas gerakan radikal dan konflik ideologi. Beberapa teman langsung mencurigainya telah terpengaruh paham radikal, padahal belum ada perilaku lain yang menunjukkan hal tersebut. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengajak rekan berdiskusi secara terbuka untuk memahami alasan dan konteks bacaannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena membaca buku tentang ideologi radikal tidak otomatis berarti menganut paham tersebut, sehingga dialog terbuka untuk memahami konteksnya tanpa menghakimi adalah langkah yang tepat. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkan teman lain agar tidak memberi label hanya berdasarkan jenis buku yang dibaca.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah stigma yang tidak adil, tetapi belum memperoleh informasi langsung dari orang yang bersangkutan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memantau perubahan perilakunya sebelum menentukan apakah perlu melakukan tindakan lebih lanjut.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap berhati-hati, namun pendekatannya masih pasif, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyarankannya memilih bacaan lain agar tidak menimbulkan kecurigaan dari lingkungan sekitar.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membatasi bahan bacaan bukan cara yang tepat untuk menilai atau mencegah radikalisme, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menyampaikan kekhawatiran kepada orang terdekatnya agar mereka ikut memperhatikan perilakunya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena melibatkan pihak lain sebelum ada indikasi kuat dapat menimbulkan prasangka, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Sebuah video rekayasa AI yang seolah-olah memperlihatkan tokoh agama menghina agama lain beredar di desa Anda. Akibatnya, dua kelompok warga saling menuduh dan enggan mengikuti kegiatan bersama. Sebagai tokoh masyarakat, sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempertemukan kedua kelompok untuk meluruskan informasi dan menyepakati langkah menjaga kerukunan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mempertemukan kedua kelompok memungkinkan kesalahpahaman diluruskan secara langsung sekaligus menghasilkan kesepakatan untuk memperbaiki hubungan warga, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengajak warga menghentikan pembahasan video tersebut sampai suasana desa kembali kondusif.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menghentikan pembahasan dapat meredam ketegangan untuk sementara, tetapi informasi palsu belum diluruskan dan hubungan kedua kelompok belum diperbaiki, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta tokoh kedua kelompok menjelaskan kepalsuan video dan mengingatkan pendukungnya menjaga kerukunan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan tokoh dari masing-masing kelompok dapat membantu meredakan ketegangan, tetapi komunikasi masih dilakukan secara terpisah sehingga belum membangun kesepakatan bersama. Jadi, pilihan ini mendapat skor 4."
+          },
+          {
+            "teks": "Memusatkan kegiatan desa pada warga yang bersedia berpartisipasi agar agenda tetap berjalan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya melanjutkan kegiatan dengan sebagian warga tanpa menyelesaikan konflik dapat membuat hubungan kedua kelompok semakin jauh, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengadakan kegiatan bersama untuk membangun kembali interaksi warga dari kedua kelompok.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kegiatan bersama dapat mempererat hubungan, tetapi konflik sulit diselesaikan jika kesalahpahaman mengenai video belum diluruskan, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam grup pesan warga, seseorang membagikan video yang menuduh kelompok tertentu sebagai musuh masyarakat dan mengajak warga tidak berinteraksi dengan mereka. Beberapa anggota mulai meneruskan video tersebut ke grup lain. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan anggota agar tidak meneruskan konten sebelum mengetahui kebenaran informasinya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena secara langsung menekan penyebaran informasi yang belum terverifikasi, tetapi belum menangani konten yang sudah telanjur berada dalam grup, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta pengelola grup menghapus video lalu mengajak anggota tetap menjaga hubungan antarkelompok.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena penyebaran konten dihentikan sekaligus diikuti upaya menjaga hubungan sosial di antara warga, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengirimkan informasi pembanding agar anggota dapat mempertimbangkan sudut pandang yang berbeda.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan sudut pandang lain dapat membantu, tetapi konten provokatif masih tetap beredar, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Keluar sementara dari grup karena pembahasan tersebut mulai menimbulkan ketegangan antaranggota.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menghindari pembahasan tidak membantu mencegah dampaknya terhadap warga lain, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghubungi pengirim secara pribadi untuk menanyakan sumber informasi yang digunakannya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya mencari sumber tanpa langsung menghentikan penyebaran, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Sebuah organisasi menyalurkan bantuan dengan syarat mengikuti kegiatannya serta mengajak penerima menjauhi warga yang berbeda pandangan. Sebagai ketua lingkungan, sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membatasi kegiatan organisasi sampai tujuan dan mekanisme kegiatannya dapat diperiksa.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menunjukkan kehati-hatian dan menghentikan sementara kegiatan sampai dilakukan pemeriksaan, tetapi belum melibatkan pihak terkait, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkan organisasi agar bantuan diberikan tanpa membedakan latar belakang masyarakat.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menegaskan prinsip pelayanan tanpa diskriminasi, namun belum cukup menghadapi pola penyebaran yang sudah berlangsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menghentikan kerja sama dan melaporkan indikasi penyebaran intoleransi kepada pihak terkait.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena kegiatan yang diskriminatif tidak hanya dihentikan, tetapi indikasinya juga disampaikan kepada pihak yang memiliki kewenangan untuk melakukan penanganan lebih lanjut, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengizinkan kegiatan sosial berlangsung selama warga tidak diwajibkan menjadi anggota.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tetap membiarkan kegiatan meskipun sudah terdapat unsur diskriminasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meminta tokoh masyarakat mendampingi kegiatan agar isi penyampaiannya dapat diawasi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pengawasan dapat mengurangi risiko, tetapi tidak menyelesaikan persoalan utama, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Seorang rekan mulai mengajak beberapa pegawai membentuk kelompok tertutup. Dalam pertemuannya, ia sering menyampaikan bahwa hanya anggota kelompoknya yang pantas dipercaya dan pegawai yang berbeda pandangan sebaiknya tidak dilibatkan dalam pekerjaan penting. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menolak mengikuti kelompok dan tetap bekerja profesional dengan seluruh rekan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan sikap pribadi yang tepat, namun belum menangani pengaruh kelompok terhadap lingkungan kerja, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan anggota bahwa perbedaan pandangan tidak boleh memengaruhi kerja sama profesional.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena secara langsung mengingatkan pentingnya profesionalisme dan sikap inklusif, tetapi belum menjamin perilaku tersebut berhenti, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengajak rekan lain menghindari kelompok tersebut agar pengaruhnya tidak semakin luas.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengajak orang lain menjauhi kelompok dapat menciptakan pengelompokan baru, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyampaikan kondisi tersebut kepada atasan atau unit terkait untuk ditangani secara objektif.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena pola diskriminatif yang mulai memengaruhi hubungan kerja disampaikan kepada pihak yang memiliki kewenangan agar dapat ditangani secara objektif dan sesuai prosedur, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membatasi komunikasi dengan anggota kelompok agar tidak ikut terseret dalam permasalahan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya menjaga diri sendiri tanpa membantu menyelesaikan permasalahan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Seorang siswa mulai membenarkan kekerasan terhadap kelompok berbeda setelah mengikuti komunitas daring. Sebagai guru, sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memberikan pemahaman tentang toleransi melalui pembahasan di kelas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan edukasi, tetapi belum menyasar kebutuhan siswa secara khusus, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Berkoordinasi dengan guru BK dan orang tua untuk pendampingan siswa.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan sekolah dan keluarga dalam pendampingan yang berkelanjutan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyarankan siswa mengurangi aktivitas daring dan mengikuti kegiatan sekolah.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengalihkan aktivitas belum cukup untuk meluruskan pembenaran kekerasan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengajak siswa berdialog secara pribadi untuk meluruskan pandangannya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menangani pandangan siswa secara langsung, tetapi belum melibatkan dukungan pihak lain, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengamati perkembangan sikap siswa sebelum menentukan langkah pembinaan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menunda pembinaan meskipun tanda yang perlu ditangani sudah muncul, sehingga mendapat skor 1."
           }
         ]
       }
