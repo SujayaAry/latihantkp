@@ -1,4 +1,4 @@
-// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7 (9 soal).
+// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7 & Part 39 (14 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['jejaring-kerja'] = {
@@ -271,6 +271,156 @@
             "teks": "Mengandalkan donasi dan bantuan dari luar desa agar acara berjalan lebih lancar.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena terlalu mengandalkan bantuan luar tanpa memanfaatkan potensi dan keterlibatan warga desa sendiri sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bekerja dalam proyek lintas divisi. Salah satu anggota tim yang baru bergabung sering terlambat menyelesaikan bagiannya karena belum memahami alur kerja. Kondisi ini mulai memengaruhi target tim. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membantu memahami alur kerja lalu menyusun cara koordinasi agar tugas berikutnya lebih lancar.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak hanya membantu menyelesaikan kesulitan saat ini, tetapi juga memperbaiki pola koordinasi agar rekan dapat bekerja lebih mandiri, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkannya mengenai tenggat agar lebih disiplin dalam menyelesaikan tanggung jawab.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengingatkan tenggat dapat meningkatkan kedisiplinan, namun belum menyentuh penyebab kesulitan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membantu mengerjakan sebagian tugasnya agar target proyek tidak mengalami keterlambatan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membantu pekerjaan memang menjaga target, tetapi dapat menimbulkan ketergantungan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengajak anggota lain berbagi pengalaman agar ia lebih cepat memahami pola kerja tim.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan anggota lain dapat mempercepat proses adaptasi, tetapi belum membangun cara koordinasi yang jelas dan efektif, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyampaikan kendala tersebut kepada ketua tim agar pembagian tugas dapat disesuaikan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena terlalu cepat menyerahkan masalah kepada ketua tim sebelum mencoba membangun solusi bersama, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ditempatkan dalam satu tim dengan pegawai senior yang sangat berpengalaman, tetapi ia cenderung tertutup dan jarang berbagi informasi. Padahal, beberapa pengetahuan yang dimilikinya penting untuk kelancaran pekerjaan tim. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempelajari pekerjaannya secara mandiri agar tidak terlalu bergantung pada pegawai senior.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menunjukkan kemandirian, tetapi tidak membantu membangun jejaring kerja, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menanyakan informasi hanya ketika benar-benar dibutuhkan untuk menyelesaikan pekerjaan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap menjaga komunikasi, namun masih bersifat terbatas, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta ketua tim mendorong pegawai senior agar lebih terbuka kepada anggota lain.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena langsung melibatkan ketua tim sebelum mencoba membangun hubungan secara personal dan profesional, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membangun komunikasi secara bertahap lalu mengajak berbagi pengalaman dalam konteks pekerjaan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena pendekatan yang bertahap dan berorientasi pada pekerjaan memungkinkan hubungan terbentuk secara alami tanpa paksaan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengajak anggota lain mendekatinya bersama agar komunikasi dalam tim lebih terbuka.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan anggota lain dapat membantu membuka komunikasi, tetapi pendekatan kelompok bisa membuat pegawai senior merasa kurang nyaman, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Pimpinan meminta Anda mencari mitra eksternal untuk proyek perusahaan tahun depan. Beberapa calon mitra menawarkan keunggulan berbeda dan belum pernah bekerja sama dengan perusahaan Anda sebelumnya. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memilih mitra yang paling terkenal agar kerja sama lebih mudah mendapat kepercayaan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena popularitas belum tentu menunjukkan kecocokan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menghubungi beberapa mitra lalu menilai penawaran yang paling menguntungkan perusahaan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membandingkan beberapa penawaran merupakan langkah objektif, tetapi masih berfokus pada keuntungan dan belum menilai kualitas hubungan kerja, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekomendasi dari rekan yang pernah bekerja dengan calon mitra tersebut.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena rekomendasi dapat menjadi bahan pertimbangan, namun keputusan sebaiknya tidak bergantung pada pengalaman pihak lain, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menentukan mitra berdasarkan kesesuaian kebutuhan lalu membangun komunikasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak hanya mempertimbangkan kesesuaian mitra, tetapi juga membangun komunikasi kerja yang jelas sejak awal sehingga hubungan dapat berkembang secara profesional. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengundang seluruh calon mitra untuk mengenalkan kemampuan mereka sebelum dipilih.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengundang seluruh calon mitra tanpa penyaringan awal dapat kurang efisien, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam rapat proyek, dua anggota tim berbeda pendapat mengenai cara menyelesaikan pekerjaan. Perdebatan mulai memengaruhi komunikasi mereka dan anggota lain menjadi enggan terlibat. Anda merupakan salah satu anggota tim. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membiarkan keduanya menyelesaikan perbedaan karena mereka paling memahami masalah tersebut.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membiarkan konflik berlarut dapat merusak hubungan kerja tim, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mendukung pendapat yang paling realistis agar tim dapat segera mengambil keputusan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berpihak pada salah satu pendapat dapat memperbesar ketegangan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengajak anggota lain memberikan pendapat untuk menentukan pilihan yang paling banyak didukung.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan anggota lain memperluas sudut pandang dan mendorong tim mengambil keputusan, tetapi pilihan terbanyak belum tentu menyelesaikan perbedaan kedua pihak, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyarankan keduanya menunda pembahasan sampai suasana lebih tenang.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunda pembahasan dapat meredakan ketegangan, tetapi masalahnya belum diselesaikan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengajak keduanya membahas tujuan bersama dan mencari titik temu yang dapat diterima tim.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda mengarahkan pembahasan kembali pada tujuan bersama dan membantu kedua pihak mencari titik temu sehingga komunikasi dapat pulih dan pekerjaan tetap berjalan. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menyadari pekerjaan divisi Anda sering terlambat karena informasi dari divisi lain baru diterima menjelang tenggat. Hubungan antardivisi sebenarnya baik, tetapi koordinasi belum terstruktur. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta atasan menetapkan aturan koordinasi baru agar seluruh divisi bekerja lebih disiplin.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena langsung meminta aturan dari atasan tanpa mencoba membangun koordinasi terlebih dahulu, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengingatkan divisi lain setiap mendekati tenggat agar informasi segera dikirimkan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pengingat dapat membantu, namun masih bersifat reaktif, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membuat grup komunikasi bersama untuk mempermudah pertukaran informasi antardivisi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyediakan sarana komunikasi bersama dapat mempercepat pertukaran informasi, tetapi belum tentu menjamin koordinasi berjalan teratur, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyampaikan kendala tersebut dalam rapat agar setiap divisi memahami dampaknya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya menyampaikan masalah tanpa menawarkan mekanisme hubungan kerja yang lebih efektif, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menginisiasi pola koordinasi rutin dengan penanggung jawab tiap divisi agar informasi mengalir lebih teratur.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak hanya memperbaiki komunikasi sesaat, tetapi membangun pola koordinasi rutin dengan pihak yang bertanggung jawab sehingga arus informasi menjadi lebih konsisten. Jadi, pilihan ini mendapat skor 5."
           }
         ]
       }
