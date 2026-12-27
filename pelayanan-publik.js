@@ -1,4 +1,4 @@
-// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7 (8 soal).
+// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7 & Part 39 (16 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['pelayanan-publik'] = {
@@ -241,6 +241,246 @@
             "teks": "Meminta maaf kepada pasien dan menyarankan untuk mencari informasi langsung ke pihak asuransi atau instansi terkait.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena meminta pasien mencari informasi ke pihak lain menunjukkan kurangnya tanggung jawab dalam memberikan pelayanan sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Digitalisasi layanan publik masih menyulitkan sebagian lansia, seperti disoroti Ombudsman RI. Saat bertugas, Anda menemui lansia yang kesulitan mendaftar melalui aplikasi, sehingga Anda akan ...",
+        "opsi": [
+          {
+            "teks": "Menjelaskan tahapan pendaftaran secara perlahan agar mudah dipahami.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena penjelasan yang perlahan membantu pemahaman, tetapi belum disertai pendampingan saat warga mempraktikkannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mencontohkan penggunaan aplikasi lalu meminta warga mencoba kembali.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberi contoh lalu meminta warga mencoba kembali dapat melatih kemandirian, tetapi belum menjamin pendaftaran selesai jika ia masih kesulitan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memberikan panduan bergambar agar warga dapat mengikuti langkah pendaftaran.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena panduan bergambar dapat membantu, tetapi lansia masih harus memahami dan menjalankan sendiri langkah-langkahnya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankan warga kembali bersama keluarga yang dapat membantu pendaftaran.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyarankan warga datang kembali bersama keluarga menunda pelayanan dan mengalihkan tanggung jawab petugas kepada pihak lain, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mendampingi proses pendaftaran hingga selesai sambil menjelaskan setiap tahapnya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda membantu lansia sampai pendaftarannya benar-benar selesai sekaligus menjelaskan setiap tahapnya, sehingga kebutuhannya terpenuhi dan ia semakin memahami aplikasi. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di bagian pendaftaran siswa baru. Seorang bapak tua kesulitan mengunggah dokumen menjelang batas akhir pendaftaran, sementara antrean pelayanan masih cukup panjang. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memintanya menunggu hingga antrean berkurang lalu membantu proses pendaftaran.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap memberikan bantuan, tetapi penyelesaian ditunda hingga antrean berkurang, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan kembali panduan agar ia dapat mencoba menyelesaikannya sendiri.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya memberikan penjelasan dan masih membebankan penyelesaian kepada pengguna layanan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memeriksa kendala lalu membantu sesuai prosedur tanpa mengabaikan antrean lain.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda terlebih dahulu memeriksa masalah kemudian memberikan bantuan secara langsung dengan tetap menjaga ketertiban pelayanan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengarahkannya kepada petugas lain yang lebih memahami sistem pendaftaran.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mengarahkan kepada petugas yang lebih kompeten dapat mempercepat penyelesaian, tetapi Anda belum terlibat langsung dalam memastikan masalah selesai, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mencatat kendalanya agar dapat ditindaklanjuti setelah pelayanan selesai.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya mencatat kendala tanpa memberikan penyelesaian langsung terhadap kebutuhan yang mendesak, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bekerja di bagian administrasi kampus. Menjelang batas akhir pendaftaran wisuda, seorang mahasiswa tidak dapat mendaftar karena terdapat kesalahan pencatatan nilai yang berasal dari administrasi kampus. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memintanya menunggu hingga proses koreksi data selesai dilakukan bagian terkait.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya meminta mahasiswa menunggu meskipun kesalahan berasal dari kampus, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memverifikasi kesalahan lalu berkoordinasi agar data segera diperbaiki.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda memverifikasi kesalahan kemudian berkoordinasi dengan pihak terkait untuk memastikan data segera diperbaiki sehingga hak mahasiswa tetap terlindungi. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Memberikan surat keterangan sementara agar proses wisuda tetap dapat berjalan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena solusi sementara dapat membantu mahasiswa, tetapi surat tersebut belum tentu sesuai kewenangan Anda atau diterima dalam pendaftaran wisuda, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan penyebab kesalahan dan tahapan koreksi yang sedang dilakukan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan informasi yang transparan tentang penyebab dan tahapan koreksi membantu mahasiswa memahami prosesnya, tetapi belum memastikan perbaikan selesai sebelum batas waktu, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta bagian akademik mempercepat perbaikan karena batas waktu semakin dekat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya meminta percepatan tanpa menunjukkan proses verifikasi dan tanggung jawab terhadap penyelesaian masalah, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di loket rumah sakit. Seorang pasien mengeluh karena beberapa orang yang datang setelahnya dilayani lebih dahulu. Setelah diperiksa, beberapa pasien tersebut memang termasuk kategori prioritas medis. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menjelaskan adanya pasien prioritas lalu meminta pasien tetap menunggu.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan informasi yang benar, namun belum melakukan pemeriksaan terhadap antrean, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memintanya memahami bahwa pelayanan prioritas diperlukan dalam kondisi tertentu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya meminta pasien memahami aturan tanpa memberikan kepastian terhadap keluhannya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengecek posisi antrean lalu menjelaskan aturan prioritas yang berlaku.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah melakukan pengecekan dan memberikan penjelasan mengenai prioritas, tetapi belum menegaskan kepastian pelayanan pasien, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memeriksa antrean kemudian menjelaskan alasannya dan memastikan hak pasien tetap terpenuhi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda terlebih dahulu memastikan kondisi antrean, memberikan penjelasan yang jelas, dan tetap memastikan pasien memperoleh hak pelayanan sebagaimana mestinya, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menghubungi petugas medis untuk menanyakan perkiraan waktu pelayanan pasien.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya mencari informasi waktu pelayanan tanpa menyelesaikan pertanyaan utama mengenai urutan antrean, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah gubernur di wilayah yang selalu mengalami banjir saat musim hujan. Bantuan rutin telah diberikan setiap tahun, tetapi masyarakat mengeluhkan masalah yang sama terus berulang. Tindakan Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menyusun penanganan terpadu melalui pemetaan risiko, perbaikan infrastruktur, dan mitigasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena penanganan dilakukan secara terpadu melalui pemetaan risiko, perbaikan infrastruktur, dan mitigasi sehingga menyentuh penyebab sekaligus kesiapan menghadapi banjir. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Menambah bantuan darurat agar kebutuhan masyarakat lebih cepat terpenuhi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena bantuan darurat hanya menangani dampak setelah banjir terjadi, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memperbesar anggaran normalisasi sungai dan perbaikan drainase wilayah rawan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena perbaikan sungai dan drainase merupakan tindakan konkret, tetapi masih berfokus pada aspek infrastruktur, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Membentuk tim lintas daerah untuk memperkuat koordinasi penanganan banjir.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena koordinasi antardaerah penting, tetapi belum menjadi solusi langsung terhadap akar permasalahan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meningkatkan sosialisasi kepada warga mengenai kesiapsiagaan menghadapi banjir.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena edukasi masyarakat penting, tetapi tidak cukup apabila persoalan utama membutuhkan intervensi kebijakan dan infrastruktur pemerintah, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Sebagai ketua RT, Anda menerima keluhan mengenai sampah yang sering menumpuk. Petugas pengangkut beberapa kali terlambat, tetapi sebagian warga juga sering membuang sampah di luar jadwal. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan petugas dan warga agar sama-sama menaati jadwal yang berlaku.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengingatkan kedua pihak merupakan tindakan adil, tetapi masih bersifat umum, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengadakan pertemuan untuk menyepakati aturan pengelolaan sampah bersama.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena musyawarah dapat menghasilkan kesepakatan bersama, tetapi belum secara tegas dimulai dengan identifikasi penyebab, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengidentifikasi penyebab lalu menyusun jadwal dan mekanisme evaluasi bersama.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda terlebih dahulu mencari penyebab kemudian menyusun solusi, pembagian tanggung jawab, serta mekanisme evaluasi sehingga masalah dapat diselesaikan secara berkelanjutan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Menambah tempat penampungan sementara agar sampah tidak berserakan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya mengurangi dampak penumpukan tanpa menyelesaikan penyebabnya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menunjuk warga untuk melaporkan jika pengangkutan kembali mengalami keterlambatan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena pemantauan hanya menghasilkan laporan dan belum memberikan solusi terhadap masalah pengangkutan maupun kedisiplinan warga, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda melayani perizinan usaha. Seorang pelaku UMKM telah dua kali salah mengisi formulir digital karena tidak memahami beberapa istilah dan mulai berniat menggunakan jasa perantara berbayar. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Memberikan contoh pengisian lalu memintanya mencoba kembali secara mandiri.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan contoh yang dapat membantu, tetapi pemohon masih harus menyelesaikannya sendiri, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan bagian yang salah agar pemohon memahami cara pengisiannya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan edukasi tentang bagian yang salah membantu pemohon, tetapi belum disertai pendampingan sampai perbaikan selesai, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengarahkannya menggunakan fasilitas bantuan daring yang tersedia.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya mengalihkan pemohon ke fasilitas lain, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankannya meminta bantuan kerabat yang lebih memahami layanan digital.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tanggung jawab pelayanan justru dialihkan kepada pihak di luar penyelenggara layanan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mendampingi perbaikan data sambil menjelaskan cara pengisian yang benar.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda membantu menyelesaikan kesalahan yang terjadi sekaligus memberikan pemahaman agar pemohon dapat melakukan proses berikutnya secara mandiri, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di pusat pengaduan transportasi umum. Banyak penumpang mengeluhkan keterlambatan bus pada satu rute, sementara penyebabnya belum diketahui secara pasti. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meneruskan keluhan kepada operator agar kedisiplinan pengemudi segera dievaluasi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena langsung mengarahkan evaluasi kepada pengemudi, padahal penyebab belum diketahui, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengumpulkan data keterlambatan lalu berkoordinasi menentukan perbaikan layanan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena Anda tidak langsung menentukan penyebab, tetapi mengumpulkan data terlebih dahulu kemudian berkoordinasi untuk menentukan perbaikan yang paling sesuai, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menginformasikan perkiraan keterlambatan agar penumpang dapat menyesuaikan perjalanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu masyarakat menyesuaikan perjalanan, namun belum menyelesaikan sumber keterlambatan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta operator menambah armada pada jam sibuk untuk mengurangi antrean.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena langsung memilih solusi penambahan armada tanpa memastikan bahwa kekurangan armada merupakan penyebab utama keterlambatan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meminta operator mengevaluasi jadwal sambil menyampaikan perkembangan kepada penumpang.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah menggabungkan evaluasi layanan dan transparansi kepada masyarakat, tetapi belum menunjukkan pengumpulan data yang cukup kuat, sehingga mendapat skor 4."
           }
         ]
       }
