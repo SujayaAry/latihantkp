@@ -1,4 +1,4 @@
-// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7 & Part 39 (17 soal).
+// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (20 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['anti-radikalisme'] = {
@@ -511,6 +511,96 @@
             "teks": "Mengamati perkembangan sikap siswa sebelum menentukan langkah pembinaan.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena menunda pembinaan meskipun tanda yang perlu ditangani sudah muncul, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mendampingi kegiatan literasi digital remaja. Seorang peserta bercerita sering diajak pemain lain melalui fitur percakapan gim untuk masuk komunitas tertutup yang mulai menyebarkan pandangan ekstrem. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan peserta agar lebih selektif berinteraksi dengan orang yang baru dikenal melalui gim daring.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meningkatkan kewaspadaan, tetapi masih bersifat pencegahan umum dan belum menangani kasus yang telah terjadi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membantu peserta mengenali pola pendekatan yang mencurigakan dan menyarankannya menghentikan komunikasi dengan akun tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena membantu peserta mengenali modus dan memutus komunikasi, tetapi belum memastikan indikasi tersebut ditindaklanjuti, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta peserta tetap berada di komunitas tersebut untuk mengetahui lebih jauh isi pembicaraan yang disampaikan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tetap berada dalam komunitas tersebut dapat memperbesar risiko paparan dan bukan langkah penyelidikan yang seharusnya dilakukan sendiri, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membantu peserta menghentikan interaksi, menyimpan bukti seperlunya, dan melaporkan indikasi tersebut melalui kanal yang tepat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena tidak hanya menghentikan paparan, tetapi juga menjaga bukti dan menggunakan jalur pelaporan yang tepat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyarankan peserta berhenti menggunakan gim daring untuk sementara agar tidak kembali berinteraksi dengan komunitas tersebut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berhenti bermain sementara hanya menghindari media paparan tanpa menangani sumber masalah, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi panitia kegiatan pemberdayaan masyarakat. Seorang mantan anggota kelompok ekstremis yang telah mengikuti pembinaan resmi ingin terlibat, tetapi beberapa panitia menolaknya karena latar belakang masa lalu. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta yang bersangkutan mengikuti kegiatan sebagai peserta terlebih dahulu sebelum diberi peran dalam kepanitiaan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap membuka ruang keterlibatan secara bertahap, tetapi masih membatasi peran berdasarkan latar belakang sebelumnya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyerahkan keputusan kepada pimpinan kegiatan agar tidak menimbulkan perbedaan pendapat di antara panitia.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya menyerahkan keputusan kepada pimpinan tanpa ikut membantu membangun penyelesaian yang objektif, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankan yang bersangkutan mengikuti kegiatan lain agar kekhawatiran panitia tidak berkembang menjadi konflik.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengarahkan yang bersangkutan ke kegiatan lain justru dapat mempertahankan stigma dan menghambat proses reintegrasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengajak panitia mempertimbangkan keterlibatannya berdasarkan sikap dan ketentuan kegiatan saat ini, bukan semata latar belakang masa lalu.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena mengajak panitia menilai keterlibatan berdasarkan sikap dan kondisi saat ini, bukan semata-mata masa lalu, tetapi belum mencakup langkah verifikasi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memastikan status pembinaannya melalui jalur yang tepat lalu memberinya kesempatan berpartisipasi sesuai ketentuan yang berlaku.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memastikan status pembinaan melalui jalur yang benar sekaligus tetap memberikan kesempatan berpartisipasi sesuai ketentuan, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda membantu program literasi digital bagi pemuda. Sebuah akun bantuan sosial mulai mengarahkan penerimanya ke grup tertutup berisi ajakan menolak aturan bersama dan membatasi pergaulan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan peserta agar tidak mengikuti ajakan tersebut sambil menjelaskan ciri pendekatan digital yang perlu diwaspadai.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena langsung melindungi peserta melalui edukasi, tetapi belum memastikan indikasi tersebut ditindaklanjuti melalui jalur yang tepat, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengajak peserta memeriksa kembali sumber dan tujuan akun sebelum mengikuti kegiatan yang ditawarkan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mendorong sikap kritis terhadap sumber informasi, tetapi masih terbatas pada tahap verifikasi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memantau aktivitas akun terlebih dahulu untuk mengetahui seberapa jauh pengaruhnya terhadap peserta.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya memantau sementara pengaruh terhadap peserta dapat terus berkembang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mendokumentasikan indikasi yang ditemukan, mengedukasi peserta, dan melaporkannya melalui kanal resmi yang berwenang untuk ditindaklanjuti.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menggabungkan dokumentasi, edukasi pencegahan, dan pelaporan kepada pihak yang berwenang. Dengan begitu, risiko dapat ditangani secara tepat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Bergabung ke grup tertutup tersebut agar dapat mengetahui seluruh aktivitasnya secara langsung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena bergabung ke ruang tertutup untuk menyelidiki sendiri dapat meningkatkan risiko paparan dan bukan langkah penanganan yang sesuai, sehingga mendapat skor 1."
           }
         ]
       }
