@@ -1,4 +1,4 @@
-// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7 & Part 39 (16 soal).
+// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (24 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['pelayanan-publik'] = {
@@ -481,6 +481,246 @@
             "teks": "Meminta operator mengevaluasi jadwal sambil menyampaikan perkembangan kepada penumpang.",
             "bobot": 4,
             "pembahasan": "Pilihan ini juga baik karena sudah menggabungkan evaluasi layanan dan transparansi kepada masyarakat, tetapi belum menunjukkan pengumpulan data yang cukup kuat, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Video keluhan pelayanan instansi Anda viral. Pemeriksaan awal menunjukkan sebagian informasi benar, tetapi kronologinya kurang lengkap. Sebagai koordinator pelayanan, sikap Anda dalam menanggapi pertanyaan masyarakat adalah ...",
+        "opsi": [
+          {
+            "teks": "Menyampaikan klarifikasi berdasarkan hasil pemeriksaan yang telah dilakukan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menyampaikan klarifikasi berdasarkan hasil pemeriksaan yang telah dilakukan menunjukkan bahwa instansi merespons persoalan secara terbuka dengan menggunakan informasi yang telah diverifikasi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta petugas yang terlibat memberikan penjelasan mengenai kronologi pelayanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup tepat karena meminta penjelasan dari petugas dapat membantu memperoleh informasi mengenai kronologi dari sisi internal, tetapi tindakan tersebut masih berfokus pada pengumpulan informasi dan belum menunjukkan respons kepada masyarakat, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menunggu hasil pemeriksaan lebih lengkap sebelum memberikan tanggapan kepada masyarakat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga tepat karena menunggu pemeriksaan yang lebih lengkap dapat mencegah penyampaian informasi yang belum akurat, tetapi terlalu lama menunda tanggapan dapat membuat masyarakat memperoleh informasi hanya dari narasi yang beredar, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyampaikan bahwa informasi dalam video tidak sepenuhnya menggambarkan kondisi pelayanan yang sebenarnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini menunjukkan upaya meluruskan informasi yang beredar, tetapi pernyataan tersebut belum memberikan penjelasan mengenai bagian informasi yang benar maupun kronologi sebenarnya. Pernyataan itu juga berpotensi terkesan defensif, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengusulkan evaluasi terhadap prosedur pelayanan yang menjadi bagian dari keluhan warga.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena evaluasi terhadap prosedur memang dapat dilakukan, tetapi tindakan tersebut belum secara langsung menangani persoalan utama berupa informasi yang telah terlanjur beredar dan menimbulkan pertanyaan masyarakat, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di bagian pelayanan administrasi. Beberapa warga masih salah memahami persyaratan karena penjelasan menggunakan istilah resmi sehingga berulang kali membawa dokumen yang tidak sesuai. Tindakan yang paling tepat adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempertahankan penggunaan istilah resmi dalam setiap penjelasan kepada masyarakat.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena tetap menggunakan istilah yang terbukti sulit dipahami masyarakat, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menjelaskan persyaratan dengan bahasa yang lebih sederhana kepada masyarakat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menyederhanakan bahasa tanpa mengubah substansi persyaratan. Dengan begitu, masyarakat lebih mudah memahami ketentuan dan kesalahan dokumen dapat dikurangi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengusulkan penyederhanaan istilah pada dokumen persyaratan resmi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena mengarah pada perbaikan sistem secara lebih luas melalui penyederhanaan istilah resmi, tetapi proses tersebut membutuhkan kewenangan dan waktu, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta masyarakat membaca kembali petunjuk yang telah tersedia.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya meminta masyarakat membaca ulang petunjuk yang sama tanpa membantu mengatasi sumber kesalahpahaman, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menanyakan bagian persyaratan yang masih belum dipahami oleh masyarakat.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu menemukan bagian yang masih membingungkan masyarakat, tetapi masih bersifat identifikasi dan belum langsung menyelesaikan masalah komunikasi, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di bagian pelayanan akademik. Seorang mahasiswa tidak dapat melampirkan sertifikat orientasi mahasiswa baru sebagai syarat wisuda karena hilang saat rumahnya terdampak banjir, meskipun ia telah mengikuti kegiatan tersebut. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta mahasiswa mengikuti kembali kegiatan orientasi mahasiswa agar dapat memperoleh sertifikat baru sebagai persyaratan wisuda.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meminta mahasiswa mengulang kegiatan orientasi padahal ia telah mengikutinya dan kehilangan sertifikat terjadi karena keadaan di luar kendalinya, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memeriksa data kepesertaan orientasi pada arsip kampus lalu membantu mahasiswa memperoleh bukti pengganti sesuai prosedur yang berlaku.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena petugas terlebih dahulu memverifikasi kepesertaan mahasiswa melalui arsip kampus lalu membantu memperoleh bukti pengganti sesuai prosedur. Dengan begitu, hak mahasiswa tetap terlayani dan persyaratan administrasi tetap terpenuhi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menerima pendaftaran wisuda terlebih dahulu lalu meminta mahasiswa melengkapi sertifikat setelah proses wisuda selesai.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena proses wisuda dijalankan sebelum persyaratan diverifikasi secara lengkap, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta mahasiswa membuat surat pernyataan kehilangan sertifikat sebagai pengganti bukti kepesertaan orientasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena surat pernyataan kehilangan dapat menjadi dokumen pendukung, tetapi tetap perlu dibuktikan dengan data kepesertaan yang dimiliki kampus, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengarahkan mahasiswa meminta dispensasi kepada pimpinan agar persyaratan sertifikat orientasi dapat ditiadakan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berupaya mencari solusi melalui pihak yang berwenang, tetapi penghapusan persyaratan belum diperlukan apabila kepesertaan masih dapat diverifikasi, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di loket pelayanan administrasi. Seorang pemohon datang bersama anggota keluarga yang mendominasi pembicaraan dan beberapa kali menentukan pilihan atas nama pemohon tersebut. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Tetap melanjutkan pelayanan melalui anggota keluarga karena komunikasi menjadi lebih cepat dan informasi yang dibutuhkan tetap dapat diperoleh.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membiarkan pendamping mengambil alih komunikasi dapat membuat kebutuhan pemohon tidak tergali secara langsung, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta anggota keluarga menunggu di luar agar pemohon dapat menyampaikan kebutuhannya secara mandiri.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi ruang kepada pemohon untuk berbicara sendiri, tetapi meminta pendamping keluar bisa terlalu kaku apabila sebenarnya keberadaannya dibutuhkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengarahkan pertanyaan utama kepada pemohon sambil tetap memberi ruang kepada anggota keluarga untuk membantu jika memang diperlukan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena petugas tetap menempatkan pemohon sebagai pihak utama dalam pelayanan sambil memberi ruang bagi anggota keluarga untuk membantu secara proporsional, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menanyakan kepada anggota keluarga apakah ia memiliki kewenangan untuk mewakili pemohon dalam seluruh proses pelayanan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena memastikan kejelasan kewenangan pendamping, tetapi langkah ini lebih berfokus pada aspek representasi dan belum langsung mengembalikan komunikasi kepada pemohon, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menjelaskan prosedur kepada keduanya lalu meminta mereka menentukan sendiri siapa yang akan lebih banyak berkomunikasi dengan petugas.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyerahkan sepenuhnya kepada keduanya siapa yang akan berbicara dapat membuat posisi pemohon tetap terabaikan dalam proses pelayanan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di layanan administrasi kependudukan. Seorang pemohon mengeluhkan perbedaan satu huruf pada nama di dokumen baru, meskipun datanya sudah sesuai dengan sistem. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menjelaskan bahwa data pada dokumen mengikuti data yang tercatat pada sistem.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya menjelaskan kondisi sistem dan belum membantu menyelesaikan kebingungan pemohon, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta pemohon mengajukan permohonan perubahan data.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup tepat karena perubahan data memang dapat menjadi salah satu jalan penyelesaian, tetapi belum memastikan penyebab perbedaannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memeriksa kembali riwayat perubahan data sebelum memberikan penjelasan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena petugas perlu memastikan terlebih dahulu sumber perbedaan data sebelum memberikan keputusan atau arahan kepada pemohon, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengarahkan pemohon ke petugas yang menangani perubahan data.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena langsung mengarahkan kepada petugas lain tanpa terlebih dahulu memahami persoalan yang dihadapi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membantu pemohon memahami sumber perbedaan data berdasarkan prosedur yang berlaku.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membantu pemohon memahami persoalan berdasarkan prosedur, tetapi baru tepat dilakukan setelah sumber masalah diketahui secara lebih jelas, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah kepala layanan masyarakat. Sebagian warga tetap datang langsung meskipun keperluannya dapat diselesaikan secara daring karena merasa lebih mudah mendapat penjelasan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengarahkan masyarakat untuk menggunakan layanan daring.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya mengarahkan masyarakat menggunakan layanan daring tanpa memastikan apakah mereka memahami dan mampu mengakses layanan tersebut, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menyediakan penjelasan langsung bagi masyarakat yang datang.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya memberikan penjelasan kepada masyarakat yang datang tanpa memperbaiki penyebab mereka kesulitan menggunakan layanan daring, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengidentifikasi kendala masyarakat dalam menggunakan layanan daring.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena berusaha mengetahui kendala yang dialami masyarakat secara langsung, tetapi masih berada pada tahap identifikasi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengevaluasi kemudahan penggunaan layanan daring bagi masyarakat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mengevaluasi kemudahan penggunaan layanan daring dapat membantu menemukan bagian layanan yang masih menyulitkan masyarakat. Hasilnya dapat menjadi dasar agar perbaikan dapat dilakukan secara menyeluruh, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyesuaikan layanan daring berdasarkan kebutuhan masyarakat.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan upaya menyesuaikan layanan dengan kebutuhan masyarakat, tetapi penyesuaian sebaiknya dilakukan setelah kendala dan kemudahan layanan terlebih dahulu dievaluasi secara jelas, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di pendaftaran poli rumah sakit. Seorang pasien menduga antrean tidak adil karena meskipun mendapat nomor pertama, pasien lain dipanggil lebih dahulu. Langkah pertama Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menjelaskan bahwa urutan pemanggilan pasien dapat menyesuaikan kondisi pelayanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan pemahaman bahwa urutan pelayanan dapat dipengaruhi kondisi tertentu, tetapi belum memastikan penyebab pasien lain dipanggil lebih dahulu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta pasien menunggu hingga nomor antreannya dipanggil.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena hanya meminta pasien menunggu dan belum memberikan kejelasan atas dugaan adanya ketidaksesuaian antrean, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memeriksa kembali urutan pemanggilan pasien pada sistem antrean.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena petugas perlu memeriksa kembali data dan urutan pemanggilan pada sistem sebelum memberikan penjelasan. Dengan begitu, informasi yang disampaikan kepada pasien didasarkan pada kondisi yang sebenarnya, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menjelaskan alasan pemanggilan pasien berdasarkan informasi yang tersedia.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan penjelasan mengenai alasan pemanggilan dapat membantu meredakan kekhawatiran pasien, tetapi akan lebih tepat setelah informasi mengenai urutan pemanggilan dipastikan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyampaikan dugaan pasien kepada petugas yang menangani ruang kontrol.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyampaikan dugaan pasien kepada petugas lain dapat membantu memperoleh klarifikasi, tetapi belum menunjukkan upaya awal untuk memeriksa informasi yang tersedia, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah admin media sosial sebuah puskesmas. Suatu hari, Anda menemukan komentar dari masyarakat yang mengatakan bahwa petugas pendaftaran bersikap ketus dan kurang memberikan informasi. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membalas komentar dengan meminta masyarakat menyampaikan kronologi.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meminta kronologi dapat membantu memperoleh informasi yang lebih lengkap, tetapi sebaiknya tetap disertai kepastian bahwa keluhan akan ditangani, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meneruskan keluhan tersebut kepada penanggung jawab pelayanan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hanya meneruskan keluhan kepada penanggung jawab tanpa menunjukkan respons awal kepada masyarakat, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menghapus komentar karena berisi keluhan terhadap petugas.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menghapus komentar dapat memberi kesan bahwa instansi mengabaikan kritik dan berpotensi menurunkan kepercayaan masyarakat terhadap pelayanan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menanggapi komentar dengan menyampaikan bahwa masukan akan ditindaklanjuti.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberikan respons awal kepada masyarakat sekaligus menyampaikan kepastian bahwa masukan akan ditindaklanjuti, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menelusuri keluhan tersebut kepada petugas pendaftaran terkait.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena menelusuri keluhan kepada petugas terkait dapat membantu mengetahui kondisi sebenarnya, tetapi langkah tersebut lebih bersifat internal dan belum memberikan tanggapan langsung kepada masyarakat, sehingga mendapat skor 4."
           }
         ]
       }
