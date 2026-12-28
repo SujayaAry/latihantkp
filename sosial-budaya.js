@@ -1,4 +1,4 @@
-// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7 & Part 39 (13 soal).
+// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (24 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['sosial-budaya'] = {
@@ -391,6 +391,336 @@
             "teks": "Menunggu mereka berinisiatif mengikuti kegiatan agar tidak merasa dipaksa beradaptasi.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena terlalu pasif dan dapat membuat jarak antara warga lama dan pendatang semakin besar, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengoordinasikan relawan acara keagamaan. Panitia meragukan relawan berbeda agama yang ingin membantu pengaturan parkir. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengusulkan relawan membantu persiapan acara agar panitia lebih mudah menerima keterlibatannya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap membuka kesempatan membantu, tetapi pengalihan tugas belum menyelesaikan keraguan panitia terhadap perbedaan agama, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengajak panitia menilai kesiapan relawan berdasarkan kemampuan menjalankan tugas pengaturan parkir.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mengajak panitia menilai relawan secara adil berdasarkan kemampuan menjalankan tugas, bukan agamanya, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta persetujuan sebagian besar panitia sebelum menentukan keterlibatan relawan dalam kegiatan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengupayakan kesepakatan, tetapi penerimaan relawan menjadi bergantung pada suara mayoritas yang belum tentu didasarkan pada pertimbangan adil, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta ketua panitia menjelaskan keterbukaan kegiatan bagi relawan dari berbagai agama.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan ketua panitia untuk menjelaskan keterbukaan kegiatan, tetapi belum langsung mengarahkan penilaian terhadap kesiapan relawan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menawarkan relawan kesempatan membantu kegiatan sosial lain yang melibatkan berbagai agama.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menawarkan kesempatan di kegiatan lain, tetapi tidak menyelesaikan persoalan penerimaan relawan dalam acara yang sedang dikoordinasikan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Saat memberikan pelayanan, Anda menghadapi seorang warga lanjut usia yang menggunakan istilah daerah yang kurang Anda pahami. Warga tersebut terlihat kesulitan menjelaskan kebutuhannya dengan bahasa Indonesia. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta warga menjelaskan kembali dengan bahasa Indonesia yang lebih sederhana agar pelayanan dapat diproses.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berusaha menjaga komunikasi tetap berjalan, tetapi beban penyesuaian lebih banyak diberikan kepada warga, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menggunakan pertanyaan sederhana dan, bila perlu, meminta bantuan petugas yang memahami bahasa daerah tersebut agar kebutuhan warga dapat dipahami dengan tepat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena berusaha memahami kebutuhan warga melalui komunikasi sederhana dan memanfaatkan bantuan petugas yang memahami bahasa setempat jika diperlukan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta anggota keluarga warga membantu menjelaskan maksudnya pada kesempatan berikutnya agar pelayanan tidak salah.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menunda pelayanan hanya karena hambatan bahasa yang sebenarnya masih dapat diatasi saat itu, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menjelaskan prosedur pelayanan secara perlahan sambil meminta warga menunjukkan dokumen yang berkaitan dengan kebutuhannya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena menyesuaikan cara komunikasi dan menggunakan dokumen sebagai bantuan, tetapi masih berpotensi menyisakan kesalahpahaman bahasa, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memberikan formulir pelayanan terlebih dahulu agar warga dapat menunjukkan bagian yang berkaitan dengan keperluannya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena formulir belum tentu membantu warga mengungkapkan kebutuhan secara jelas, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mendampingi pemulihan kampung adat pascakebakaran. Rancangan rumah yang lebih aman mengubah bentuk tradisional sehingga warga keberatan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengusulkan penambahan ornamen daerah pada rancangan baru agar ciri budaya tetap terlihat.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berusaha mempertahankan identitas budaya, tetapi ornamen belum tentu mewakili makna bentuk rumah tradisional yang dipertahankan warga, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan alasan keamanan dalam rancangan baru agar warga memahami pertimbangan tim pembangunan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membantu warga memahami pertimbangan keamanan, tetapi belum menanggapi kebutuhan mereka untuk menjaga bentuk rumah adat, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mempertemukan warga dan perencana untuk menyepakati rancangan yang aman serta menjaga ciri adat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mempertemukan warga dan perencana untuk mencari kesepakatan yang mengakomodasi keamanan serta ciri adat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mendukung penggunaan rancangan lama agar warga merasa bentuk rumah adatnya tetap dihargai.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menghargai keinginan warga, tetapi mendukung rancangan lama tanpa membahas penyesuaian keamanan belum menjawab kebutuhan pemulihan pascakebakaran, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meneruskan keberatan warga kepada tim perencana untuk meninjau kembali bentuk rumah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyampaikan keberatan warga agar rancangan ditinjau kembali, tetapi belum melibatkan warga secara langsung dalam pembahasan solusi, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mendampingi pembuat konten dalam festival budaya. Ia ingin merekam bagian ritual yang dinyatakan tertutup untuk dokumentasi oleh tokoh adat. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menyarankan perekaman dari kejauhan agar pelaksanaan ritual tetap berlangsung dengan khidmat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena perekaman dari kejauhan tetap melanggar larangan dokumentasi; persoalannya adalah izin merekam, bukan sekadar menjaga kekhidmatan ritual, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghentikan perekaman dan meminta pembuat konten mengikuti penjelasan tokoh adat setempat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menegakkan larangan dokumentasi dan mengarahkan pembuat konten memahami penjelasan tokoh adat, tetapi belum menawarkan alternatif peliputan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menjelaskan batas dokumentasi dan mengarahkan pengambilan gambar pada bagian yang diizinkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menjelaskan batas dokumentasi sekaligus memberikan alternatif pengambilan gambar yang diizinkan. Dengan begitu, adat dihormati dan peliputan tetap berjalan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengajak pembuat konten meliput kerajinan agar tetap memperoleh bahan promosi budaya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengalihkan peliputan ke kerajinan, tetapi belum menjelaskan batas dokumentasi yang perlu dipahami pembuat konten, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta tokoh adat memberikan pengecualian karena rekaman dapat membantu promosi budaya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena masih meminta izin, tetapi mengupayakan pengecualian atas ketentuan yang sudah ditegaskan dengan alasan promosi, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam kegiatan pelayanan masyarakat, sebagian warga merasa kurang nyaman karena contoh dan materi sosialisasi hanya menggunakan situasi perkotaan, sedangkan sebagian besar peserta berasal dari wilayah pedesaan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menjelaskan bahwa isi materi tetap berlaku meskipun contoh yang digunakan berbeda dengan kondisi masyarakat setempat.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena tidak adaptif terhadap kondisi sosial peserta, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Melanjutkan materi yang tersedia kemudian mencatat masukan warga untuk perbaikan pada kegiatan berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menerima masukan, tetapi belum menyelesaikan kebutuhan peserta saat kegiatan berlangsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyesuaikan contoh saat menjelaskan dengan kondisi kehidupan masyarakat setempat tanpa mengubah substansi materi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena substansi materi tetap terjaga, tetapi contoh disesuaikan agar lebih dekat dengan pengalaman peserta, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengurangi bagian materi yang kurang sesuai lalu fokus pada topik yang paling mudah dipahami peserta.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengurangi materi dapat menyebabkan informasi penting tidak tersampaikan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meminta tokoh masyarakat membantu menjelaskan materi menggunakan contoh yang lebih dekat dengan kehidupan warga.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan tokoh masyarakat yang memahami konteks lokal, tetapi masih bergantung pada pihak lain dalam proses penyampaian, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi panitia kegiatan kantor lintas usia. Pegawai muda mengusulkan seluruh informasi melalui aplikasi, tetapi beberapa pegawai senior kurang terbiasa menggunakannya. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menggunakan aplikasi karena sebagian besar pegawai sudah terbiasa dan lebih mudah untuk mengelola informasi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena lebih berorientasi pada mayoritas tanpa cukup mempertimbangkan kelompok yang mengalami hambatan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memberikan panduan penggunaan aplikasi kepada pegawai senior lalu tetap menggunakan satu saluran komunikasi tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena membantu meningkatkan kemampuan pegawai senior, tetapi proses adaptasi mungkin belum dapat berlangsung secara langsung, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menunjuk beberapa pegawai untuk membantu rekan senior membaca setiap informasi yang disampaikan melalui aplikasi.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan bantuan, tetapi dapat membuat pegawai senior bergantung pada rekan lain, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menggunakan aplikasi sebagai saluran utama sambil menyediakan alternatif informasi sederhana bagi pegawai yang masih membutuhkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena tetap memanfaatkan teknologi secara efektif sambil memastikan pegawai yang belum terbiasa tetap memperoleh akses informasi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menggunakan cara manual untuk seluruh pegawai agar tidak ada pihak yang mengalami kesulitan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengabaikan kemudahan teknologi dan membuat sistem kurang efisien, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Kegiatan masyarakat yang disiapkan instansi Anda sudah memasuki tahap lanjut. Setelah jadwal diumumkan, ternyata waktunya bertepatan dengan kegiatan adat tahunan penting yang diikuti sebagian besar warga. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Tetap melaksanakan kegiatan sesuai jadwal karena persiapan sudah dilakukan dan warga dapat menentukan sendiri kegiatan yang akan diikuti.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena kurang mempertimbangkan kondisi sosial masyarakat, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengurangi durasi kegiatan instansi agar warga masih memiliki kesempatan mengikuti kegiatan adat setelahnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena berusaha mengakomodasi kebutuhan warga, tetapi penyesuaian dilakukan sepihak dan belum memastikan kesesuaiannya dengan waktu kegiatan adat, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta tokoh masyarakat menentukan kelompok warga yang dapat mengikuti kegiatan instansi dan kelompok yang mengikuti kegiatan adat.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membagi warga ke dalam kelompok tertentu belum menyelesaikan benturan jadwal secara menyeluruh, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Berkoordinasi dengan tokoh masyarakat untuk menyesuaikan waktu pelaksanaan agar kedua kegiatan tetap dapat berlangsung dengan baik.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena melakukan koordinasi untuk menemukan penyesuaian yang memungkinkan kepentingan instansi dan kegiatan adat tetap berjalan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membatalkan kegiatan instansi kemudian menjadwalkannya kembali setelah seluruh kegiatan masyarakat selesai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan penghargaan terhadap kegiatan masyarakat, tetapi pembatalan langsung kurang mempertimbangkan persiapan yang telah dilakukan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam forum warga yang didominasi tokoh senior, peserta muda enggan menyampaikan usulan. Panitia ingin memperoleh masukan dari seluruh kelompok masyarakat. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta peserta muda lebih berani menyampaikan pendapat ketika kesempatan berbicara diberikan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membebankan penyelesaian masalah pada peserta muda sendiri, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membuat sesi diskusi kelompok kecil agar setiap peserta memiliki ruang yang lebih nyaman untuk menyampaikan pandangan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberikan kesempatan yang lebih setara tanpa memperhadapkan peserta muda dengan tokoh senior secara langsung, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memberikan waktu khusus kepada peserta muda setelah tokoh senior selesai menyampaikan seluruh pendapatnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena secara khusus membuka kesempatan bagi peserta muda, tetapi mereka masih harus berbicara dalam forum besar yang mungkin membuat mereka kurang nyaman, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengumpulkan usulan tertulis dari peserta muda kemudian menyampaikannya kepada forum tanpa menyebutkan pengusulnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap menampung aspirasi mereka, tetapi tidak sepenuhnya mendorong interaksi dan partisipasi langsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membatasi waktu berbicara tokoh senior agar peserta lain memperoleh kesempatan yang lebih banyak.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena pembatasan secara langsung dapat menimbulkan kesan kurang menghargai kelompok tertentu, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda membuat video pelestarian bahasa daerah. Rekan mengusulkan dialog berbahasa Indonesia agar penonton dari daerah lain memahaminya. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempertahankan dialog bahasa daerah dengan menambahkan teks terjemahan berbahasa Indonesia pada video.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mempertahankan penggunaan bahasa daerah dan menyediakan terjemahan yang dapat diikuti sepanjang dialog, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menggunakan bahasa Indonesia dengan menonjolkan pakaian daerah agar identitas budaya tetap terasa.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena pakaian daerah tetap menampilkan identitas budaya, tetapi tidak mendukung tujuan utama video berupa pelestarian bahasa daerah, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mempertahankan dialog bahasa daerah dengan menyertakan ringkasan cerita berbahasa Indonesia pada deskripsi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena bahasa daerah tetap digunakan dan ringkasan membantu memahami cerita, tetapi belum menjelaskan setiap dialog, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menggunakan dialog bahasa Indonesia sambil menyisipkan ungkapan daerah agar penonton tetap mengenalnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena masih mengenalkan ungkapan daerah, tetapi penggunaan bahasa daerah menjadi terbatas. Akibatnya, tujuan pelestariannya kurang optimal, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengawali video dengan pengantar berbahasa Indonesia agar penonton mengenal latar budaya ceritanya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pengantar berbahasa Indonesia membantu penonton mengenal konteks budaya, tetapi belum mengatasi kesulitan memahami percakapan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi relawan di pengungsian warga dari berbagai wilayah. Kebiasaan sebagian penghuni berbincang hingga malam mengganggu warga lain yang ingin beristirahat lebih awal sehingga muncul keluhan. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Meminta kelompok yang suka berkumpul menghentikan kegiatan lebih awal agar suasana pengungsian tetap tenang.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berusaha menjaga kenyamanan, tetapi penyesuaian hanya dibebankan kepada satu kelompok, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memisahkan tempat tinggal kedua kelompok agar kebiasaan masing-masing tidak saling mengganggu.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena dapat mengurangi gangguan secara langsung, tetapi pemisahan kelompok kurang mendukung interaksi dan kebersamaan penghuni, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengajak perwakilan penghuni menyepakati waktu dan area bersama sehingga kebutuhan bersosialisasi dan beristirahat dapat sama-sama terakomodasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan penghuni dalam menentukan aturan bersama. Dengan begitu, kebutuhan untuk bersosialisasi dan beristirahat dapat berjalan seimbang, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menentukan jam tenang berdasarkan kebiasaan kelompok yang jumlah anggotanya paling banyak.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kepentingan kelompok minoritas dapat terabaikan jika keputusan hanya berdasarkan jumlah, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membiarkan penghuni menyelesaikan perbedaan tersebut sendiri selama belum terjadi pertengkaran.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena bersifat pasif dan berisiko membuat ketegangan semakin berkembang, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas dalam kegiatan pemberdayaan masyarakat untuk membangun kerja sama antarwarga. Peserta cenderung duduk bersama kelompok asal daerahnya sehingga interaksi antarkelompok terbatas. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengingatkan peserta bahwa mereka perlu berbaur dengan kelompok lain agar tujuan kegiatan dapat tercapai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mendorong peserta untuk berbaur, tetapi masih sebatas imbauan tanpa menciptakan kondisi yang memudahkan interaksi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membiarkan peserta memilih kelompok masing-masing karena kenyamanan dapat membantu mereka lebih aktif dalam kegiatan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mempertahankan pengelompokan yang dapat menghambat tercapainya tujuan membangun interaksi antarwarga, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menempatkan peserta secara acak dalam kelompok baru agar setiap orang terpaksa berinteraksi dengan peserta dari kelompok lain.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena mempertemukan peserta dari latar belakang berbeda, tetapi pengelompokan secara acak dapat terasa dipaksakan jika tidak disertai aktivitas yang mendukung kerja sama, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyusun aktivitas kolaboratif dengan anggota kelompok yang beragam sehingga interaksi terjadi secara alami melalui tujuan bersama.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menciptakan kerja sama melalui aktivitas bersama. Dengan begitu, interaksi antarkelompok berkembang secara alami, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta tokoh dari setiap kelompok memperkenalkan anggotanya kepada peserta lain sebelum kegiatan dimulai.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena perkenalan hanya menjadi langkah awal dan belum menjamin terbentuknya kolaborasi, sehingga mendapat skor 2."
           }
         ]
       }
