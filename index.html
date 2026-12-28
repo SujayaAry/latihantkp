@@ -367,15 +367,30 @@
 <script src="pelayanan-publik.js"></script>
 
 <script>
-  // ===== Kuota soal per kelompok (total 45) =====
-  var KUOTA = [
-    ['anti-radikalisme', 9],
-    ['pelayanan-publik', 8],
-    ['teknologi-informasi-komunikasi', 8],
-    ['profesionalisme', 7],
-    ['jejaring-kerja', 7],
-    ['sosial-budaya', 6]
-  ];
+  // ===== Kuota soal per kelompok, dihitung otomatis sesuai jumlah soal di tiap bank =====
+  var TOTAL_UJIAN = 45;
+  var KELOMPOK = ['anti-radikalisme', 'pelayanan-publik', 'teknologi-informasi-komunikasi',
+                  'profesionalisme', 'jejaring-kerja', 'sosial-budaya'];
+
+  // Proporsional: bagian bulat dulu, sisa kursi diberikan ke pecahan terbesar
+  // (jika seri, ke kategori yang soalnya lebih banyak)
+  function hitungKuota(){
+    const data = KELOMPOK.map(kode => {
+      const grup = window.BANK_SOAL && window.BANK_SOAL[kode];
+      if (!grup) throw new Error('Kelompok soal "' + kode + '" belum termuat.');
+      return {kode: kode, n: grup.soal.length};
+    });
+    const semua = data.reduce((t, d) => t + d.n, 0);
+    const target = Math.min(TOTAL_UJIAN, semua);
+    data.forEach(d => {
+      d.kuota = Math.floor(target * d.n / semua);
+      d.sisa = (target * d.n) % semua;
+    });
+    let kurang = target - data.reduce((t, d) => t + d.kuota, 0);
+    data.slice().sort((a, b) => b.sisa - a.sisa || b.n - a.n)
+      .slice(0, kurang).forEach(d => d.kuota++);
+    return data.map(d => [d.kode, d.kuota]);
+  }
 
   var bankSoal = [], TOTAL = 0, answers = [], current = 0, tempAnswer = null;
   var durasiDetik = 0, endTime = 0, timerId = null, finished = false;
@@ -398,6 +413,7 @@
   // 4) acak opsi (bobot & pembahasan ikut berpindah bersama teks opsinya)
   function susunUjian(){
     let terpilih = [], cadangan = [];
+    const KUOTA = hitungKuota();
     KUOTA.forEach(([kode, jumlah]) => {
       const grup = window.BANK_SOAL && window.BANK_SOAL[kode];
       if (!grup) throw new Error('Kelompok soal "' + kode + '" belum termuat.');
