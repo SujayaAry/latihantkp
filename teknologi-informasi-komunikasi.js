@@ -1,4 +1,4 @@
-// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7 & Part 39 (16 soal).
+// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (21 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['teknologi-informasi-komunikasi'] = {
@@ -481,6 +481,156 @@
             "teks": "Menunda pekerjaan sampai tersedia perangkat yang dapat digunakan untuk bekerja.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena menunda pekerjaan tanpa mencari solusi menunjukkan kemampuan adaptasi teknologi yang kurang baik, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Kantor menyediakan aplikasi AI untuk merangkum dokumen. Rekan menyarankan memasukkan laporan internal yang memuat data terbatas, sementara Anda belum memahami ketentuan penggunaannya. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menggunakan aplikasi hanya untuk bagian dokumen yang tidak memuat informasi terbatas sambil mempelajari kebijakan keamanan dan penggunaannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena tetap memanfaatkan teknologi secara bertanggung jawab sambil memastikan data terbatas tidak dimasukkan sebelum memahami kebijakan yang berlaku, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengikuti saran rekan karena aplikasi tersebut telah tersedia di lingkungan kantor.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena ketersediaan aplikasi tidak otomatis berarti seluruh jenis data aman dimasukkan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghapus identitas pegawai dari laporan kemudian memasukkan seluruh isi lainnya ke dalam aplikasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena berupaya mengurangi risiko melalui penghilangan identitas, tetapi mungkin masih terdapat informasi sensitif lain di dalam dokumen, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekan yang sudah terbiasa menggunakan aplikasi tersebut mengolah dokumen untuk Anda.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengalihkan tanggung jawab penggunaan teknologi kepada rekan tanpa memastikan keamanan data, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Tidak menggunakan aplikasi sama sekali karena teknologi baru berpotensi menimbulkan risiko keamanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup aman, tetapi terlalu menghindari teknologi dan tidak menunjukkan upaya mempelajari pemanfaatannya, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas menjadi moderator seminar daring yang diikuti banyak peserta. Beberapa menit sebelum acara dimulai, koneksi internet utama di kantor menjadi tidak stabil sehingga suara dan gambar sering terputus. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Tetap memulai acara menggunakan jaringan yang tersedia sambil berharap koneksi segera membaik.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tidak melakukan langkah antisipatif terhadap gangguan yang sudah diketahui, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghubungi bagian teknis dan menunda acara sampai jaringan utama kembali normal.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meminta bantuan teknis, tetapi menunda kegiatan belum tentu diperlukan jika tersedia alternatif jaringan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta moderator cadangan mengambil alih seluruh kegiatan dari tempat lain yang memiliki jaringan lebih stabil.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena menjaga keberlangsungan acara melalui moderator cadangan, tetapi pergantian penuh dapat mengganggu koordinasi jika sebenarnya tersedia solusi teknis yang lebih sederhana, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Beralih ke koneksi cadangan yang telah diuji lalu berkoordinasi dengan tim teknis sambil tetap memantau kestabilan acara.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memanfaatkan koneksi cadangan sekaligus tetap berkoordinasi dengan tim teknis. Dengan begitu, kegiatan dapat berjalan dengan risiko gangguan yang lebih kecil, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mematikan kamera selama acara agar penggunaan jaringan lebih ringan dan kegiatan tetap dapat berlangsung.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini dapat mengurangi beban jaringan, tetapi belum tentu cukup mengatasi koneksi yang tidak stabil, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Saat akan menyelesaikan pekerjaan penting, perangkat kantor menampilkan pemberitahuan bahwa sistem perlu diperbarui untuk memperbaiki masalah keamanan. Pembaruan membutuhkan waktu dan perangkat harus dimulai ulang. Tenggat pekerjaan Anda masih beberapa jam lagi. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mengabaikan pembaruan sampai seluruh pekerjaan minggu tersebut selesai agar tidak mengganggu aktivitas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mempertimbangkan kelancaran pekerjaan, tetapi menunda terlalu lama dapat mempertahankan kerentanan keamanan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyimpan pekerjaan dan memastikan cadangannya lalu melakukan pembaruan pada waktu yang masih memungkinkan pekerjaan selesai sesuai tenggat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mengamankan pekerjaan terlebih dahulu lalu memilih waktu pembaruan yang tetap memungkinkan target selesai, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menunda pembaruan sampai perangkat mengalami masalah karena sistem saat ini masih dapat digunakan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menunggu munculnya masalah berarti mengabaikan langkah pencegahan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyerahkan perangkat kepada bagian teknis dan menghentikan pekerjaan sampai pembaruan selesai dilakukan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena melibatkan pihak teknis, tetapi menghentikan seluruh pekerjaan mungkin tidak diperlukan apabila pembaruan dapat dilakukan secara mandiri sesuai prosedur, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mematikan pemberitahuan pembaruan agar tidak muncul kembali ketika sedang bekerja.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menonaktifkan pemberitahuan tidak menyelesaikan kebutuhan pembaruan dan dapat meningkatkan risiko keamanan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menyelenggarakan rapat daring evaluasi internal. Seorang peserta meminta rekamannya dibagikan ke grup besar, padahal sebagian isi hanya relevan bagi tim tertentu. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Membagikan seluruh rekaman karena rapat tersebut merupakan kegiatan kantor dan peserta lain mungkin membutuhkannya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengabaikan adanya informasi terbatas, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengirimkan rekaman hanya kepada pegawai yang meminta karena mereka memiliki kepentingan terhadap hasil rapat.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membatasi penerima, tetapi permintaan seseorang belum otomatis menentukan bahwa seluruh isi rekaman boleh dibagikan kepadanya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengunggah rekaman ke folder bersama dengan tautan yang dapat diakses seluruh pegawai agar lebih praktis.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memberikan akses luas terhadap informasi yang tidak semuanya ditujukan bagi seluruh pegawai, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meninjau isi rekaman dan membagikan hanya kepada pihak yang berwenang atau menyediakan ringkasan informasi yang sesuai untuk audiens yang lebih luas.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mempertimbangkan isi rekaman sebelum menentukan siapa yang boleh mengaksesnya serta menyediakan alternatif berupa ringkasan jika diperlukan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menghapus rekaman setelah rapat selesai agar tidak ada risiko informasi tersebar.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat aman dari sisi kerahasiaan, tetapi menghapus rekaman dapat menghilangkan dokumentasi yang masih mungkin dibutuhkan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menemukan aplikasi gratis yang dapat mempercepat pengolahan dokumen pekerjaan. Aplikasi tersebut tidak termasuk dalam daftar perangkat lunak resmi kantor dan meminta izin mengakses seluruh folder pada komputer. Rekan Anda mengatakan aplikasi itu sering digunakan dan sangat membantu. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Menginstalnya karena banyak orang telah menggunakan aplikasi tersebut tanpa mengalami masalah.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pengalaman pengguna lain tidak menjamin keamanan aplikasi, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menginstalnya pada perangkat pribadi terlebih dahulu lalu memindahkan hasil pekerjaan ke komputer kantor.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mencoba memisahkan aplikasi dari perangkat kantor, tetapi memindahkan dokumen pekerjaan ke perangkat pribadi dapat menimbulkan risiko baru, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menggunakan versi daring aplikasi tersebut agar tidak perlu melakukan instalasi pada perangkat kantor.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena tidak memasang aplikasi secara langsung, tetapi penggunaan versi daring tetap dapat menimbulkan risiko apabila dokumen pekerjaan diunggah ke layanan yang belum disetujui, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekan yang sudah menggunakannya mengolah dokumen Anda melalui aplikasi tersebut.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tetap menyerahkan dokumen kepada aplikasi yang belum terverifikasi dan sekaligus mengalihkan kontrol kepada pihak lain, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Tidak memberikan akses sebelum memeriksa keamanan dan ketentuan penggunaannya serta menggunakan perangkat lunak yang telah disetujui organisasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memastikan keamanan serta kepatuhan terhadap kebijakan organisasi sebelum memberikan akses kepada perangkat lunak, sehingga mendapat skor 5."
           }
         ]
       }
