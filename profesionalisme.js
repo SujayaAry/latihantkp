@@ -1,4 +1,4 @@
-// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7 & Part 39 (14 soal).
+// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (17 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['profesionalisme'] = {
@@ -421,6 +421,96 @@
             "teks": "Menyesuaikan jadwal tim agar keterlambatannya tidak terlalu memengaruhi anggota lain.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena tim justru menyesuaikan diri dengan keterlambatan tanpa memperbaiki masalah utama, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Pimpinan memberikan Anda tugas untuk mengolah data menggunakan aplikasi yang belum pernah Anda gunakan sebelumnya. Tugas tersebut penting dan harus selesai dalam beberapa hari. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempelajari aplikasi melalui panduan yang tersedia dan meminta arahan dari rekan yang menguasainya agar dapat menyelesaikan tugas dengan benar.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena berinisiatif belajar sekaligus menggunakan sumber daya yang tersedia untuk memastikan tugas dapat diselesaikan dengan benar, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta tugas dialihkan kepada rekan yang sudah menguasai aplikasi agar hasil pekerjaan lebih terjamin.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena langsung mengalihkan pekerjaan dan kehilangan kesempatan untuk meningkatkan kompetensi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengerjakan menggunakan aplikasi yang biasa Anda gunakan lalu menyesuaikan hasilnya dengan format yang diminta.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menggunakan cara lama belum tentu memenuhi kebutuhan tugas yang diberikan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mencoba mempelajari aplikasi secara mandiri terlebih dahulu dan meminta bantuan hanya apabila menemukan kendala yang tidak dapat diselesaikan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena menunjukkan kemandirian dan kemauan belajar, tetapi bantuan baru dicari setelah mengalami kesulitan. Akibatnya, prosesnya berpotensi kurang efisien, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekan yang menguasai aplikasi mengerjakan bagian teknis sementara Anda mempelajari hasil pekerjaannya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tetap berusaha memahami pekerjaan, tetapi sebagian tanggung jawab teknis masih dialihkan kepada rekan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Saat pekerjaan rutin Anda masih menumpuk, pimpinan memberikan tugas tambahan yang harus selesai hari itu untuk rapat penting. Semua pekerjaan tetap menjadi tanggung jawab Anda. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mendahulukan seluruh pekerjaan rutin karena sudah menjadi jadwal kerja Anda sejak awal.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena tidak menyesuaikan prioritas terhadap kebutuhan yang lebih mendesak, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Langsung mengerjakan tugas dari pimpinan dan menunda seluruh pekerjaan rutin sampai tugas tambahan selesai.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mengutamakan tugas yang mendesak, tetapi menunda seluruh pekerjaan rutin tanpa pengaturan lebih lanjut dapat menimbulkan pekerjaan baru, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta rekan mengambil sebagian pekerjaan rutin agar Anda dapat fokus menyelesaikan tugas tambahan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berupaya membagi beban kerja, tetapi pelimpahan tugas kepada rekan perlu mempertimbangkan kewenangan dan beban kerja mereka, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menilai tingkat urgensi setiap pekerjaan lalu mengatur ulang prioritas dan mengomunikasikan pekerjaan yang perlu disesuaikan waktunya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menilai prioritas secara objektif sekaligus mengomunikasikan penyesuaian pekerjaan. Dengan begitu, seluruh tanggung jawab tetap terkendali, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyelesaikan pekerjaan yang paling mudah terlebih dahulu agar jumlah tugas yang tersisa semakin sedikit.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menentukan prioritas berdasarkan kemudahan pekerjaan dan bukan tingkat kepentingannya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Atasan menilai hasil kerja Anda baik, tetapi penyajian laporan sulit dipahami pengguna. Anda merasa formatnya sudah lengkap dan selama ini tidak bermasalah. Sikap Anda adalah ...",
+        "opsi": [
+          {
+            "teks": "Mempertahankan format yang digunakan karena informasi lengkap lebih penting daripada tampilan yang sederhana.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menolak masukan dan tidak menunjukkan kemauan meningkatkan kualitas pekerjaan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengurangi sebagian informasi agar laporan berikutnya menjadi jauh lebih singkat dan mudah dibaca.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyederhanakan laporan dengan mengurangi informasi belum tentu menyelesaikan masalah penyajian, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta contoh format yang diinginkan atasan lalu mengikuti seluruh bentuk tersebut pada pekerjaan berikutnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga sangat baik karena aktif mencari standar yang diharapkan atasan, tetapi sekadar mengikuti contoh belum tentu sepenuhnya sesuai dengan kebutuhan setiap laporan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mempelajari kembali kebutuhan pengguna laporan dan memperbaiki penyajian tanpa mengurangi informasi penting yang dibutuhkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menerima masukan secara objektif dan melakukan perbaikan berdasarkan kebutuhan tanpa mengorbankan substansi laporan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Berdiskusi dengan rekan mengenai format yang biasa mereka gunakan sebelum menentukan perubahan pada laporan berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mencari referensi untuk memperbaiki pekerjaan, tetapi belum langsung menilai kebutuhan pengguna laporan, sehingga mendapat skor 3."
           }
         ]
       }
