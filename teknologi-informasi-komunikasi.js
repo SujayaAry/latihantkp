@@ -1,4 +1,4 @@
-// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (29 soal).
+// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (36 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['teknologi-informasi-komunikasi'] = {
@@ -871,6 +871,216 @@
             "teks": "Mengirimkan rincian ketidaksesuaian kepada pengelola sistem terkait untuk diperiksa melalui saluran koordinasi resmi.",
             "bobot": 4,
             "pembahasan": "Pilihan ini juga baik karena menyampaikan masalah secara jelas kepada pengelola sistem, tetapi belum terlibat dalam memastikan koreksinya, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Instansi Anda mulai menggunakan aplikasi inventarisasi aset. Kepala bagian meminta Anda mengikuti pelatihan aplikasi itu pada pekan yang sama dengan jadwal pemeriksaan fisik barang yang Anda koordinasikan. Anda sudah menguasai sistem lama, dan pemeriksaan tersebut tetap harus berjalan karena menjadi dasar laporan aset. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya meminta bahan pelatihan kepada rekan dan mempelajarinya di sela pemeriksaan fisik barang.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena materi tetap dipelajari, tetapi belajar di sela pemeriksaan kurang terstruktur dan penugasan pelatihan tidak dipenuhi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengusulkan kepada kepala bagian kesempatan mengikuti pelatihan pengganti setelah kegiatan pemeriksaan fisik barang selesai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pelatihan pengganti diupayakan, tetapi ketersediaannya belum pasti dan penugasan saat ini tertunda, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya tetap mencatat hasil pemeriksaan menggunakan cara lama yang telah saya kuasai selama ini.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena bertahan dengan cara lama menunjukkan penolakan terhadap perubahan sistem, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengoordinasikan penyesuaian jadwal pemeriksaan dengan tim agar dapat mengikuti pelatihan sesuai penugasan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Adaptif dan Kompeten dalam BerAKHLAK. Pelatihan merupakan bagian dari penugasan untuk menyesuaikan cara kerja. Koordinasi jadwal membantu kedua kegiatan tetap berjalan dan memberi kesempatan memperoleh pembelajaran terstruktur. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya memprioritaskan pemeriksaan fisik dan menunda pembelajaran aplikasi sampai pekerjaan tim lebih longgar.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pekerjaan tim tetap berjalan, tetapi pembelajaran aplikasi ditunda tanpa waktu yang jelas, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ditugasi membuat video kegiatan kantor untuk media sosial instansi. Selama ini Anda hanya mendokumentasikan kegiatan dalam bentuk foto menggunakan ponsel. Kamera kantor masih dalam proses pengadaan, dan seorang rekan menyarankan Anda menunggu kamera itu tiba. Pimpinan berharap unggahan video kegiatan mulai rutin tampil. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mencari cara meminjam kamera rekan yang peralatannya lebih baik untuk video pertama.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena kualitas video pertama mungkin lebih baik, tetapi bergantung pada peralatan orang lain dan sulit dirutinkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mulai membuat video dengan ponsel sambil mempelajari teknik pengambilan gambar dan penyuntingan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Adaptif dan Kompeten dalam BerAKHLAK. Ponsel dapat dimanfaatkan untuk memulai pembuatan video tanpa menunggu pengadaan kamera. Belajar pengambilan gambar dan penyuntingan sambil berlatih membantu mengembangkan keterampilan sesuai penugasan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menanyakan perkembangan pengadaan kamera kepada atasan dan menyiapkan konsep video sembari menunggu peralatan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena konsep disiapkan, tetapi unggahan video tetap tertunda sampai kamera tiba, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menilai video yang layak memerlukan kamera khusus sehingga tugas itu belum dapat dimulai.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena anggapan bahwa video harus memakai kamera khusus menghambat tugas tanpa upaya apa pun, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mencari cara memaksimalkan kamera ponsel agar hasil video tetap layak untuk ditayangkan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena ponsel dimanfaatkan secara maksimal, tetapi peningkatan keterampilan merekam dan menyunting belum ditegaskan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda koordinator petugas pemeliharaan jalan di sebuah dinas. Selama ini jadwal kerja disampaikan secara lisan sehingga sering menimbulkan kesalahpahaman pembagian tugas. Kantor baru saja menerapkan aplikasi penjadwalan, tetapi tidak semua petugas dapat membuka ponsel saat bekerja di lapangan. Sebagian petugas juga lebih nyaman dengan cara lama. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mempelajari aplikasi secara menyeluruh lalu memperkenalkan fitur penjadwalan setelah dapat mengoperasikannya dengan lancar.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena penguasaan aplikasi penting, tetapi menunggu sampai lancar menunda perbaikan jadwal, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya berminat memakai aplikasi itu seandainya seluruh petugas dapat mengakses jadwal dari ponselnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena dukungan terhadap aplikasi dibuat bersyarat pada kondisi yang sulit dipenuhi, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya merapikan jadwal tertulis pribadi karena penyampaian secara lisan sudah menjadi kebiasaan para petugas.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena kebiasaan lisan yang menimbulkan kesalahpahaman tetap dipertahankan dan aplikasi tidak dimanfaatkan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya memakai aplikasi itu sebagai acuan dengan jadwal cetak bagi petugas yang kesulitan mengaksesnya di lapangan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Adaptif dan Kolaboratif dalam BerAKHLAK. Penggunaan aplikasi sebagai sumber bersama membantu konsistensi informasi. Jadwal cetak memberi akses bagi petugas yang tidak dapat membuka ponsel saat bekerja. Penjelasan lisan masih bergantung pada ingatan dan kehadiran petugas saat pengarahan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya membuat jadwal di aplikasi dan menjelaskan pembagian tugas kepada anggota saat pengarahan pagi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena aplikasi mulai dipakai, tetapi penjelasan lisan masih bergantung pada ingatan dan kehadiran petugas, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda kepala unit layanan di sebuah instansi. Dalam waktu dekat, seluruh unit wajib memakai aplikasi persuratan terintegrasi. Sebagian pegawai di unit Anda telah menggunakan aplikasi serupa, sementara pegawai lain belum pernah mencobanya dan khawatir pekerjaan mereka terhambat. Anda diminta menyiapkan peralihan di unit tersebut. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menyusun tahapan latihan serta uji penggunaan berdasarkan pemetaan kemampuan setiap pegawai unit.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Adaptif dan Kompeten dalam BerAKHLAK. Pemetaan kemampuan membantu menentukan latihan yang sesuai kebutuhan. Uji penggunaan memberi kesempatan menemukan kendala sebelum penerapan. Pelatihan seragam tetap berguna, tetapi belum tentu memenuhi kebutuhan tiap pegawai. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mempelajari aplikasi dan menyusun panduan singkat yang dapat dijadikan acuan oleh pegawai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena panduan membantu pegawai, tetapi belum ada latihan atau uji penggunaan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menjadwalkan pelatihan aplikasi bagi seluruh pegawai agar siap menjalankannya saat aplikasi mulai diterapkan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pelatihan seragam tetap berguna, tetapi belum tentu memenuhi kebutuhan setiap pegawai, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya meminta tim TI menyiapkan seluruh proses penerapan agar pegawai tinggal mengikuti petunjuk.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena bantuan tim TI diperlukan, tetapi pegawai dibiarkan pasif dan kesiapan mereka tidak dibangun, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menginstruksikan setiap pegawai mencoba aplikasi secara mandiri saat pekerjaan mulai beralih ke sistem baru.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena percobaan mandiri saat sistem sudah berjalan berisiko menghambat pekerjaan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda kepala bagian keuangan di sebuah instansi. Penyedia jasa memperkenalkan aplikasi yang memungkinkan staf mengisi data transaksi dari luar kantor. Aplikasi itu belum disetujui instansi, dan setiap data yang dikirim langsung tercatat dalam pembukuan. Beberapa staf tertarik karena sering bertugas di lapangan. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya menyampaikan ketertarikan kepada penyedia sambil menunggu instansi lain menggunakan aplikasi tersebut terlebih dahulu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena keputusan ditunda dengan mengikuti instansi lain tanpa menilai keamanan bagi instansi sendiri, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menyiapkan perbandingan aplikasi dengan sistem berjalan untuk bahan diskusi pada evaluasi berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena perbandingan berguna, tetapi penelaahan keamanan belum diajukan dan baru dibahas pada evaluasi berikutnya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengajukan penelaahan keamanan aplikasi itu agar uji cobanya memakai data simulasi lebih dulu.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Adaptif dan Akuntabel dalam BerAKHLAK. Aplikasi yang belum disetujui perlu dinilai sesuai kebutuhan dan pengamanan data. Uji menggunakan data simulasi memberi gambaran manfaat serta risiko tanpa menjadikan transaksi dinas sebagai bahan percobaan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meminta tim mengkaji fitur aplikasi itu dan melaporkan hasilnya kepada pimpinan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pengkajian fitur melibatkan pimpinan, tetapi aspek keamanan data belum menjadi perhatian utama, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengajak staf mencoba aplikasi itu dengan transaksi rutin agar mengetahui manfaatnya sehari-hari.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memakai transaksi asli pada aplikasi yang belum disetujui membahayakan data dan langsung memengaruhi pembukuan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menyusun rekap kegiatan menggunakan lembar kerja daring yang disunting bersama beberapa unit. Dua unit memperbarui berkas yang sama secara bersamaan sehingga beberapa angka tertimpa. Masing-masing unit sudah beberapa kali melakukan pembaruan sejak pagi, dan pimpinan menunggu rekap itu untuk bahan rapat. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya memeriksa riwayat versi dan mengonfirmasi perubahan kepada unit terkait sebelum menggabungkan data.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kompeten dan Akuntabel dalam BerAKHLAK. Riwayat versi pada dokumen kolaboratif dapat membantu menelusuri perubahan yang tertimpa. Konfirmasi kepada unit pemilik data tetap diperlukan agar angka yang digabungkan benar dan lengkap. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menggunakan versi yang terakhir tersimpan karena waktu pengubahannya menunjukkan pembaruan yang paling mutakhir.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena versi terakhir belum tentu benar karena sebagian angka sudah tertimpa, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya meminta masing-masing unit mengirim ulang data melalui surel agar dapat saya rekap.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena data ulang dapat direkap, tetapi prosesnya lebih lambat dan riwayat perubahan tidak dimanfaatkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengembalikan berkas ke versi terakhir yang saya ingat benar agar pekerjaan lebih cepat selesai.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengandalkan ingatan berisiko menghapus pembaruan yang sah, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya membandingkan versi terbaru dengan salinan sebelumnya lalu meminta unit memeriksa angka yang berbeda.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena perbedaan angka diperiksa bersama unit, tetapi perbandingan dengan salinan lama belum menelusuri seluruh perubahan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda membaca unggahan di media sosial yang mengkritik program pelatihan pemerintah dan menyebut seluruh peserta diwajibkan membayar biaya tambahan. Unggahan tersebut ramai dibagikan menjelang pembukaan pendaftaran. Beberapa rekan menanyakan kebenaran informasi itu kepada Anda, dan sebagian sudah meneruskannya ke grup keluarga. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya meneruskan unggahan disertai catatan bahwa informasi itu masih perlu diperiksa oleh pengelola program.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena catatan peringatan tidak mencegah informasi yang belum benar tersebar lebih luas, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengajak rekan menanyakan sumber klaim biaya tambahan kepada pengunggah sebelum membagikannya kembali.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena sumber klaim ditelusuri, tetapi jawaban pengunggah belum tentu sesuai dengan ketentuan resmi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya memeriksa dokumen pendaftaran resmi dan membagikan rujukan tersebut kepada rekan yang meneruskan unggahan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena dokumen resmi menjadi rujukan yang baik, tetapi klaim tersebut belum dikonfirmasi kepada pengelola program, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menuliskan pengalaman mengikuti program serupa agar pembaca memiliki sudut pandang lain.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pengalaman pribadi memberi sudut pandang, tetapi tidak membuktikan ketentuan biaya pada program ini, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya mengonfirmasi klaim itu kepada pengelola berdasarkan ketentuan resmi sebelum menanggapi rekan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Adaptif dalam BerAKHLAK. Klaim biaya perlu diperiksa melalui ketentuan program dan dikonfirmasi kepada pengelola. Cara ini membantu membedakan kritik yang sah dari informasi yang keliru tanpa ikut memperluas klaim yang belum terverifikasi. Jadi, pilihan ini mendapat skor 5."
           }
         ]
       }
