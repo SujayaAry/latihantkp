@@ -1,4 +1,4 @@
-// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (20 soal).
+// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (28 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['anti-radikalisme'] = {
@@ -601,6 +601,246 @@
             "teks": "Bergabung ke grup tertutup tersebut agar dapat mengetahui seluruh aktivitasnya secara langsung.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena bergabung ke ruang tertutup untuk menyelidiki sendiri dapat meningkatkan risiko paparan dan bukan langkah penanganan yang sesuai, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Seusai bermain gim daring, teman Anda diajak masuk grup privat yang mengajak anggotanya menyerang kelompok lain. Ia menganggap ajakan itu candaan dan meminta pendapat Anda. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mengajaknya menolak undangan sambil menjelaskan bahaya ajakan tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah mencegah teman bergabung, tetapi belum menangani akun penyebar, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mendampinginya memblokir pengundang agar kontak itu terputus.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memutus kontak pribadi, tetapi akun tersebut masih dapat menghubungi orang lain, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyarankannya menanyakan maksud ajakan itu kepada pengundang.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membuka interaksi lebih lanjut dengan pengundang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengingatkannya agar berhati-hati sebelum memutuskan bergabung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyerahkan keputusan kepada teman, padahal isi ajakan sudah jelas berbahaya, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengajaknya menolak undangan, menyimpan bukti, dan melaporkan akun.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menghentikan paparan terhadap teman sekaligus menindaklanjuti ajakan kekerasan melalui laporan berbasis bukti, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Di grup persiapan SKD, beredar video yang diduga diedit dengan AI sehingga seorang tokoh tampak mengajak orang membenci pemeluk agama tertentu. Beberapa anggota mulai menyebarkannya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mencari video asli lalu mengirimkan hasil pemeriksaan kepada anggota grup.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah memberikan dasar fakta, tetapi belum meminta penanganan unggahan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memeriksa video asli, meluruskan isi unggahan, dan meminta admin menanganinya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menggabungkan verifikasi, koreksi kepada anggota yang terpapar, dan penanganan unggahan di grup, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta admin menghentikan penyebaran video sambil menunggu pemeriksaan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mencegah penyebaran sementara, tetapi belum meluruskan informasi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan anggota agar menunda membagikan video tersebut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengurangi risiko unggahan meluas, tetapi belum memeriksa dan meluruskan isinya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menanyakan sumber video kepada pengirim melalui pesan pribadi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena baru mencari keterangan dari pengirim tanpa menangani dampaknya di grup, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Panitia relawan mengunggah poster bantuan banjir yang mendahulukan warga dari kelompok tertentu, padahal data kebutuhan korban setara. Anda diminta ikut menyebarkannya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Meminta panitia merevisi poster sebelum Anda membantu menyebarkannya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah poster bermasalah tersebar, tetapi belum memastikan prioritas bantuannya diperbaiki, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengusulkan panitia memeriksa kembali data kebutuhan para korban.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengajak panitia memeriksa data, tetapi belum menanggapi isi poster, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyalurkan bantuan pribadi kepada warga yang terlewat dalam poster.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena bantuan pribadi bermanfaat bagi warga yang terlewat, tetapi tidak menyelesaikan kebijakan panitia yang diskriminatif, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengajak panitia memakai data kebutuhan dan menghapus pesan yang membeda-bedakan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memperbaiki dasar penentuan penerima berdasarkan kebutuhan sekaligus menghapus pesan yang membeda-bedakan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkan panitia bahwa isi poster dapat menimbulkan salah paham.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena sebatas mengingatkan tanpa mengusulkan perbaikan yang jelas, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Menjelang aksi mahasiswa terkait kebijakan pendidikan, sebuah akun mengajak peserta merusak kantor layanan. Teman Anda hendak mengunggah ulang ajakan itu agar aksi ramai. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mencegah teman menyebarkannya, menyimpan bukti, dan menghubungi koordinator aksi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencegah penyebaran ajakan kekerasan dan memberi koordinator bukti untuk segera menanganinya, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mencegah teman menyebarkannya dan mengajaknya menyampaikan aspirasi secara damai.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menghentikan teman serta mengarahkannya pada aksi damai, tetapi belum menindaklanjuti unggahan sumber, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta koordinator menegaskan bahwa aksi akan berlangsung damai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menjaga arah aksi, tetapi belum mencegah teman mengunggah ulang ajakan tersebut, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan kepada teman bahwa perusakan dapat merugikan tujuan aksi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena baru memberikan pertimbangan kepada teman tanpa menindaklanjuti ajakan perusakan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memilih tidak mengikuti aksi dan mengajak teman mempertimbangkan kembali.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menjauh dari aksi tanpa menangani ajakan perusakan yang beredar, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Saat Anda menjadi panitia dialog lintas agama di kampus, pesan anonim menyebut waktu dan lokasi ancaman terhadap acara. Kegiatan akan dimulai sebentar lagi. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Mengusulkan pemindahan acara dan memberitahu panitia tentang pesan itu.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berupaya mengurangi risiko, tetapi keputusan pengamanan dibuat sebelum melibatkan petugas yang berwenang, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta peserta menunggu di luar sambil panitia membahas langkah berikutnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berupaya mengurangi risiko, tetapi keputusan pengamanan dibuat sebelum melibatkan petugas yang berwenang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyimpan pesan, segera menghubungi keamanan, dan mengikuti arahan pengamanan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena ancaman menyebut waktu dan lokasi sehingga perlu segera ditangani petugas keamanan dengan bukti yang tersedia, dan keselamatan harus didahulukan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Segera menghubungi keamanan dan menunda masuknya peserta ke lokasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena cepat melindungi peserta, tetapi belum memastikan pesan tersimpan sebagai bahan pemeriksaan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkan panitia agar lebih waspada selama acara berlangsung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena peringatan kepada panitia terlalu terbatas untuk ancaman yang spesifik dan mendesak, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam siaran langsung yang ditonton teman-teman Anda, seorang kreator mengajak penonton memboikot usaha milik suku tertentu berdasarkan kabar yang belum jelas. Kolom komentar mulai memanas. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menanyakan sumber kabar kepada kreator sebelum menanggapi siaran.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena baru meminta sumber dari kreator tanpa menangani ajakan boikot, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memeriksa kabar, meluruskan informasi, dan melaporkan ajakan kebencian.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memeriksa dasar kabar, menanggapi dampaknya di ruang siaran, dan melaporkan ajakan yang menyasar suatu suku, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengingatkan teman-teman agar tidak ikut menulis komentar yang memanas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meredakan komentar tanpa meluruskan kabar atau menangani ajakan kreator, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Melaporkan siaran dan membagikan hasil pemeriksaan kepada teman-teman.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah melaporkan siaran dan memeriksa kabar, tetapi koreksinya terbatas pada teman-teman Anda, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengajak teman-teman meninggalkan siaran agar tidak ikut terbawa emosi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena melindungi teman yang keluar dari siaran, tetapi membiarkan unggahan tetap beredar, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Teman belajar Anda sering membagikan konten yang memuji kekerasan dan mulai menjauhi teman berbeda agama. Belum ada ajakan atau rencana tindakan darinya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mengajaknya kembali mengikuti kegiatan bersama teman yang beragam.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu menjaga hubungan sosial, tetapi belum memahami perubahan sikapnya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengirimkan bahan bacaan tentang toleransi melalui pesan pribadi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberikan bahan bacaan tanpa mengetahui persoalannya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengajaknya berbicara pribadi dan mendengarkan alasan perubahan sikapnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah membuka dialog yang baik, tetapi belum menyiapkan dukungan lanjutan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkan teman lain agar menjaga percakapan tetap nyaman dengannya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menjaga suasana pertemanan, tetapi tidak mendekati teman yang membutuhkan bantuan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengajaknya bicara pribadi lalu meminta bantuan pembina bila diperlukan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena teman didekati secara pribadi tanpa langsung diberi cap, dan pembina dapat membantu jika dibutuhkan pendampingan lebih lanjut, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Akun donasi untuk korban bencana membagikan tautan ke kanal tertutup yang berisi pembenaran kekerasan terhadap kelompok lain. Tautan itu mulai beredar di grup kelas Anda. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Memeriksa lembaga penggalang dana lalu memberi tahu teman hasilnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memeriksa penggalang dana, tetapi belum menangani tautan yang beredar, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan teman agar tidak membuka tautan dan melaporkan akun.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah memperingatkan teman dan melaporkan akun, tetapi belum menyiapkan rujukan donasi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menghapus tautan dari grup agar percakapan kembali berfokus pada bantuan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menghapus tautan dari grup tanpa menindaklanjuti akun atau memberi penjelasan kepada anggota, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meminta penyebaran tautan dihentikan, menyimpan bukti untuk dilaporkan, dan mengarahkan donasi ke lembaga tepercaya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menghentikan penyebaran di grup, menyimpan bukti kanal bermasalah untuk dilaporkan, dan tetap memberi jalan aman bagi teman yang ingin membantu korban, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyalurkan donasi lewat lembaga lain sambil menghindari tautan tersebut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengamankan donasi pribadi, tetapi belum menangani tautan yang beredar di grup, sehingga mendapat skor 2."
           }
         ]
       }
