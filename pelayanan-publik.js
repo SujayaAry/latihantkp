@@ -1,4 +1,4 @@
-// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (24 soal).
+// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (31 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['pelayanan-publik'] = {
@@ -721,6 +721,216 @@
             "teks": "Menelusuri keluhan tersebut kepada petugas pendaftaran terkait.",
             "bobot": 4,
             "pembahasan": "Pilihan ini juga sangat baik karena menelusuri keluhan kepada petugas terkait dapat membantu mengetahui kondisi sebenarnya, tetapi langkah tersebut lebih bersifat internal dan belum memberikan tanggapan langsung kepada masyarakat, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda membantu pendaftaran daring di sekolah. Seorang orang tua membawa ponsel dan berkas lengkap, tetapi kesulitan mengikuti petunjuk pada formulir. Sikap Anda sebagai petugas pendaftaran adalah ....",
+        "opsi": [
+          {
+            "teks": "Menunjukkan video panduan agar ia dapat mengikuti contoh pengisian.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan contoh, tetapi belum memastikan bagian yang membingungkan sudah dipahami, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengisi formulir untuknya sambil meminta ia memeriksa kebenaran data.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membantu menyelesaikan pendaftaran dan melibatkan orang tua dalam pemeriksaan data, tetapi kesempatan belajar menggunakan layanan lebih terbatas, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyarankan bantuan anggota keluarga agar pengisian terasa lebih mudah.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengalihkan bantuan kepada keluarga ketika pendampingan tersedia di tempat, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mendampinginya mengisi formulir dengan penjelasan singkat pada setiap tahap.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena orang tua mendapat panduan langsung sekaligus tetap terlibat dalam pengisian, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membacakan petunjuk formulir agar ia dapat melanjutkan pengisian sendiri.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengulang petunjuk belum tentu mengatasi kesulitan mengikuti langkahnya, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di meja layanan kampus. Seorang mahasiswa mengeluh karena pengaduannya tentang surat yang terlambat selesai terus mendapat jawaban otomatis selama beberapa hari. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menelusuri nomor pengaduannya kepada petugas yang menangani surat tersebut.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menggunakan pengaduan yang sudah ada untuk mencari perkembangan penanganan secara langsung, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menjelaskan perkiraan waktu penyelesaian berdasarkan standar pelayanan surat kampus.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi gambaran waktu layanan, tetapi belum menjelaskan penyebab keterlambatan kasusnya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membantunya membuat pengaduan baru dengan keterangan masalah yang lebih lengkap.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berusaha memperjelas keluhan, tetapi pengaduan baru dapat menggandakan laporan tanpa menyelesaikan laporan sebelumnya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankannya memeriksa pesan otomatis secara berkala untuk mengetahui perkembangan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mahasiswa kembali diminta menunggu melalui saluran yang belum memberikan jawaban bermakna, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menghubungkannya langsung dengan petugas surat melalui saluran layanan yang tersedia.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membuka akses kepada petugas yang tepat, tetapi mahasiswa masih perlu melanjutkan penelusuran sendiri, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda seorang guru yang segera memulai pelajaran. Seorang orang tua meminta penjelasan panjang tentang perpindahan sekolah anaknya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Meminta orang tua menunggu hingga Anda selesai mengajar di kelas.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membuat orang tua menunggu ketika petugas yang dapat membantu sedang tersedia, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membawanya ke petugas administrasi untuk mendapat penjelasan tentang perpindahan sekolah.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memastikan orang tua terhubung dengan petugas yang sesuai sehingga pelajaran tetap dapat dimulai. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Memberikan lembar persyaratan perpindahan sekolah untuk dipelajari orang tua tersebut.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan informasi awal, tetapi kebutuhan penjelasan lebih lanjut belum terpenuhi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan proses perpindahan terlebih dahulu agar orang tua segera mendapat jawaban.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena penjelasan panjang berpotensi menunda pelajaran meskipun urusan tersebut dapat ditangani petugas administrasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menunjukkan lokasi petugas administrasi yang dapat menjelaskan proses perpindahan sekolah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan arah yang tepat, tetapi orang tua masih perlu mencari petugas sendiri, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda melayani peminjaman buku di perpustakaan umum. Seorang pengunjung Tuli menunjukkan pesan bahwa ia lebih nyaman berkomunikasi melalui tulisan saat menanyakan pembuatan kartu anggota. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Menunjukkan papan persyaratan anggota agar ia dapat membaca informasi yang tersedia.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi akses informasi tertulis, tetapi papan persyaratan belum tentu menjawab pertanyaannya tentang proses, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menjelaskan persyaratan dengan gerakan tangan agar maksudnya lebih mudah dipahami.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena gerakan tangan yang tidak disepakati dapat menimbulkan salah pengertian, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menawarkan bantuan pendampingnya untuk meneruskan penjelasan tentang pembuatan kartu anggota.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengalihkan komunikasi kepada pendamping padahal pengunjung sudah menyampaikan cara agar dapat dilayani langsung, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memberikan lembar panduan tertulis tentang persyaratan dan proses pembuatan kartu anggota.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyediakan informasi tertulis yang lengkap, tetapi belum membuka percakapan mengenai kebutuhan khusus pengunjung, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Melayaninya melalui percakapan tertulis sesuai pertanyaan tentang pembuatan kartu anggota.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menggunakan cara komunikasi yang diminta dan memungkinkan tanya jawab langsung, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda membantu pemeriksaan berkas beasiswa kampus. Teman dekat meminta berkasnya dinyatakan lengkap meski satu dokumen wajib belum diunggah, sedangkan batas pengumpulan masih besok. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Mengarahkannya mengunggah dokumen yang kurang sebelum berkas dinyatakan lengkap.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberi langkah yang jelas untuk melengkapi dokumen dalam waktu yang masih tersedia, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menawarkan pemeriksaan ulang setelah ia memastikan semua dokumen telah diunggah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menjaga ketelitian pemeriksaan dan tetap menawarkan bantuan, tetapi belum menunjukkan dokumen yang perlu dilengkapi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memberinya daftar persyaratan untuk mencocokkan kembali kelengkapan berkas pengajuan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan acuan persyaratan, tetapi pemohon masih harus mencari sendiri kekurangannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyerahkan pemeriksaan berkasnya kepada rekan agar hubungan pertemanan tetap terjaga.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memindahkan pemeriksaan tanpa menjawab permintaan pemohon tentang berkas yang belum lengkap, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankannya meminta kelonggaran kepada ketua panitia karena waktu pengumpulan terbatas.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengarahkan pada kelonggaran ketika persyaratan masih dapat dipenuhi sebelum batas waktu, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di perpustakaan sekolah. Seorang siswa dipanggil karena tercatat belum mengembalikan buku, tetapi bukti pengembaliannya cocok dengan buku yang sudah berada di rak. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Membantu siswa menyampaikan bukti kepada kepala perpustakaan untuk diperiksa kembali.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membawa bukti kepada penanggung jawab untuk penyelesaian, tetapi menambah tahap pemeriksaan ketika kesesuaian bukti sudah diketahui, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memberikan catatan keterangan agar siswa dapat menjelaskan kesalahan saat ditagih.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi pegangan bagi siswa, tetapi catatan yang keliru masih dapat memicu penagihan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta siswa menyimpan bukti sampai pemeriksaan rutin peminjaman dilakukan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena siswa masih dibebani menjaga bukti sambil menunggu kesalahan layanan ditangani, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memperbaiki catatan peminjaman siswa berdasarkan bukti pengembalian yang telah cocok.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena kesalahan yang sudah terbukti langsung diperbaiki pada sumber datanya, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menghentikan penagihan sementara sambil menunggu pembaruan data pada akhir pekan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menghentikan dampak sementara, tetapi perbaikan data ditunda, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengelola meja informasi beasiswa di kampus. Banyak mahasiswa salah memahami istilah persyaratan pada poster sehingga berulang kali membawa dokumen yang berbeda dari kebutuhan. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Membuka sesi penjelasan bersama bagi mahasiswa yang masih bingung dengan persyaratan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memungkinkan penjelasan bersama, tetapi jangkauannya terbatas pada mahasiswa yang mengikuti sesi, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengusulkan poster berbahasa sederhana disertai contoh dokumen yang sesuai persyaratan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memperbaiki sumber kebingungan melalui bahasa sederhana dan contoh dokumen sehingga manfaatnya menjangkau banyak mahasiswa. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Memberikan penjelasan dengan contoh setiap kali mahasiswa menanyakan persyaratan tersebut.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan penjelasan yang sesuai kebutuhan, tetapi bantuan masih bergantung pada mahasiswa yang bertanya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Membagikan tautan ketentuan lengkap agar mahasiswa dapat membaca penjelasan lebih lanjut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menambah informasi bacaan yang belum tentu lebih mudah dipahami, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menandai istilah penting pada poster agar mahasiswa lebih teliti saat membacanya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memperjelas tampilan istilah tanpa membantu mahasiswa memahami maknanya, sehingga mendapat skor 1."
           }
         ]
       }
