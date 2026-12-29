@@ -1,4 +1,4 @@
-// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (24 soal).
+// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (33 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['profesionalisme'] = {
@@ -721,6 +721,276 @@
             "teks": "Mengabari peserta bahwa sertifikat akan diganti setelah semua laporan terkumpul.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena memberi informasi kepada peserta tanpa segera menangani kesalahan yang mendesak, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Atasan menugaskan Anda menjadi pembicara dalam seminar nasional yang diselenggarakan instansi. Pengalaman kerja Anda sesuai dengan topik seminar, tetapi selama ini Anda hanya pernah memaparkan materi di hadapan tim kecil. Seorang rekan senior jauh lebih terbiasa tampil di forum besar dan pernah menjadi pembicara serupa. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya berlatih secara mandiri setelah menerima tugas dan memperoleh gambaran peserta seminar dari panitia.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena persiapan sudah dilakukan, tetapi latihan mandiri tidak disertai umpan balik, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menerima tugas itu dengan menyiapkan materi untuk dilatih di hadapan rekan yang memberi umpan balik.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kompeten dan Akuntabel dalam BerAKHLAK. Materi seminar sesuai dengan kompetensi Anda. Latihan disertai umpan balik membantu mengembangkan kemampuan menyampaikan materi. Menggantungkan kesediaan pada adanya bimbingan formal membatasi inisiatif pengembangan diri. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mengusulkan rekan senior menjadi pembicara karena ia lebih percaya diri di forum besar.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengalihkan tugas kepada rekan senior melewatkan kesempatan mengembangkan kemampuan Anda, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya bersedia menjadi pembicara apabila tersedia kesempatan mengikuti bimbingan sebelum kegiatan seminar dimulai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena ada kemauan belajar, tetapi kesediaan digantungkan pada tersedianya bimbingan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menimbang kemungkinan menerima tugas karena saya belum cukup percaya diri berbicara di forum besar.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena keraguan membuat penugasan yang sesuai dengan pengalaman Anda tidak segera dijawab, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ketua tim penerbitan dokumen elektronik di sebuah instansi. Sejumlah dokumen yang baru diterbitkan ternyata memuat tanggal yang keliru. Saat ditelusuri, kolom pemeriksaan akhir pada lembar kendali masih kosong. Sebagian penerima sudah menggunakan dokumen tersebut, dan beberapa di antaranya mulai menanyakan keabsahannya kepada tim Anda. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengoreksi dokumen yang keliru bagi seluruh penerima dan memastikan pemeriksaan akhir dipenuhi pada penerbitan berikutnya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Kompeten dalam BerAKHLAK. Kolom kosong belum membuktikan pemeriksaan dilewati. Ketua tim perlu memastikan fakta dalam kronologi, mengatur koreksi dokumen yang telah beredar, dan menjaga agar tahapan pemeriksaan terlaksana pada penerbitan berikutnya. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mengoordinasikan perbaikan dokumen yang telanjur terbit setelah menyampaikan kronologinya kepada anggota.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena perbaikan dikoordinasikan, tetapi pencegahan pada penerbitan berikutnya belum dipastikan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengingatkan tim agar lebih teliti dan menyerahkan penanganan kesalahan kepada petugas penerbitan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyerahkan penanganan kepada petugas membuat tanggung jawab ketua tim tidak dijalankan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meminta tim menyusun daftar dokumen keliru sebagai dasar laporan perkembangan perbaikan kepada pimpinan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena daftar dan laporan membantu pemantauan, tetapi belum langsung mengoreksi dokumen bagi penerima, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengganti petugas penerbitan dengan anggota lain yang lebih teliti agar kesalahan tidak terulang.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengganti petugas sebelum penyebabnya jelas tidak memperbaiki dokumen yang sudah beredar, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengikuti uji kompetensi jabatan dan belum lulus, sementara dua rekan seangkatan Anda berhasil. Saat menelaah hasil ujian, Anda mendapati nilai terendah pada bagian penyelesaian kasus. Selama ini pekerjaan Anda lebih banyak bersifat administratif. Uji kompetensi itu dapat diikuti kembali pada periode berikutnya. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya mempelajari kembali seluruh materi uji secara teratur sampai kesempatan berikutnya tiba.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena belajar teratur sudah baik, tetapi mengulang semua materi belum memprioritaskan bagian terlemah, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menyadari kelemahan saya, tetapi pekerjaan administratif sehari-hari membuat waktu belajar saya sangat terbatas.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kelemahan sudah disadari, tetapi kesibukan dijadikan alasan sehingga belum ada rencana perbaikan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya mengikuti uji berikutnya dengan lebih bersemangat karena kegagalan pertama itu hal yang wajar.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena semangat mencoba lagi itu positif, tetapi belum disertai cara meningkatkan kemampuan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyusun rencana belajar analisis kasus yang latihannya diuji oleh rekan yang sudah lulus lebih dulu.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kompeten dan Adaptif dalam BerAKHLAK. Hasil ujian menunjukkan bagian yang perlu ditingkatkan. Latihan terarah pada analisis kasus dengan umpan balik rekan yang sudah lulus lebih sesuai dengan kebutuhan dibandingkan mengulang semua materi tanpa prioritas. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menunggu instansi mengadakan bimbingan khusus sebelum mendaftar uji kompetensi itu lagi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menunggu bimbingan khusus menunjukkan sikap pasif terhadap pengembangan diri, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ketua tim beranggotakan enam orang. Seorang anggota senior beberapa kali menyerahkan hasil kerja di luar standar sehingga anggota lain harus memperbaikinya. Anda belum mengetahui penyebabnya, dan beberapa anggota mulai mengeluhkan beban tambahan itu kepada Anda. Anggota senior tersebut sebelumnya dikenal teliti. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya mengajak anggota lain memeriksa tambahan setiap pekerjaan yang diselesaikan oleh rekan senior itu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pemeriksaan tambahan membantu mutu, tetapi tidak mengatasi penyebab dan dapat mempermalukan rekan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menyampaikan contoh hasil yang perlu diperbaiki dan meminta anggota tersebut melakukan koreksi sesegera mungkin.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena koreksi diminta dengan contoh yang jelas, tetapi penyebab masalah belum digali, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya membahas hasil kerjanya secara pribadi untuk menggali penyebab sebelum menentukan target perbaikan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Harmonis dalam BerAKHLAK. Penanganan pribadi memungkinkan ketua tim memahami penyebab ketidaksesuaian dan mengarahkan perbaikan secara spesifik. Target yang jelas memudahkan pemantauan hasil perbaikan. Pemeriksaan tambahan dapat membantu mutu, tetapi belum mengatasi sumber masalah. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menjelaskan kembali standar kerja pada rapat tim dan memantau hasil pekerjaan setiap anggota.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena standar diingatkan kepada tim, tetapi masalah anggota tersebut tidak ditangani secara khusus, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyerahkan penanganan masalah kepada atasan karena yang bersangkutan lebih senior daripada saya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyerahkan langsung kepada atasan menunjukkan ketua tim menghindari tanggung jawabnya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Saat berbelanja bersama keluarga di sebuah toko perabot, Anda tidak sengaja menjatuhkan mangkuk pajangan hingga pecah. Tidak ada pegawai toko yang melihat kejadian tersebut. Anak Anda menyaksikannya, dan harga mangkuk itu cukup mahal. Keluarga Anda masih harus membeli beberapa barang lain di toko itu. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menunggu petugas toko mendatangi lorong tersebut sebelum menceritakan kejadian yang baru saja berlangsung.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena Anda bersedia bercerita, tetapi hanya menunggu sampai petugas datang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meninggalkan lorong tersebut sebelum petugas toko datang karena mangkuk itu jatuh tidak sengaja.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meninggalkan lokasi berarti menghindari tanggung jawab dan memberi contoh buruk kepada anak, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya memberi tahu petugas bahwa ada pajangan pecah agar segera dibersihkan dan tidak melukai pengunjung.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena keselamatan pengunjung diperhatikan, tetapi Anda tidak mengakui bahwa Andalah yang memecahkannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyampaikan kejadian itu kepada kasir dan menanyakan jumlah penggantian yang perlu saya bayarkan kepada pihak toko.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena kejadian diakui dan penggantian ditanyakan, tetapi penanganan pecahan di lokasi belum segera diupayakan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menjelaskan kejadian itu kepada pegawai toko dengan kesediaan mengganti kerugian sesuai ketentuan toko.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Loyal dalam BerAKHLAK. Kejujuran dan tanggung jawab tetap berlaku saat tidak ada yang mengawasi. Menghubungi petugas memungkinkan penanganan pecahan secara aman dan penyelesaian kerugian sesuai kebijakan toko. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru terpilih menjadi ketua karang taruna di desa Anda dan harus menyusun pengurus masa bakti tiga tahun dalam waktu satu bulan. Seorang donatur yang banyak membantu saat pemilihan meminta keponakannya dijadikan bendahara dan menjanjikan bantuan dana kegiatan setiap tahun. Keponakannya belum pernah aktif di karang taruna. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menjelaskan bahwa pengurus dipilih terbuka dan mempersilakan keponakannya mendaftar seperti anggota lain.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Harmonis dalam BerAKHLAK. Bantuan dana itu ditawarkan sebagai imbalan atas jabatan bagi orang yang belum pernah aktif. Menegaskan pemilihan terbuka dan mempersilakan keponakannya mendaftar seperti anggota lain menolak titipan tanpa menutup hak siapa pun, sedangkan menolak lalu bermusyawarah benar tetapi tidak menjelaskan aturan mainnya kepada donatur. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meminta pendapat ketua sebelumnya tentang cara menjawab permintaan dari donatur itu.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meminta pendapat membantu pertimbangan, tetapi Anda belum mengambil sikap sebagai ketua, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menjadikannya pengurus sebagai wakil bendahara agar bantuan dana donatur tetap dapat dipakai oleh karang taruna kami.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena jabatan tetap diberikan demi dana sehingga keputusan masih dipengaruhi titipan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menolak permintaan itu dengan sopan dan menetapkan bendahara lewat musyawarah para anggota.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena titipan ditolak dan musyawarah ditempuh, tetapi aturan pemilihan belum dijelaskan kepada donatur, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menjadikannya pengurus sebagai bendahara karena bantuan dana itu bermanfaat bagi kegiatan karang taruna.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menukar jabatan bendahara dengan bantuan dana menimbulkan konflik kepentingan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas administrasi di kantor kecamatan. Keluarga meminta Anda segera mendampingi orang tua mengurus dokumen penting yang batas pengurusannya jatuh pada hari itu. Di kantor, satu berkas juga harus selesai pada hari yang sama. Anda dan seorang rekan menangani berkas itu secara bergantian, sedangkan keluarga belum dapat memastikan kapan urusan tersebut selesai. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengajak keluarga menentukan waktu lain untuk pengurusan dokumen setelah menjelaskan kondisi saya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pekerjaan tetap terjaga, tetapi dokumen orang tua berisiko melewati batas pengurusan hari itu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengatur sendiri waktu meninggalkan kantor dan baru mengabari rekan setelahnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pergi tanpa izin dan baru memberi kabar setelahnya melanggar disiplin serta membebani rekan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menyerahkan berkas beserta catatan proses kepada rekan setelah atasan mengizinkan saya berangkat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Kolaboratif dalam BerAKHLAK. Waktu kembali belum pasti. Dengan izin atasan, serah terima kepada rekan yang juga menangani berkas menjaga kelanjutan pekerjaan tanpa bergantung pada waktu kepulangan Anda. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meninggalkan kantor dengan membawa berkas dinas agar dapat mengerjakannya selama urusan keluarga berlangsung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membawa berkas dinas ke luar kantor berisiko terhadap keamanan dan penyelesaiannya, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya meminta izin atasan untuk mendampingi orang tua dan menyiapkan waktu penyelesaian berkas sepulangnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena izin diminta kepada atasan, tetapi penyelesaian berkas bergantung pada waktu pulang yang belum pasti, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Hasil evaluasi unit Anda menunjukkan waktu penyelesaian layanan terus meningkat dari bulan ke bulan. Menjelang rapat bulanan, Anda melihat sejumlah berkas kembali mengantre di meja pemeriksa setelah berpindah bagian, padahal isinya tidak berubah. Rekan-rekan menganggap hal itu sudah menjadi alur yang biasa. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menyarankan perbaikan alur berdasarkan temuan yang saya dokumentasikan beserta kesediaan membantu.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Akuntabel dan Kompeten dalam BerAKHLAK. Pola antrean berulang perlu dikaji berdasarkan fakta sebelum diajukan sebagai usulan perbaikan. Mendokumentasikan temuan dan menawarkan bantuan pelaksanaan menunjukkan inisiatif sekaligus tanggung jawab atas perbaikan proses. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya melaporkan keterlambatan itu kepada pimpinan dan menunggu arahan perbaikan darinya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena masalah dilaporkan, tetapi Anda hanya menunggu arahan tanpa menyertakan usulan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya mengutamakan penyelesaian target bagian sendiri karena perubahan alur layanan merupakan tanggung jawab pimpinan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena target sendiri terjaga, tetapi masalah layanan yang Anda lihat diabaikan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengusulkan evaluasi alur layanan secara menyeluruh agar rangkaian pemeriksaan berulang dapat ditinjau.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena evaluasi menyeluruh diusulkan, tetapi temuan belum didokumentasikan dan bantuan belum ditawarkan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengusulkan pelatihan petugas mengenai standar waktu layanan agar alur pemeriksaan dapat ditinjau.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pelatihan dapat membantu, tetapi belum tentu menyentuh penyebab antrean berulang, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda staf pengelola perpustakaan daerah. Jumlah kunjungan terus menurun, dan beberapa bagian memiliki pendapat berbeda mengenai penyebabnya. Petugas sirkulasi melihat ruang baca makin sepi, sementara pengelola kegiatan melaporkan kelas akhir pekan tetap penuh peserta. Pimpinan belum meminta usulan perbaikan dari staf. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menganalisis data kunjungan dari bagian saya dan mengajukan usulan kepada pimpinan untuk dipertimbangkan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena usulan berbasis data sudah diajukan, tetapi hanya mencakup informasi dari satu bagian, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mencatat beberapa gagasan untuk disampaikan bila pimpinan kelak meminta usulan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena gagasan disiapkan, tetapi baru disampaikan jika diminta, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menghimpun data dan masukan lintas bagian untuk menyusun usulan perbaikan yang dapat diajukan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kompeten dan Akuntabel dalam BerAKHLAK. Penyebab penurunan kunjungan mungkin melibatkan beberapa bagian. Menggabungkan data dan masukan sebelum mengusulkan perbaikan memperkuat dasar analisis. Gagasan dari satu bagian tetap berguna, namun cakupan informasi lebih terbatas. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya melaksanakan pekerjaan rutin karena perubahan program masih menjadi kewenangan pimpinan perpustakaan daerah.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tetap bekerja rutin tanpa memberi masukan membiarkan penurunan kunjungan berlanjut, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengusulkan kepada pimpinan pertemuan evaluasi agar setiap bagian dapat menyampaikan masukan perbaikan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pertemuan lintas bagian diusulkan, tetapi Anda belum menyiapkan data dan usulan perbaikan, sehingga mendapat skor 3."
           }
         ]
       }
