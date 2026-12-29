@@ -1,4 +1,4 @@
-// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (39 soal).
+// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (46 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['jejaring-kerja'] = {
@@ -1171,6 +1171,216 @@
             "teks": "Meneruskan tawarannya kepada pengurus komunitas untuk dibahas kemungkinan kerja samanya.",
             "bobot": 4,
             "pembahasan": "Pilihan ini juga baik karena membawa peluang kepada pengurus yang dapat menindaklanjutinya, tetapi belum menggali bentuk kerja sama yang ditawarkan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru bergabung dalam tim pelayanan keliling yang melibatkan beberapa unit. Rekan dari unit mitra biasa membicarakan pengalaman lapangan saat makan siang bersama. Anda beberapa kali diajak, tetapi belum akrab dan merasa kurang percaya diri untuk ikut bertukar pengalaman karena baru sebentar bertugas di lapangan. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya ingin ikut berkumpul, hanya saja saya masih sungkan berbicara dengan rekan yang belum akrab.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena keinginan untuk bergabung sudah ada, tetapi rasa sungkan membuat hubungan kerja belum terbangun, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya bergabung saat makan siang dan bertukar pengalaman lapangan sesuai hal yang saya ketahui.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Harmonis dalam BerAKHLAK. Kesempatan informal dapat digunakan untuk membentuk hubungan kerja dan berbagi pengalaman. Keterlibatan aktif memperkuat pemahaman lintas unit dan mempermudah koordinasi berikutnya, sementara menyimak saja memberikan kontribusi yang lebih terbatas. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya ikut berkumpul dan lebih banyak menyimak pengalaman rekan dari unit lain.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena Anda hadir dan belajar dari rekan lain, tetapi kontribusi dalam bertukar pengalaman masih terbatas, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengajak beberapa rekan berbincang secara pribadi tentang kendala yang pernah mereka hadapi.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena hubungan dibangun secara pribadi, tetapi kesempatan mengenal tim secara bersama-sama terlewat, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mempelajari pengalaman lapangan melalui catatan internal agar cukup siap bekerja secara mandiri di lapangan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membaca catatan menambah pengetahuan, tetapi Anda menghindari interaksi dengan rekan lintas unit, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru dilantik sebagai manajer proyek pengembangan perangkat lunak untuk sebuah instansi pemerintah. Seluruh anggota tim terampil, tetapi tiga orang di antaranya tampak kurang bersemangat dan hanya mengerjakan yang diminta. Saat membahas proyek berikutnya, ketiganya menyerahkan seluruh keputusan kepada Anda meski pernah menangani proyek serupa. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya melaporkan ketiga anggota itu kepada pimpinan agar diberi teguran sesuai ketentuan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena teguran tanpa menggali penyebab dapat makin menurunkan semangat dan merusak kepercayaan tim, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menjanjikan penghargaan khusus bagi anggota yang berprestasi paling tinggi pada saat proyek ini selesai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena penghargaan dapat memotivasi, tetapi hanya menyasar prestasi tertinggi dan baru diberikan saat proyek selesai, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengajak tim menyusun rencana kerja berdasarkan usulan yang mereka sampaikan dalam pertemuan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Harmonis dalam BerAKHLAK. Ketiganya berpengalaman tetapi belum mengambil peran dalam perencanaan. Mengundang masukan memberi mereka kesempatan memengaruhi keputusan tim. Penetapan target saja belum membuka ruang tersebut. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menetapkan target yang jelas bagi setiap anggota dan memantau kemajuannya secara berkala.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena target dan pemantauan memperjelas tanggung jawab, tetapi belum membuka ruang bagi mereka untuk ikut memutuskan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya memberi perhatian lebih kepada anggota yang rajin agar anggota lain ikut terdorong bekerja.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena perhatian yang tidak merata dapat menimbulkan kecemburuan dan membuat ketiganya merasa diabaikan, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengoordinasikan tim dokumentasi kegiatan desa. Dua anggota baru belum berpengalaman mewawancarai narasumber, sehingga rekan lain meminta mereka hanya menangani peralatan. Keduanya ingin mencoba menjadi pewawancara, sementara kegiatan wawancara pertama dengan para tokoh desa sudah direncanakan dalam waktu dekat. Rekan-rekan lain khawatir hasil wawancaranya kurang baik. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya membagi peran wawancara berdasarkan hasil latihan berpasangan dengan anggota yang lebih berpengalaman.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Kompeten dalam BerAKHLAK. Latihan berpasangan membuka peluang kontribusi sekaligus memanfaatkan pengalaman anggota lain. Pembagian peran berdasarkan hasil latihan memberi dasar objektif bagi keputusan tim dan mengembangkan kemampuan anggota baru. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menempatkan keduanya pada tugas teknis agar pewawancara berpengalaman dapat bekerja lebih fokus.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena hasil wawancara lebih aman, tetapi kedua anggota baru kehilangan kesempatan belajar, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meminta keduanya mempelajari teknik wawancara secara mandiri sebelum bergabung dalam pembagian tugas wawancara tim.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena belajar mandiri berguna, tetapi tanpa pendampingan dan latihan bersama kemampuan mereka sulit berkembang serta teruji, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya memberi kesempatan keduanya mencoba wawancara latihan bersama anggota lain sebelum membagi tugas.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena latihan bersama memberi kesempatan mencoba, tetapi dasar pembagian tugas setelah latihan belum ditegaskan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menawarkan peran pewawancara cadangan jika keduanya mampu menunjukkan kesiapan saat latihan tim.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena peluang tetap diberikan, tetapi keduanya hanya ditempatkan sebagai cadangan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengelola program magang di sebuah balai pelatihan kerja. Tiga perusahaan mitra belum mengonfirmasi jumlah peserta magang yang dapat mereka terima pada periode berikutnya. Perjanjian kerja sama dengan ketiganya segera berakhir, sementara jadwal pelatihan peserta sedang disusun. Selama ini komunikasi dengan mitra hanya dilakukan melalui surat. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menyiapkan rencana penempatan peserta berdasarkan kapasitas mitra pada periode magang tahun sebelumnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena data tahun sebelumnya dapat menjadi acuan awal, tetapi belum tentu sesuai dengan kapasitas mitra saat ini, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menunggu penawaran dari perusahaan mitra karena kerja sama selama ini berjalan cukup baik.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena bersikap menunggu berisiko membuat perjanjian berakhir dan peserta tidak memperoleh tempat magang, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengirimkan formulir konfirmasi kepada mitra agar rencana kebutuhan peserta dapat dihimpun bersama.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena formulir membantu menghimpun data, tetapi komunikasi tertulis satu arah belum membuka pembahasan kelanjutan kerja sama, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menghubungi setiap mitra untuk membahas kapasitas penerimaan sebagai dasar tindak lanjut kerja sama.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Akuntabel dalam BerAKHLAK. Koordinasi langsung membantu tim mengetahui perubahan kapasitas mitra sebelum menyusun jadwal. Kesepakatan tindak lanjut memperjelas komitmen bersama. Perkiraan dari periode sebelumnya belum tentu mencerminkan kebutuhan baru. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meminta mitra meninjau kembali perjanjian lama dan mengembalikan tanggapannya sebelum masa kerja sama berakhir.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mitra diminta menanggapi sebelum tenggat, tetapi pembahasan hanya berpatokan pada perjanjian lama dan bukan pada kapasitas terbaru, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Dua unit pengelola data di instansi Anda digabung menjadi satu tim, dan Anda ditunjuk sebagai koordinatornya. Masing-masing unit menggunakan format pencatatan yang berbeda. Pegawai lama dari kedua unit menilai format mereka sendiri lebih baik, sedangkan tim gabungan harus segera menghasilkan laporan pertama. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya membandingkan kedua format dengan perwakilan unit untuk menetapkan satu format beserta pembagian kerjanya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Adaptif dalam BerAKHLAK. Melibatkan perwakilan kedua unit mempertemukan pengetahuan mereka dan mengurangi resistensi terhadap sistem baru. Format yang disepakati membantu anggota bekerja dengan acuan yang sama. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meminta kedua unit mendemonstrasikan cara pencatatannya sebelum menetapkan satu format yang dipakai oleh seluruh tim.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena kedua unit dilibatkan melalui peragaan, tetapi pembagian kerja belum diatur dan prosesnya memakan waktu lebih lama, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menggunakan format laporan dari satu unit sambil meminta unit lain menyampaikan masukan tertulis.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena laporan dapat segera dikerjakan, tetapi pemilihan format sepihak berisiko menimbulkan penolakan meskipun masukan tetap diminta, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya meminta pimpinan menetapkan satu format agar perbedaan pendapat tidak memperlambat penyusunan laporan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyerahkan keputusan kepada pimpinan menunjukkan Anda belum menjalankan peran sebagai koordinator, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya membagi pekerjaan berdasarkan cara yang sudah dikuasai masing-masing unit untuk laporan berikutnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pekerjaan tetap berjalan, tetapi perbedaan format terus dipertahankan dan tim tidak menyatu, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda pegawai senior di sebuah divisi. Tiga rekan meminta Anda menyampaikan keluhan mereka bahwa ketua divisi sering memberi tugas tanpa menjelaskan tujuannya, sehingga hasil kerja kerap harus diulang. Mereka khawatir menyampaikan hal itu sendiri. Anda belum pernah mengalami kejadian serupa dengan ketua divisi. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengusulkan pembahasan kejelasan penugasan dalam evaluasi tim dengan merahasiakan identitas rekan-rekan yang mengeluh.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena identitas rekan terlindungi dan masalah dibahas, tetapi contoh kendalanya belum diklarifikasi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengklarifikasi contoh kendalanya dengan rekan dan menyampaikan masukan kepada ketua divisi secara pribadi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Harmonis dalam BerAKHLAK. Keterangan yang lebih lengkap membuat masukan tidak hanya berdasarkan dugaan. Penyampaian pribadi membantu menjaga kepercayaan rekan sekaligus memberi ketua divisi kesempatan menjelaskan atau memperbaiki cara penugasan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya merasa perlu menyampaikan keluhan itu, tetapi sungkan karena belum pernah mengalami kendala serupa.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena Anda menyadari perlunya menyampaikan keluhan, tetapi rasa sungkan membuat masalah tidak tertangani, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meneruskan keluhan ketiga rekan itu melalui forum evaluasi kerja agar segera mendapat tanggapan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena keluhan diteruskan agar cepat ditanggapi, tetapi belum diklarifikasi dan dapat membuat ketua divisi merasa dipojokkan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengarahkan rekan menyampaikan masukannya melalui forum evaluasi kerja yang tersedia di kantor.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena rekan diarahkan ke saluran resmi, tetapi Anda tidak membantu memperjelas atau menyampaikan masalahnya, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ketua tim penyusun anggaran tahunan di sebuah instansi. Seorang anggota menyampaikan keinginan mundur dari tim karena kesulitan mengikuti pekerjaan dan kerap dikeluhkan rekan lain. Beberapa tugasnya belum selesai, padahal penyusunan anggaran sudah memasuki tahap akhir. Selama ini ia jarang meminta bantuan. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menyerahkan beberapa tugasnya kepada anggota berpengalaman agar tenggat tim masih dapat dicapai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena tenggat lebih aman, tetapi kesulitan anggota tidak ditangani dan beban rekan bertambah, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyesuaikan pembagian pekerjaan sambil memberikan contoh penyelesaian tugas yang selama ini menjadi kesulitannya di tim.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pembagian kerja disesuaikan dan contoh diberikan, tetapi penyebab kesulitannya belum dibicarakan bersama, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengambil alih beberapa tugasnya sendiri agar tenggat tim masih dapat dicapai tepat waktu.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengambil alih sendiri hanya mengatasi tenggat sesaat dan tidak mengembangkan kemampuan anggota, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya membicarakan kesulitannya untuk mengatur pendampingan pada bagian pekerjaan yang belum dikuasainya itu.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Kolaboratif dan Harmonis dalam BerAKHLAK. Pendampingan berdasarkan kendala yang dialami memungkinkan anggota kembali berkontribusi dan membantu penyelesaian tugas. Pengalihan pekerjaan dapat mengatasi tenggat sementara, tetapi belum meningkatkan kemampuan anggota yang menghadapi kesulitan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mengajaknya mempertimbangkan kembali keinginan mundur dan memberi waktu untuk memikirkan keputusan itu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberi waktu untuk berpikir menghargai keputusannya, tetapi kesulitan dan tugas yang tertunda belum teratasi, sehingga mendapat skor 2."
           }
         ]
       }
