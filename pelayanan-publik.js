@@ -1,4 +1,4 @@
-// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (31 soal).
+// Bank soal TKP Pelayanan Publik - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (38 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['pelayanan-publik'] = {
@@ -931,6 +931,216 @@
             "teks": "Menandai istilah penting pada poster agar mahasiswa lebih teliti saat membacanya.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena memperjelas tampilan istilah tanpa membantu mahasiswa memahami maknanya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas layanan pelanggan di sebuah perusahaan telekomunikasi. Seorang pelanggan mempermasalahkan tagihan layanan tambahan yang menurutnya tidak pernah ia aktifkan. Sistem hanya menampilkan tanggal aktivasi tanpa keterangan cara pengaktifannya. Pelanggan itu sudah pernah menelepon dan hanya mendapat penjelasan mengenai tanggal tersebut, sehingga ia tampak kesal. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menjelaskan bahwa tanggal aktivasi yang tercatat menandakan pelanggan pernah menyetujui layanan itu.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena tanggal aktivasi belum membuktikan adanya persetujuan pelanggan dan penjelasan ini berisiko memperkeruh keluhan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengajukan penelusuran tagihan dengan nomor pengaduan berdasarkan kronologi keluhan yang saya catat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Akuntabel dalam BerAKHLAK. Bukti mengenai cara aktivasi belum tersedia. Penelusuran yang terdokumentasi membantu memastikan penyebab tagihan dan memberi pelanggan jalur pemantauan. Penghentian layanan hanya mencegah biaya lanjutan; sengketa tagihan sebelumnya belum terselesaikan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya memahami keberatan itu, tetapi menunggu ia menunjukkan bukti lebih dulu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena keberatan sudah diterima, tetapi beban pembuktian dialihkan kepada pelanggan padahal data aktivasi ada pada penyedia layanan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menjelaskan catatan aktivasi, lalu mengarahkan pelanggan mengajukan sanggahan melalui bagian pengaduan resmi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pelanggan diberi penjelasan dan jalur resmi, tetapi ia masih harus mengurus sendiri sanggahannya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menawarkan penghentian layanan tambahan agar pelanggan tidak dikenakan biaya pada bulan berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena penghentian layanan mencegah biaya berikutnya, tetapi sengketa atas tagihan yang sudah muncul belum terselesaikan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas loket peminjaman alat olahraga milik pemerintah daerah. Seorang pengurus klub yang sering meminjam meminta jatah peminjamannya didahulukan untuk persiapan latihan timnya. Jumlah peralatan terbatas, dan beberapa klub lain sudah mendaftar lebih dahulu sesuai urutan. Pengurus itu menyebut klubnya selalu tertib mengembalikan alat. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengajak klub lain menukar jadwal demi mengutamakan klub yang sudah sering meminjam alat.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menggeser jadwal klub lain demi pelanggan yang sering meminjam mengurangi keadilan bagi mereka yang lebih dahulu mendaftar, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya memberikan alat kepada klub tersebut karena mereka selama ini tertib mengembalikan barang pinjaman.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena ketertiban mengembalikan alat tidak membenarkan pelanggaran urutan, sehingga hak klub lain terabaikan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya memeriksa kembali jadwal pengembalian alat untuk memberikan perkiraan waktu peminjaman yang lebih pasti kepadanya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena perkiraan waktu yang lebih pasti membantu klub tersebut, tetapi belum langsung menawarkan pilihan jadwal yang tersedia, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mencatat kebutuhan klub tersebut sebagai bahan penyesuaian jadwal peminjaman untuk periode berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena kebutuhan klub diperhatikan untuk periode berikutnya, tetapi persiapan latihan yang sekarang belum terjawab, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menawarkan pilihan jadwal yang masih tersedia kepada pengurus klub sesuai urutan peminjaman yang berlaku.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Akuntabel dalam BerAKHLAK. Peminjaman perlu mengikuti urutan yang telah berlaku. Pilihan jadwal tersedia menjawab kebutuhan klub tanpa mengurangi hak peminjam lain. Meminta pengguna lain mengalah karena kedekatan dengan pemohon berisiko mengurangi keadilan pelayanan. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda dokter di sebuah rumah sakit daerah. Seorang pasien yang baru menerima hasil pemeriksaan tampak terdiam dan berulang kali menanyakan penjelasan yang sama. Di luar ruang praktik, antrean pasien berikutnya cukup panjang, sedangkan rencana perawatan pasien itu masih perlu Anda jelaskan. Keluarga yang mendampinginya juga tampak bingung. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menjelaskan informasi itu secara bertahap setelah memberi pasien waktu sejenak untuk menenangkan diri.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Harmonis dalam BerAKHLAK. Pasien menunjukkan kesulitan menerima informasi. Penjelasan bertahap dan pemeriksaan pemahaman membantu pasien mengikuti proses komunikasi sesuai kebutuhannya. Ringkasan tertulis bermanfaat sebagai pelengkap penjelasan langsung. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menyerahkan penjelasan lanjutan kepada perawat karena pasien berikutnya sudah cukup lama menunggu.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena penjelasan rencana perawatan merupakan tanggung jawab dokter, sedangkan antrean bukan alasan untuk melepaskannya saat pasien masih bingung, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menyampaikan pokok informasi dengan bahasa sederhana dan memberikan kesempatan pasien mengajukan beberapa pertanyaan lanjutan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena bahasa sederhana dan kesempatan bertanya membantu pemahaman, tetapi pasien belum diberi waktu untuk menenangkan diri, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menenangkan pasien dengan menyampaikan bahwa petugas siap membantu seluruh proses perawatannya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena dukungan emosional memang menenangkan, tetapi informasi yang dibutuhkan pasien belum dijelaskan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya memberikan ringkasan tertulis untuk dibaca pasien bersama keluarganya setelah konsultasi selesai dilakukan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena ringkasan tertulis berguna sebagai pelengkap, tetapi tidak menggantikan penjelasan langsung kepada pasien dan keluarganya, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas pengaduan lampu penerangan jalan di dinas perhubungan. Seorang warga sudah tiga kali melaporkan lampu yang padam di dekat persimpangan ramai, tetapi setiap kali hanya menerima pemberitahuan bahwa pengaduan sedang diproses. Tim lapangan belum memberi jadwal pemeriksaan, dan warga itu kini menghubungi Anda dengan nada kecewa. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mencatat kembali lokasi lampu dan meneruskan pengaduan kepada tim lapangan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena laporan memang diteruskan, tetapi warga tetap tidak memperoleh kepastian kapan akan mendapat kabar, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menjelaskan kendala penanganan pengaduan serta menyarankan warga mengawasi pemberitahuan melalui aplikasi resmi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena warga mengetahui kendalanya, tetapi ia kembali diminta memantau sendiri tanpa tindak lanjut yang pasti, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menelusuri status laporan itu dengan tim lapangan agar warga memperoleh waktu pembaruan yang pasti.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Kolaboratif dalam BerAKHLAK. Warga telah melapor berulang kali dan belum mendapatkan informasi perkembangan. Menelusuri laporan dan menyampaikan waktu pembaruan memberi kepastian komunikasi tanpa menjanjikan jadwal pemeriksaan yang belum ditetapkan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya meminta warga menunggu giliran karena seluruh laporan sedang ditangani sesuai urutan yang berlaku.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena jawaban normatif seperti ini mengulang pemberitahuan sebelumnya dan mengabaikan laporan yang sudah tiga kali disampaikan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya meminta tim lapangan memeriksa kembali laporan tersebut dan menghubungi warga setelah jadwal pemeriksaan tersedia.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pemeriksaan ulang dan pemberian kabar diupayakan, tetapi waktu pembaruan bagi warga belum dipastikan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas informasi di kantor pelayanan perizinan. Seorang sahabat lama meminta nomor pribadi verifikator untuk menanyakan langsung perkembangan permohonannya. Berkasnya sudah diajukan beberapa waktu lalu, tetapi ia belum menerima informasi lanjutan dan mulai khawatir izinnya terlambat. Ia yakin verifikator tidak keberatan dihubungi secara pribadi. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya menanyakan nomor registrasi permohonan lalu menyarankannya menghubungi petugas melalui kontak resmi kantor.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena sahabat diarahkan ke kontak resmi, tetapi ia belum dibantu memantau berkasnya secara mandiri, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya meminta rekan petugas informasi lain melayani sahabat agar saya tidak merasa sungkan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pelimpahan menghindari rasa sungkan, tetapi belum menjawab kebutuhan pemohon dan menunjukkan Anda enggan bersikap tegas, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya memberikan nomor pribadi verifikator karena sahabat hanya ingin menanyakan perkembangan permohonan miliknya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membagikan nomor pribadi tanpa izin melanggar privasi verifikator dan memberi perlakuan istimewa kepada teman, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menunjukkan cara menggunakan saluran penelusuran berkas agar ia dapat memantau sendiri perkembangan permohonannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Akuntabel dalam BerAKHLAK. Pemohon perlu dibantu mengakses saluran yang tersedia bagi semua pengguna. Memberi petunjuk penggunaan kanal mengatasi kebutuhannya sambil menjaga batas komunikasi kedinasan dan perlakuan yang setara. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menolak memberikan nomor pribadi verifikator dan menyampaikan kontak resmi yang dapat dihubungi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena privasi verifikator terjaga dan kontak resmi diberikan, tetapi cara memantau berkas belum ditunjukkan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas di loket pelayanan kependudukan. Seorang warga lanjut usia kesulitan mengambil nomor antrean daring sejak sistem diperbarui. Anda sendiri belum terbiasa menggunakan fitur baru itu. Selama masa peralihan, beberapa pegawai bergiliran membantu warga di ruang tunggu, dan antrean di loket Anda cukup panjang. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya meminta warga kembali setelah saya mendapat kesempatan mengikuti pengarahan mengenai fitur tersebut.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena warga yang sudah datang diminta kembali lagi, padahal bantuan dapat diberikan saat itu juga, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menawarkan bantuan berdasarkan panduan yang tersedia sejauh tahapan pengisiannya dapat saya pahami sendiri.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena bantuan segera diberikan, tetapi hanya sebatas pemahaman Anda sehingga ada tahapan yang mungkin tidak terbantu, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menghubungkan warga dengan rekan yang menguasai fitur itu dan ikut mempelajari langkah-langkahnya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Kompeten dalam BerAKHLAK. Warga membutuhkan bantuan saat itu juga. Melibatkan rekan yang menguasai fitur menjaga kelancaran pelayanan, sementara mempelajarinya saat antrean mereda meningkatkan kesiapan Anda untuk melayani pemohon berikutnya. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menunjukkan kepada warga petunjuk penggunaan fitur pada papan informasi di ruang layanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena petunjuk memang tersedia, tetapi warga lanjut usia kemungkinan tetap kesulitan tanpa pendampingan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyarankan warga mencoba fitur itu secara mandiri melalui panduan pada situs kantor.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena meminta warga lanjut usia mencoba sendiri lewat situs hampir tidak mengatasi kesulitan yang dihadapinya, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda petugas informasi pajak daerah. Seorang warga mempermasalahkan kenaikan tagihan pajak bangunannya. Luas bangunan pada tagihan ternyata berbeda dengan dokumen yang dibawanya. Anda pernah menemukan perbedaan serupa pada berkas beberapa warga lain di wilayah yang sama. Penetapan tagihan menjadi kewenangan unit lain di kantor Anda. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menjelaskan kekeliruan data itu kepada warga dan meneruskan permohonan koreksinya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena kekeliruan diteruskan untuk dikoreksi, tetapi indikasi masalah serupa pada warga lain belum disampaikan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya memproses pengaduan koreksinya dengan catatan tentang indikasi kesalahan serupa bagi unit penetapan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Akuntabel dalam BerAKHLAK. Perbedaan luas bangunan perlu ditangani melalui unit yang berwenang. Menyampaikan indikasi serupa dari berkas lain memungkinkan penelaahan yang lebih luas tanpa langsung menyimpulkan seluruh tagihan tersebut keliru. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menunjukkan prosedur pengajuan keberatan dan memberi petunjuk dokumen yang perlu dilampirkan warga.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena warga mengetahui prosedur keberatan, tetapi seluruh pengurusan dibebankan kepadanya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyarankan warga mengikuti angka tagihan dahulu sambil menunggu pemutakhiran data pada periode pajak berikutnya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena warga diminta menanggung tagihan yang datanya meragukan tanpa upaya koreksi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menjelaskan dasar perhitungan tagihan sambil menyarankan warga memeriksa kembali dokumen luas bangunan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena dasar perhitungan dijelaskan, tetapi warga kembali diminta memeriksa dokumennya sendiri tanpa tindakan atas perbedaan data, sehingga mendapat skor 2."
           }
         ]
       }
