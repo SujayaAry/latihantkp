@@ -1,4 +1,4 @@
-// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (21 soal).
+// Bank soal TKP Teknologi Informasi dan Komunikasi - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (29 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['teknologi-informasi-komunikasi'] = {
@@ -631,6 +631,246 @@
             "teks": "Tidak memberikan akses sebelum memeriksa keamanan dan ketentuan penggunaannya serta menggunakan perangkat lunak yang telah disetujui organisasi.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena memastikan keamanan serta kepatuhan terhadap kebijakan organisasi sebelum memberikan akses kepada perangkat lunak, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam penggunaan Coretax, beberapa rekan berulang kali meminta Anda mengerjakan pelaporan mereka karena belum memahami fiturnya. Sebagai rekan yang telah menguasainya, sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mengirimkan panduan resmi agar rekan mempelajari langkah pelaporan sesuai kebutuhannya sendiri.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan sumber belajar yang tepercaya, tetapi belum menangani kesulitan rekan secara langsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengusulkan agar rekan menonton video tutorial yang banyak terdapat di platform-platform digital.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengusulkan pembelajaran, tetapi bantuan ditunda dan kurang proaktif, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mendampingi rekan mempraktikkan pelaporan pada akun masing-masing hingga mampu menggunakannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberikan pendampingan praktik hingga rekan mampu menggunakan sistem secara mandiri, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengerjakan pelaporan rekan dengan persetujuannya agar kewajiban mereka terpenuhi tepat waktu.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengambil alih pekerjaan berulang kali mempertahankan ketergantungan dan belum membantu rekan menguasai teknologi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menunjukkan contoh pengisian melalui simulasi bersama agar rekan memahami alur pelaporan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena simulasi membantu pemahaman, tetapi belum memastikan rekan mampu menerapkannya sendiri, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Saat instansi memperkuat keamanan menghadapi ransomware, komputer kerja Anda mendadak menampilkan permintaan tebusan dan berkas tidak bisa dibuka. Tindakan awal Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menghubungi tim IT untuk memeriksa komputer sebelum melanjutkan pekerjaan yang tertunda.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena segera melibatkan tim IT, tetapi belum membatasi koneksi perangkat yang terdampak, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkan rekan agar berhati-hati menggunakan jaringan sambil menunggu arahan penanganan selanjutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meningkatkan kewaspadaan rekan, tetapi belum menangani sumber gangguan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meninggalkan komputer sementara lalu menggunakan perangkat lain untuk melanjutkan pekerjaan kantor.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menjaga pekerjaan tetap berjalan, tetapi komputer bermasalah masih dibiarkan terhubung, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyalakan ulang komputer beberapa kali agar berkas dapat kembali dibuka normal.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyalakan ulang komputer berulang kali bukan penanganan yang sesuai dan dapat mengganggu proses pemeriksaan insiden, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memutus koneksi jaringan komputer lalu melaporkan kejadian kepada tim IT resmi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memisahkan komputer dari jaringan sekaligus meminta penanganan resmi, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Unit Anda sedang menguji asisten AI yang dapat menyusun dan mengirim balasan pengaduan secara otomatis. Ketika satu balasan memuat persyaratan layanan yang keliru, tindakan Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mengatur persetujuan petugas sebelum pengiriman sambil memperbaiki sumber informasi sistem AI.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memperbaiki sumber informasi sekaligus menetapkan pemeriksaan sebelum pengiriman, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memperjelas instruksi sistem agar balasan berikutnya lebih sesuai dengan ketentuan layanan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memperjelas instruksi, tetapi hasilnya masih perlu diperiksa, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memperbaiki balasan yang keliru lalu melanjutkan pengujian menggunakan pengaturan sistem sebelumnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memperbaiki satu balasan, sementara pengaturan yang memungkinkan kesalahan berulang tetap digunakan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memeriksa setiap draf balasan sebelum dikirim agar persyaratan layanan tetap akurat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah balasan keliru dikirim, tetapi belum memperbaiki sumber kesalahan pada sistem, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menambahkan catatan pemeriksaan mandiri agar pengguna mencocokkan jawaban dengan ketentuan resmi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membebankan pemeriksaan kepada pengguna meskipun ketepatan informasi merupakan tanggung jawab penyelenggara layanan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam pendampingan digitalisasi UMKM, Anda mendapati kode QRIS menampilkan nama penerima yang tidak dikenali pemilik usaha. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Meminta pedagang membandingkan tampilan nama penerima melalui beberapa aplikasi pembayaran berbeda.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membandingkan hasil pemindaian belum membuktikan bahwa rekening penerima memang milik pedagang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membantu pedagang menghentikan penggunaan kode tersebut dan memilih metode pembayaran lainnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencegah transaksi berisiko, tetapi belum menyelesaikan ketidakjelasan kode tersebut, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkan pelanggan memeriksa nama penerima sebelum menyelesaikan pembayaran melalui kode tersebut.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meningkatkan kewaspadaan pelanggan, tetapi kode yang diragukan masih tersedia, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menghentikan penggunaan kode tersebut dan mendampingi pedagang memverifikasinya ke penyedia pembayaran.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menghentikan penggunaan kode bermasalah sekaligus memastikan pemeriksaan melalui penyedia pembayaran, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menyarankan pedagang mencoba transaksi kecil agar tujuan penerimaan dana dapat dipastikan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menggunakan transaksi percobaan tetap berisiko mengirimkan uang kepada penerima yang belum terverifikasi, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Folder KTP peserta pelatihan yang Anda kelola di penyimpanan daring ternyata dapat diakses publik melalui tautan di grup. Tindakan Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Mengganti nama folder menjadi dokumen terbatas agar penerima memahami sifat kerahasiaannya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena nama folder tidak membatasi siapa yang dapat membuka data di dalamnya, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membatasi akses kepada petugas berwenang lalu melaporkan potensi paparan sesuai prosedur.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memperbaiki izin akses serta melaporkan masalah untuk ditindaklanjuti, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menonaktifkan akses melalui tautan umum agar dokumen terlindungi dari pembukaan berikutnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menutup akses publik, tetapi belum menindaklanjuti kemungkinan data telah diakses sebelumnya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta anggota grup menghapus tautan tersebut agar penyebarannya dapat segera dibatasi.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengurangi penyebaran tautan, tetapi salinannya masih dapat digunakan selama izin akses belum diperbaiki, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta penerima menjaga kerahasiaan dokumen agar data peserta tidak disebarkan kembali.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengandalkan kepatuhan penerima tanpa mengubah pengamanan dokumen, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Pesan berantai yang menyebut Indonesia akan mengalami gelombang panas selama 40 hari beredar di grup warga yang Anda kelola. Ketika warga mulai resah, sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Membatasi pengiriman pesan sementara agar perdebatan di grup tetap dapat dikendalikan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membatasi perdebatan, sementara kesalahpahaman warga masih tersisa, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta pengirim menyertakan sumber asli agar informasi tersebut dapat diperiksa bersama.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menelusuri sumber informasi, tetapi belum menghasilkan penjelasan yang menyelesaikan keresahan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memeriksa klarifikasi BMKG lalu membagikan hasilnya beserta tautan sumber kepada warga.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencari klarifikasi dari lembaga berwenang sekaligus menyampaikan bukti kepada warga, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meneruskan pesan kepada kelompok lain untuk memperoleh tanggapan mengenai kebenaran informasinya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meneruskan pesan yang belum terverifikasi justru memperluas penyebarannya meskipun bertujuan mencari kepastian, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengingatkan warga menunda penyebaran pesan sampai tersedia penjelasan dari sumber terpercaya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menahan penyebaran pesan, tetapi belum melakukan pemeriksaan secara aktif, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Video panduan layanan digital instansi Anda belum dilengkapi takarir atau teks ucapan sehingga sulit diikuti pengguna Tuli. Sebagai pengelola konten, langkah Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menambahkan ringkasan tertulis pada deskripsi video agar informasi pokok lebih mudah dipahami.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu memahami informasi pokok, tetapi ringkasan belum tentu mencakup setiap langkah dalam video, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengaktifkan takarir otomatis pada video agar penjelasan lisan tersedia dalam bentuk teks.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyediakan teks secara otomatis, tetapi ketepatan hasilnya belum diperiksa, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyediakan nomor layanan percakapan tertulis agar pengguna memperoleh penjelasan saat membutuhkan bantuan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyediakan bantuan tambahan, tetapi pengguna harus menghubungi petugas untuk memperoleh penjelasan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankan pengguna meminta bantuan pendamping agar isi video dapat dijelaskan secara langsung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mempertahankan ketergantungan pada pendamping dan belum memperbaiki aksesibilitas konten, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menambahkan takarir yang diperiksa ketepatannya agar setiap langkah dapat diikuti secara mandiri.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menyediakan teks yang telah diperiksa sehingga penjelasan dapat diikuti dengan akurat. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam perluasan digitalisasi bansos, Anda menemukan data warga berbeda antara aplikasi desa dan sistem dinas sosial. Sebagai petugas pengelola data, sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mencocokkan data dengan dokumen pendukung bersama instansi terkait lalu memperbaruinya melalui prosedur resmi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memverifikasi data bersama pihak terkait lalu memperbaruinya melalui prosedur resmi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memilih data dengan tanggal pembaruan terbaru sebagai acuan sementara untuk melanjutkan proses administrasi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena tanggal pembaruan terbaru belum menjamin kebenaran isi data, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memisahkan data yang berbeda ke daftar pemeriksaan agar tidak tercampur dengan data terverifikasi.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menandai data yang perlu diperiksa, tetapi belum menyelesaikan perbedaannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyimpan kedua versi data sambil menunggu pembaruan otomatis dari masing-masing sistem yang terkait.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menunggu pembaruan otomatis belum tentu menyelesaikan ketidaksesuaian yang membutuhkan verifikasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengirimkan rincian ketidaksesuaian kepada pengelola sistem terkait untuk diperiksa melalui saluran koordinasi resmi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyampaikan masalah secara jelas kepada pengelola sistem, tetapi belum terlibat dalam memastikan koreksinya, sehingga mendapat skor 4."
           }
         ]
       }
