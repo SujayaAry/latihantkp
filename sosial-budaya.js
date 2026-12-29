@@ -1,4 +1,4 @@
-// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (24 soal).
+// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (29 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['sosial-budaya'] = {
@@ -721,6 +721,156 @@
             "teks": "Meminta tokoh dari setiap kelompok memperkenalkan anggotanya kepada peserta lain sebelum kegiatan dimulai.",
             "bobot": 2,
             "pembahasan": "Pilihan ini kurang tepat karena perkenalan hanya menjadi langkah awal dan belum menjamin terbentuknya kolaborasi, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengikuti kelompok belajar dengan anggota dari berbagai daerah. Beberapa teman sering memakai bahasa daerah saat membahas tugas sehingga anggota lain kesulitan mengikuti pembicaraan. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Merangkum hasil pembahasan agar anggota lain mengetahui keputusan kelompok.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyampaikan hasil diskusi, tetapi anggota lain belum terlibat dalam prosesnya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengusulkan penggunaan bahasa Indonesia saat membahas tugas bersama.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena penggunaan bahasa yang dipahami bersama memungkinkan semua anggota mengikuti pembahasan dan menyampaikan pendapat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membantu menerjemahkan percakapan bagi anggota yang belum memahami bahasanya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membantu pemahaman, tetapi komunikasi masih bergantung pada penerjemahan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Membagikan catatan tugas agar anggota lain dapat mempelajarinya sendiri.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyediakan bahan belajar tanpa mengatasi hambatan komunikasi kelompok, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyarankan anggota mempelajari istilah daerah yang sering digunakan kelompok.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membebankan penyesuaian kepada anggota yang belum memahami bahasa daerah tersebut, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda sedang menyiapkan presentasi untuk lusa ketika tetangga berbeda agama meminta bantuan memasang tenda kedukaan selama satu jam. Bahan presentasi Anda hampir selesai. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menyelesaikan presentasi terlebih dahulu lalu membantu jika pemasangan masih berlangsung.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan kesediaan membantu, tetapi bantuan berpotensi datang setelah dibutuhkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menawarkan bantuan perlengkapan yang tersedia agar persiapan tenda lebih mudah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberi dukungan nyata, tetapi kebutuhan tenaga belum terpenuhi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta tetangga menghubungi teman Anda yang biasanya membantu kegiatan warga.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menawarkan jalan memperoleh bantuan dari orang lain meskipun Anda masih memungkinkan untuk terlibat, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyampaikan belasungkawa sambil menjelaskan bahwa Anda sedang menyiapkan presentasi.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyampaikan simpati tanpa mempertimbangkan ruang waktu yang tersedia untuk membantu, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membantu pemasangan tenda selama satu jam lalu melanjutkan persiapan presentasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberikan bantuan sesuai kebutuhan ketika waktu dan kemajuan tugas masih memungkinkan, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Saat membuat video kegiatan desa, Anda mengetahui bahwa bagian tertentu dari upacara adat tidak boleh direkam. Teman mengusulkan tetap mengambil gambar karena bagian itu paling menarik. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Merekam bagian yang diizinkan dengan mengikuti arahan pengelola upacara.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena tetap menjalankan dokumentasi dengan menyesuaikan diri pada ketentuan masyarakat setempat, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengganti liputan upacara dengan wawancara tokoh adat setelah kegiatan selesai.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena mencari cara lain untuk mengenalkan budaya melalui penjelasan tokoh adat, tetapi liputan langsung menjadi lebih terbatas, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menggunakan dokumentasi resmi yang sudah diizinkan untuk dibagikan kepada publik.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menggunakan bahan yang sudah diizinkan, tetapi belum memanfaatkan kesempatan mendokumentasikan kegiatan yang sedang berlangsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memilih suasana sekitar lokasi sebagai bahan video kegiatan desa tersebut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena tetap menghasilkan video, tetapi informasi tentang upacara menjadi kurang tergambarkan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengalihkan pembuatan video ke kegiatan lain yang lebih mudah didokumentasikan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meninggalkan kesempatan mengenalkan budaya padahal masih ada bagian yang boleh direkam, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mendampingi pelatihan ponsel bagi warga lanjut usia. Seorang relawan mengeluh bahwa pertanyaan mereka berulang sehingga beberapa peserta malu dan berhenti bertanya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menyemangati peserta agar tetap berani bertanya meskipun perlu mengulang.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memulihkan keberanian peserta, tetapi perilaku relawan belum ditangani, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyediakan waktu tambahan bagi peserta yang ingin bertanya setelah pelatihan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi kesempatan bertanya, tetapi peserta masih perlu menunggu dan belum tentu kembali merasa nyaman, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan relawan bahwa perbedaan kecepatan belajar perlu dilayani dengan sabar.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menanggapi sikap yang membuat peserta malu dan menegaskan pentingnya pendampingan yang sabar, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Membagikan panduan singkat agar peserta dapat mengulang materi di rumah.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membantu pengulangan materi tanpa mengatasi rasa malu selama pelatihan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mendahulukan peserta yang sudah paham agar pelatihan selesai sesuai jadwal.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengejar kelancaran jadwal dengan mengurangi perhatian kepada peserta yang membutuhkan pendampingan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengatur konsumsi kegiatan kampus. Seorang peserta menyampaikan pantangan makanan karena keyakinannya, sementara pesanan masih dapat diubah dengan harga yang sama. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Memberikan daftar bahan makanan agar peserta memilih bagian yang dapat dimakan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberi informasi untuk memilih, tetapi belum memastikan peserta memperoleh hidangan yang sesuai secara utuh, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyarankan peserta membawa bekal yang lebih sesuai dengan kebutuhannya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membebankan penyediaan makanan kepada peserta padahal panitia masih dapat menyesuaikan pesanan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meminta penyedia menyiapkan makanan pengganti setelah peserta tiba di lokasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menyediakan alternatif yang sesuai, tetapi penanganannya ditunda hingga peserta datang, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyesuaikan pesanannya dengan pilihan makanan yang dapat ia konsumsi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memenuhi kebutuhan sejak persiapan ketika perubahan masih memungkinkan dengan biaya yang sama, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Menawarkan makanan ringan yang tersedia sebagai pengganti hidangan utama.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menawarkan pengganti, tetapi makanan ringan belum setara dengan hidangan utama, sehingga mendapat skor 2."
           }
         ]
       }
