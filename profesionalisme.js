@@ -1,4 +1,4 @@
-// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (17 soal).
+// Bank soal TKP Profesionalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (24 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['profesionalisme'] = {
@@ -511,6 +511,216 @@
             "teks": "Berdiskusi dengan rekan mengenai format yang biasa mereka gunakan sebelum menentukan perubahan pada laporan berikutnya.",
             "bobot": 3,
             "pembahasan": "Pilihan ini cukup baik karena mencari referensi untuk memperbaiki pekerjaan, tetapi belum langsung menilai kebutuhan pengguna laporan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah guru yang diminta segera menemui kepala sekolah. Saat hendak berangkat, orang tua murid meminta bantuan mencari ruang kelas anaknya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menunjukkan letak tata usaha kepada orang tua lalu menemui kepala sekolah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberi arah yang tepat, tetapi belum memastikan orang tua mendapat bantuan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengantar orang tua ke petugas tata usaha lalu menemui kepala sekolah.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena orang tua langsung terhubung dengan petugas yang dapat membantunya, sementara panggilan kepala sekolah tetap dipenuhi, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta orang tua menunggu sambil Anda menghubungi wali kelas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena berusaha mencari informasi, tetapi membuat orang tua menunggu dan menunda panggilan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengabari kepala sekolah bahwa Anda perlu membantu orang tua terlebih dahulu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berkomunikasi dengan kepala sekolah, tetapi belum mencari cara agar kedua urusan tertangani, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menemui kepala sekolah lebih dulu lalu kembali membantu orang tua.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena orang tua dibiarkan menunggu tanpa arahan yang jelas, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda bertugas piket di perpustakaan pada jam yang sama dengan presentasi kelompok, dan Anda menjadi ketuanya. Keduanya telah dijadwalkan sebelumnya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Meminta anggota kelompok membuka presentasi lalu menyusul setelah piket.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena presentasi tetap dimulai, namun kehadiran ketua bergantung pada selesainya piket, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta pustakawan menyesuaikan jadwal piket sebelum presentasi dimulai.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena meminta penyesuaian lebih awal, tetapi belum memastikan siapa yang menjalankan piket, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Memimpin presentasi lalu mengganti jam piket atas keputusan sendiri.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena berniat mengganti piket, tetapi mengubah jadwal tanpa persetujuan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menyepakati pertukaran piket dengan pustakawan dan teman sebelum presentasi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena pengganti piket disepakati dengan pihak terkait sehingga tugas perpustakaan tetap berjalan dan Anda dapat memimpin presentasi. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Tetap piket dan meminta anggota lain menyampaikan seluruh bagian Anda.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyerahkan seluruh tanggung jawab presentasi kepada anggota lain meski Anda ketuanya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda memakai AI untuk merangkum bahan tugas. Menjelang pengumpulan, Anda menemukan satu kutipan yang ternyata tidak ada dalam sumber aslinya. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Memeriksa sumber asli, memperbaiki kutipan yang keliru, dan mencantumkan penggunaan AI sesuai ketentuan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memastikan isi tugas benar sekaligus mengikuti ketentuan penggunaan AI, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta teman memeriksa rangkuman AI sebelum tugas dikumpulkan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meminta pemeriksaan tambahan, namun tanggung jawab memverifikasi sumber tetap ada pada Anda, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mencocokkan kutipan dengan sumber asli lalu memperbaiki bagian yang keliru.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memperbaiki kesalahan berdasarkan sumber asli, tetapi belum mencakup keterbukaan sesuai ketentuan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menandai kutipan yang meragukan lalu mengumpulkan tugas tepat waktu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengakui ada bagian yang meragukan tanpa memperbaikinya, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengumpulkan tugas dengan catatan bahwa rangkumannya dibuat memakai AI.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyebut penggunaan AI tidak membuat kutipan yang keliru menjadi layak dikumpulkan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah guru yang harus mencatat kehadiran siswa sebelum pelajaran dimulai. Sistem presensi sekolah sedang tidak dapat diakses. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menghubungi operator untuk menanyakan kapan sistem dapat digunakan kembali.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mencari informasi tentang sistem tanpa mencatat kehadiran saat itu, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mencatat kehadiran manual lalu meminta operator menginput datanya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena data tetap dicatat, namun tanggung jawab input langsung dialihkan kepada operator, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mencatat kehadiran manual kemudian menghubungi operator sekolah.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena kehadiran tetap tercatat saat itu juga dan kendala segera diketahui operator, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta ketua kelas mencatat kehadiran untuk Anda periksa esok hari.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena pemeriksaan baru dilakukan esok hari sehingga ketepatan catatan hari ini kurang terjaga. Jadi, pilihan ini mendapat skor 1."
+          },
+          {
+            "teks": "Mencatat kehadiran manual dan menyiapkannya untuk diinput saat sistem pulih.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah menyiapkan catatan pengganti, tetapi belum mengomunikasikan kendala, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Sesaat sebelum laporan praktikum dikumpulkan, Anda menemukan angka pada tabel kelompok tertukar dari catatan pengamatan asli. Anggota lain belum mengetahuinya. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Memeriksa catatan asli lalu memperbaiki tabel sebelum dikumpulkan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena data menjadi benar, tetapi kelompok belum diberi tahu tentang perubahan pada laporannya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mencocokkan catatan asli, memperbaiki tabel, dan memberi tahu anggota kelompok.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena kesalahan diperiksa dengan catatan asli, diperbaiki sebelum pengumpulan, dan diketahui anggota lain, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta pencatat data meninjau angka yang menurut Anda keliru.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena meminta pemeriksaan kepada pencatat data, namun belum memastikan koreksi selesai tepat waktu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menandai angka yang diragukan dan menyerahkan laporan untuk ditinjau kemudian.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menunjukkan keraguan tanpa menyelesaikan kesalahan yang sudah ditemukan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta izin memperbaiki tabel setelah laporan selesai dinilai.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena perbaikan ditunda sampai laporan dinilai, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda adalah anggota tim operator yang membantu pendaftaran kegiatan sekolah dan melihat tautan formulir membuat data pribadi pendaftar dapat dilihat siapa pun yang membukanya. Pendaftaran masih berlangsung. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Membatasi akses formulir dan segera memberi tahu koordinator.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membatasi akses dan memberi tahu koordinator merupakan tindakan yang tepat, tetapi belum mencakup pemeriksaan terhadap data yang sebelumnya dapat diakses publik, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengabari koordinator agar pengaturan akses formulir diperiksa.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena Anda telah menyampaikan permasalahan kepada koordinator, tetapi data masih berpotensi diakses selama menunggu tindak lanjut, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengingatkan pendaftar agar berhati-hati mengisi data pribadi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kehati-hatian pendaftar tidak dapat mengatasi kesalahan pengaturan akses formulir, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengganti tautan untuk pendaftar baru tanpa memeriksa data sebelumnya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengganti tautan untuk pendaftar baru belum menjamin keamanan data pendaftar sebelumnya yang telanjur terbuka, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Membatasi akses dan memeriksa data yang sempat terbuka.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena segera membatasi akses agar data pribadi pendaftar tidak dilihat lebih banyak pihak, sekaligus memeriksa data yang sempat terbuka untuk mengetahui cakupan risikonya, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Sertifikat kegiatan kampus yang Anda kelola sudah dikirim, tetapi beberapa nama peserta salah. Sebagian peserta membutuhkannya untuk pendaftaran beasiswa hari ini. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Memeriksa daftar asli, membagi perbaikan dengan tim, lalu segera mengirim ulang sertifikat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena kesalahan dicek dari data asli, pekerjaan dibagi agar cepat selesai, dan sertifikat benar segera dikirim, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memeriksa daftar asli dan memperbaiki sertifikat yang salah secara bertahap.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memperbaiki berdasarkan data, tetapi proses bertahap kurang menanggapi kebutuhan peserta hari itu, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta tim desain mendahulukan sertifikat peserta yang menghubungi Anda.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mendahulukan yang melapor, namun peserta lain yang terdampak bisa terlewat, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Membuka kanal koreksi lalu memperbaiki sertifikat sesuai urutan laporan masuk.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menyediakan jalur koreksi, tetapi urutan laporan masuk belum mempertimbangkan tenggat beasiswa, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengabari peserta bahwa sertifikat akan diganti setelah semua laporan terkumpul.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memberi informasi kepada peserta tanpa segera menangani kesalahan yang mendesak, sehingga mendapat skor 1."
           }
         ]
       }
