@@ -1,4 +1,4 @@
-// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (28 soal).
+// Bank soal TKP Anti Radikalisme - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (36 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['anti-radikalisme'] = {
@@ -841,6 +841,246 @@
             "teks": "Menyalurkan donasi lewat lembaga lain sambil menghindari tautan tersebut.",
             "bobot": 2,
             "pembahasan": "Pilihan ini kurang tepat karena mengamankan donasi pribadi, tetapi belum menangani tautan yang beredar di grup, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda anggota panitia kegiatan warga di lingkungan tempat tinggal Anda. Seorang pengurus komunitas menawarkan bantuan perlengkapan untuk kegiatan tersebut. Dalam pesan pribadinya, ia meminta panitia melarang keluarga yang berbeda keyakinan mengikuti kegiatan sebagai syarat bantuan disalurkan. Panitia memang sedang kekurangan perlengkapan. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menerima bantuan itu karena peralatan sangat dibutuhkan untuk kegiatan warga.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menerima bantuan bersyarat berarti menyetujui pengucilan berdasarkan keyakinan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menyampaikan penolakan kepada pengurus komunitas dan menjelaskan bahwa kegiatan terbuka bagi seluruh warga.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena penolakan dan prinsip keterbukaan disampaikan, tetapi kebutuhan perlengkapan belum dicarikan jalan keluar, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menolak persyaratan itu dengan mengusahakan dukungan lain yang tidak membatasi peserta kegiatan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Loyal dalam BerAKHLAK. Bantuan tidak boleh menjadi sarana memaksakan pengucilan berdasarkan keyakinan. Penolakan dan pencarian dukungan lain membantu menjaga keterbukaan kegiatan sambil tetap mengupayakan kebutuhan panitia. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mengusulkan agar panitia membicarakan kembali bantuan tersebut sebelum mengambil keputusan mengenai persyaratan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena musyawarah panitia baik, tetapi sikap terhadap syarat diskriminatif belum tegas, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mengajak komunitas melonggarkan persyaratannya supaya keluarga tersebut masih bisa hadir sebagai pengunjung.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena keluarga tersebut tetap dibatasi sebagai pengunjung sehingga perlakuannya tidak setara, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda moderator pendamping sebuah forum hobi daring yang anggotanya berasal dari berbagai daerah. Setelah perdebatan sengit, sejumlah anggota mengajak memblokir seluruh peserta dari daerah tertentu. Beberapa peserta yang namanya tercantum dalam usulan pemblokiran bahkan tidak ikut dalam perdebatan itu. Ajakan tersebut mulai mendapat banyak dukungan. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengingatkan anggota bahwa perbedaan asal daerah tidak dapat dijadikan alasan memblokir orang lain.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena prinsip kesetaraan diingatkan, tetapi belum ada tindak lanjut atas pelanggaran yang mungkin terjadi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya meneruskan percakapan kepada moderator utama untuk memperoleh arahan dalam penanganan keberatan anggota.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena moderator utama dilibatkan, tetapi Anda belum menyatakan sikap terhadap ajakan diskriminatif, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mendukung pemblokiran sementara agar anggota dari daerah tersebut tidak memperpanjang perdebatan dalam forum.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memblokir berdasarkan asal daerah merupakan diskriminasi dan menghukum anggota yang tidak terlibat, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengajak anggota menghentikan sementara perdebatan sampai emosi mereka yang terlibat mereda kembali.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena jeda diskusi meredakan emosi, tetapi ajakan memblokir belum ditolak, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menolak ajakan pemblokiran dan meminta moderator utama meninjau pelanggaran berdasarkan perilaku setiap anggota.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Akuntabel dalam BerAKHLAK. Asal daerah bukan dasar penindakan terhadap anggota forum. Menolak usulan tersebut dan meninjau perilaku masing-masing melalui moderator yang berwenang menjaga ketertiban tanpa mengecualikan anggota yang tidak terlibat. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda anggota sebuah organisasi kemasyarakatan. Ketua organisasi berencana menghadirkan pembicara yang dalam beberapa kegiatan sebelumnya menyerukan kekerasan terhadap kelompok yang berbeda. Ia meminta Anda bergabung dalam panitia acara tersebut. Sebagian pengurus mendukung rencana itu karena pembicara tersebut dikenal mampu menarik banyak peserta. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya bergabung dalam panitia agar memiliki kesempatan memengaruhi isi acara ketika kegiatan berlangsung.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena ikut menjadi panitia berarti turut memfasilitasi pembicara yang menyerukan kekerasan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengusulkan pembicara alternatif yang membahas hubungan antarkelompok pada rapat persiapan kegiatan berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena alternatif ditawarkan, tetapi keberatan terhadap pembicara bermasalah belum dinyatakan dengan tegas, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya ingin menyatakan keberatan, namun sungkan terhadap ketua yang mengusulkan pembicara.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena rasa sungkan membuat risiko penyebaran permusuhan dibiarkan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menolak menjadi panitia serta menyampaikan keberatan atas pilihan pembicara kepada ketua organisasi.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena Anda menolak dan menyampaikan keberatan, tetapi belum mengajak pengurus lain meninjau undangan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menolak terlibat dan mengajak pengurus meninjau undangan itu karena pembicara menyerukan kekerasan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Loyal dan Harmonis dalam BerAKHLAK. Ajakan kekerasan perlu ditolak tanpa memusuhi pengurus organisasi. Menyampaikan keberatan dan mengupayakan peninjauan pilihan pembicara pada tahap persiapan membantu mencegah kegiatan menjadi sarana penyebaran permusuhan. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda anggota pengurus koperasi warga. Setelah seorang anggota berselisih dengan pengurus, temannya mengajak anggota lain menekan seluruh keluarga orang tersebut agar keluar dari koperasi. Ia mulai mengirim pesan bernada ancaman di grup anggota, dan beberapa anggota menanggapinya dengan setuju. Keluarga itu tidak terlibat dalam perselisihan. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengajak keluarga tersebut tidak menghadiri kegiatan sementara agar ketegangan di koperasi dapat mereda.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena meminta keluarga yang tidak bersalah menjauh justru membatasi hak korban, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meminta ancaman itu dihentikan dan meneruskan dokumentasi pesannya kepada pengurus koperasi serta pihak yang berwenang.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Akuntabel dalam BerAKHLAK. Ancaman kepada keluarga yang tidak terlibat memperluas konflik dan dapat membahayakan mereka. Mengupayakan penghentian intimidasi serta koordinasi penanganan melalui pihak terkait merupakan respons proporsional terhadap risiko yang nyata. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menyampaikan pesan ancaman tersebut kepada pengurus untuk dibahas melalui mekanisme penyelesaian perselisihan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pesan diteruskan kepada pengurus, tetapi penghentian ancaman belum diminta secara langsung, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya membiarkan tekanan anggota berlangsung karena masalah awal berkaitan dengan perselisihan yang belum diselesaikan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membiarkan intimidasi dapat memperluas konflik dan membahayakan keluarga tersebut, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengingatkan anggota bahwa perselisihan seseorang tidak membenarkan intimidasi terhadap keluarga yang tidak terlibat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena anggota diingatkan agar tidak mengintimidasi, tetapi ancaman belum didokumentasikan dan ditindaklanjuti, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anak Anda yang duduk di bangku SMP sering menonton video seorang tokoh yang mengajak membenci kelompok berbeda keyakinan. Belakangan ia mulai mengulang ucapan tokoh itu di rumah dan saat bermain dengan teman. Pasangan Anda kesal dan mengusulkan agar anak dilarang menggunakan internet sepenuhnya. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya melarang anak menggunakan internet sampai ia tidak lagi mengulang ucapan yang didengarnya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena larangan total tidak menjawab pemahaman yang keliru dan dapat membuat anak tertutup, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya membatasi waktu anak menggunakan internet agar ia memiliki lebih banyak kegiatan bersama keluarga.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kegiatan bersama keluarga bermanfaat, tetapi isi ujaran kebencian belum dibahas, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya membatasi akses pada akun penyebar kebencian dan mengarahkan anak mencari konten pembelajaran.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena akses ke sumber kebencian dibatasi, tetapi pemahaman anak belum digali, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya membahas isi video itu dengan anak untuk mengatur pendampingan penggunaan internet sesuai usianya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Kompeten dalam BerAKHLAK. Percakapan membantu mengetahui apa yang dipahami anak dan meluruskan ajakan kebencian. Pendampingan serta batas penggunaan yang disepakati membantu anak membangun kemampuan menilai konten. Pembatasan semata belum menjawab pemahaman yang keliru. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menjelaskan dampak ajakan kebencian dan mendampingi anak mengenali sumber informasi yang benar-benar dapat dipercaya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena anak dibekali penjelasan dan kemampuan memilih sumber, tetapi pendampingannya belum disusun melalui percakapan dua arah, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda memimpin rapat panitia kegiatan warga. Seorang anggota mengusulkan aturan yang melarang kelompok berbeda keyakinan menggunakan ruang pertemuan warga untuk kegiatan yang selama ini sudah diizinkan. Beberapa anggota menyetujui usulan tersebut dengan alasan perbedaan keyakinan, sementara anggota lain memilih diam dan menunggu sikap Anda. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya menerima usulan mayoritas panitia agar pengelolaan ruang pertemuan tidak menimbulkan konflik baru.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengikuti suara mayoritas dalam hal ini berarti melegalkan diskriminasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menyatakan bahwa perbedaan keyakinan tidak dapat dijadikan dasar pembatasan penggunaan ruang pertemuan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena prinsip kesetaraan ditegaskan, tetapi belum ditawarkan aturan pemakaian yang adil, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengajak kelompok tersebut mencari lokasi lain untuk menjaga kelancaran kegiatan warga di gedung.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memindahkan kelompok tersebut tetap merupakan bentuk pengucilan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meminta panitia menunda keputusan dan membicarakan usulan itu dengan pengelola gedung warga pada pertemuan berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena keputusan tidak tergesa-gesa, tetapi sikap terhadap usulan diskriminatif tertunda, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menolak pembatasan itu dan meminta panitia menetapkan aturan pemakaian berdasarkan kebutuhan serta perilaku.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Loyal dalam BerAKHLAK. Pembatasan berdasarkan keyakinan menghilangkan kesempatan yang setara bagi kelompok tertentu. Aturan pemakaian yang berlaku bagi seluruh warga membantu menyelesaikan kebutuhan pengelolaan ruang tanpa menormalisasi pengucilan. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Seorang warga baru di lingkungan Anda pernah bergabung dengan organisasi yang menganjurkan kekerasan, lalu meninggalkannya dan menyelesaikan program pembinaan. Sejak pindah, ia hidup tertib dan aktif mengikuti kegiatan warga. Namun, beberapa tetangga mengedarkan surat penolakan keberadaannya dan meminta warga lain di lingkungan itu ikut menandatangani. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya menunda keputusan menandatangani sampai mengetahui pendapat warga yang lain dalam pertemuan lingkungan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menunggu pendapat orang lain menunjukkan belum ada sikap yang berdasar pada perilaku warga tersebut, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menolak surat itu dan mendorong pengurus RT mengedepankan penerimaan berdasarkan perilaku warga.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Loyal dalam BerAKHLAK. Riwayat masa lalu perlu disikapi secara proporsional, termasuk menghargai proses pembinaan dan reintegrasi. Penolakan massal tanpa dasar perilaku saat ini dapat menghambat penerimaan sosial. Pengurus dapat membantu memperkuat hubungan warga dengan tetap menghormati privasi. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menjelaskan kepada tetangga bahwa warga tersebut telah menjalani pembinaan sehingga surat itu saya tolak.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena penolakan disertai alasan yang baik, tetapi membicarakan riwayat warga itu perlu memperhatikan privasinya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menandatangani surat tersebut agar lingkungan terhindar dari kemungkinan konflik dengan warga yang keberatan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menandatangani demi menghindari konflik berarti ikut mengucilkan warga yang sudah dibina, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya tidak ikut menandatangani surat itu dan tetap bergaul dengan warga baru secara wajar.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena Anda tidak ikut menandatangani dan tetap bergaul, tetapi belum mendorong penyelesaian di lingkungan, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Anda ASN yang cukup aktif menggunakan media sosial. Sebuah akun menyebarkan ajakan menggunakan kekerasan terhadap aparat dan menyerang warga yang berbeda pandangan politik. Beberapa kenalan Anda mulai membagikan unggahan tersebut, dan sebagian di antaranya menambahkan komentar setuju. Unggahan itu juga mulai ramai dibicarakan di grup alumni. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya mengajak kenalan yang membagikan unggahan mempertimbangkan kembali isi pesan tersebut.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena kenalan diingatkan, tetapi unggahan berbahaya belum dilaporkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menghindari interaksi dengan akun itu setelah melaporkan unggahannya melalui platform.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena unggahan dilaporkan, tetapi penyebaran oleh kenalan belum dicegah, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya membagikan ulang unggahan dengan komentar penolakan agar lebih banyak orang mengetahui isi ajakan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membagikan ulang, sekalipun dengan penolakan, memperluas jangkauan ajakan kekerasan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya melaporkan unggahan itu melalui kanal resmi seraya mengingatkan kenalan tidak meneruskannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Loyal dan Akuntabel dalam BerAKHLAK. Konten yang menyerukan kekerasan perlu ditangani melalui mekanisme pelaporan yang tersedia. Mengingatkan kenalan membantu membatasi penyebaran tanpa memperluas jangkauan unggahan melalui pembagian ulang. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menonaktifkan notifikasi akun yang menyebarkan unggahan agar tidak terlibat dalam perdebatan tersebut.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menonaktifkan notifikasi hanya melindungi diri sendiri dan tidak menghentikan penyebaran, sehingga mendapat skor 2."
           }
         ]
       }
