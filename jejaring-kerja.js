@@ -1,4 +1,4 @@
-// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7, Part 39 & Part 40 (29 soal).
+// Bank soal TKP Jejaring Kerja - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (39 soal).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['jejaring-kerja'] = {
@@ -871,6 +871,306 @@
             "teks": "Mengurangi kebutuhan kegiatan agar tidak perlu melakukan perubahan besar terhadap rencana yang telah disusun.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena mengurangi kebutuhan kegiatan hanya untuk menyesuaikan kendala vendor tanpa berusaha mencari solusi yang menjaga kualitas kegiatan dan kerja sama, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi relawan pendamping pendaftaran daring di kelurahan. Banyak warga membutuhkan bantuan bersamaan, sedangkan relawan dari kampus mitra belum mendapat pembagian tugas. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mendampingi warga sesuai urutan kedatangan sambil menunggu pembagian relawan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pelayanan tetap berjalan, tetapi potensi bantuan relawan belum dimanfaatkan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengarahkan relawan kampus mitra untuk membantu warga di meja Anda.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mengajak relawan membantu, tetapi pembagian kerja berpusat pada meja Anda dan belum dikoordinasikan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta koordinator menambah petugas pendamping pada jam pelayanan berikutnya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengusulkan tambahan petugas untuk waktu berikutnya ketika relawan yang tersedia saat ini belum terkoordinasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mengajak relawan kampus mitra menyepakati pembagian pendampingan dengan koordinator.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan relawan mitra dan koordinator dalam menyepakati pembagian peran sehingga kerja sama dapat segera berjalan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengusulkan pembagian pendampingan kepada koordinator berdasarkan banyaknya warga.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menawarkan pembagian tugas melalui koordinator, tetapi belum melibatkan relawan mitra dalam penyusunannya, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda harus memandu presentasi kelompok saat panitia sekolah mitra meminta bantuan menyiapkan ruang diskusi. Seorang anggota tim sedang luang dan memahami kebutuhan kegiatan tersebut. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menghubungkan panitia dengan anggota yang luang untuk menyepakati bantuan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mempertemukan pihak yang membutuhkan bantuan dengan anggota yang tersedia agar bentuk bantuannya dapat disepakati langsung, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Memberikan panduan penataan ruangan agar panitia dapat menyiapkannya sendiri.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memberikan dukungan informasi, tetapi belum memanfaatkan anggota yang dapat membantu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meminta panitia menunggu sampai Anda selesai memandu presentasi kelompok.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena bersedia membantu setelah tugas selesai, tetapi kebutuhan mitra tertunda meski ada anggota yang luang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membantu menyiapkan ruangan sambil meminta kelompok menunda presentasi Anda.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membantu mitra dengan menunda tanggung jawab kelompok yang sebenarnya tetap dapat dijalankan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menanyakan kesediaan anggota yang luang lalu memberikan kontaknya kepada panitia.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena sudah memastikan kesediaan anggota, tetapi koordinasi bantuan masih perlu dimulai sendiri oleh panitia, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Komunitas mitra mengeluhkan perubahan jadwal kelas literasi digital yang baru mereka ketahui dari unggahan kampus. Anda menjadi penghubung kedua pihak dan kegiatan masih dapat dijadwalkan ulang. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menjelaskan alasan perubahan jadwal agar komunitas memahami pertimbangan kampus.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberikan penjelasan, tetapi belum menampung kebutuhan komunitas, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Meminta komunitas mengusulkan jadwal pengganti untuk dibahas oleh panitia kampus.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberi ruang kepada komunitas untuk mengusulkan jadwal, tetapi pembahasannya masih berlangsung melalui perantara, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menawarkan bantuan persiapan agar komunitas lebih mudah mengikuti jadwal terbaru.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu penyesuaian pelaksanaan, tetapi belum menjawab persoalan perubahan jadwal yang tidak dibicarakan bersama, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Meneruskan unggahan resmi agar komunitas memperoleh rincian jadwal yang terbaru.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena sebatas memperbarui informasi yang diterima mitra tanpa menyelesaikan keluhannya mengenai koordinasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Memfaslitasi pembicaraan kedua pihak untuk menyepakati kembali jadwal kegiatan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena membuka pembicaraan langsung agar kepentingan kedua pihak dipertimbangkan dalam kesepakatan baru, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi pengurus organisasi mahasiswa yang bekerja sama dengan komunitas literasi. Komunitas mengeluh karena tugas mereka sering berubah akibat menerima arahan berbeda dari beberapa pengurus. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Merangkum arahan para pengurus untuk disampaikan kembali kepada komunitas.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu merapikan informasi, tetapi arahan yang berbeda tetap perlu disepakati terlebih dahulu, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Mengajak kedua pihak menyepakati satu jalur koordinasi untuk pembagian tugas.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan kedua pihak untuk menyepakati jalur koordinasi sehingga arahan tidak saling bertentangan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Meminta komunitas mengikuti arahan dari pengurus yang paling sering mendampingi.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memilih pengurus berdasarkan kedekatan pendampingan, padahal belum tentu ia berwenang menentukan tugas, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Membahas perbedaan arahan dengan ketua organisasi sebelum mengabari komunitas.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena berusaha menyelesaikan perbedaan arahan di internal organisasi, tetapi belum melibatkan komunitas dalam perbaikannya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyarankan komunitas menyesuaikan tugas dengan arahan yang terakhir diterima.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena arahan terbaru belum tentu merupakan keputusan bersama sehingga perubahan tugas dapat terus berulang. Jadi, pilihan ini mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi ketua karang taruna. Dua anggota berselisih soal pembagian tugas hingga enggan berkoordinasi, padahal keduanya menangani perlengkapan untuk acara warga pekan depan. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menetapkan pembagian tugas keduanya berdasarkan kebutuhan persiapan acara.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memberikan kejelasan tugas sesuai kebutuhan acara, tetapi keputusan ketua belum melibatkan keduanya untuk menyelesaikan keberatan masing-masing, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Meminta anggota lain menjadi penghubung keduanya selama persiapan acara.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena membantu komunikasi tetap berjalan, tetapi keduanya masih bergantung pada perantara, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Memindahkan salah satunya ke bagian lain agar persiapan lebih kondusif.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena mengurangi pertemuan yang memicu ketegangan, tetapi belum memperbaiki hubungan kerja mereka, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengingatkan keduanya untuk mendahulukan acara dan membahas perselisihan setelahnya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mengingatkan tanggung jawab bersama, tetapi menunda penyelesaian masalah yang sudah menghambat koordinasi, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Mempertemukan keduanya untuk menyepakati pembagian tugas yang dipersoalkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberi ruang bagi kedua anggota untuk menyelesaikan sumber perselisihan melalui kesepakatan tugas, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi ketua kelompok mahasiswa yang membuat video edukasi tentang hoaks. Anggota dari jurusan berbeda ingin mengerjakan bagian yang sama, sementara bagian lain belum ada yang menangani. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Membagi tugas berdasarkan pengalaman anggota dalam kegiatan yang serupa.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena menggunakan pengalaman sebagai dasar pembagian, tetapi belum memberi ruang bagi anggota untuk menyampaikan kesediaannya, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Membagi tugas melalui undian agar setiap anggota mendapat kesempatan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberi kesempatan yang sama, tetapi undian kurang mempertimbangkan kemampuan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menawarkan pilihan tugas sesuai kemampuan untuk disepakati bersama anggota.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena pembagian tugas mempertimbangkan kemampuan sekaligus melibatkan anggota dalam kesepakatan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Meminta anggota memilih tugas lalu mengerjakan sendiri bagian yang tersisa.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menanggung sendiri sisa pekerjaan sehingga pembagian peran kelompok kurang seimbang. Jadi, pilihan ini mendapat skor 1."
+          },
+          {
+            "teks": "Mengikuti pilihan terbanyak anggota sebagai dasar untuk menentukan pembagian.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena mempertimbangkan pendapat anggota, tetapi pilihan terbanyak belum tentu sesuai dengan kebutuhan tiap bagian, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam rapat organisasi mahasiswa, seorang anggota baru beberapa kali dipotong saat menjelaskan usulnya. Ia kemudian memilih diam, padahal usul tersebut berkaitan dengan masalah yang sedang dibahas. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Memberinya kesempatan melanjutkan penjelasan agar tim dapat menilai usulnya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena langsung memberi ruang kepada anggota untuk menjelaskan usul yang relevan dengan pembahasan, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengajaknya membahas usulan secara pribadi setelah rapat organisasi selesai.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menunjukkan kesediaan mendengarkan, tetapi usul belum masuk dalam pembahasan rapat, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyemangatinya agar lebih percaya diri dalam menyampaikan pendapat berikutnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberi dukungan pribadi, tetapi belum menangani kebiasaan memotong pembicaraan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Memintanya menuliskan usulan untuk dibahas sebelum rapat mengambil keputusan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena memastikan usul tetap dipertimbangkan sebelum keputusan dibuat, tetapi kesempatan menjelaskan secara langsung belum dipulihkan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Menyarankannya mengamati cara anggota lama menyampaikan pendapat dalam rapat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membebankan penyesuaian kepada anggota baru ketika kesempatan berbicaranya justru perlu dijaga, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi panitia kelas belajar gratis bersama komunitas pemuda. Dua hari sebelum kegiatan, penanggung jawab perlengkapan mengaku kewalahan dan meminta bantuan, sedangkan tugas Anda sudah selesai. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Mengirimkan contoh daftar perlengkapan agar ia lebih mudah menata pekerjaan.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menyediakan alat bantu untuk menata pekerjaan, tetapi belum mengurangi beban pelaksanaannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyarankannya mendahulukan perlengkapan utama agar kebutuhan pokok segera siap.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena memberi saran prioritas ketika rekan sudah menyatakan membutuhkan bantuan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Menawarkan diri menggantikannya mengurus perlengkapan agar ia dapat beristirahat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena bersedia mengambil tanggung jawab untuk membantu, tetapi menggantikan seluruh perannya belum tentu diperlukan jika pekerjaan dapat dibagi, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengingatkannya melaporkan perkembangan perlengkapan saat rapat terakhir sebelum kegiatan.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menekankan pelaporan pada waktu berikutnya tanpa membantu mengatasi kesulitan saat ini, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Menawarkan bantuan pada bagian yang disepakati agar pekerjaan dapat dibagi.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberikan bantuan langsung melalui pembagian pekerjaan yang jelas dengan penanggung jawab, sehingga mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda menjadi ketua karang taruna yang mengadakan bazar bersama kelompok ibu warga. Dalam evaluasi, mereka mengeluh karena keputusan acara sering dibuat sebelum pendapat mereka diminta. Sikap Anda adalah ....",
+        "opsi": [
+          {
+            "teks": "Menjelaskan pertimbangan panitia agar mereka memahami keputusan yang sudah dibuat.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membantu mitra memahami alasan keputusan, tetapi belum memperbaiki keterlibatan mereka, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Melibatkan perwakilan mereka dalam penyusunan rencana kegiatan bersama berikutnya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena memberi mitra peran sejak penyusunan rencana sehingga mereka ikut membentuk keputusan bersama. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Mengirimkan rancangan kegiatan berikutnya untuk mereka beri masukan sebelum ditetapkan.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membuka kesempatan memberi masukan sebelum keputusan ditetapkan, tetapi rancangan awal masih disusun oleh panitia, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Mengumpulkan saran mereka sebagai bahan pembahasan internal pengurus karang taruna.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena menampung saran, tetapi pembahasannya tetap dilakukan secara internal, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Menyampaikan hasil keputusan lebih awal agar mereka memiliki waktu menyiapkan tugas.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mempercepat penyampaian informasi, sementara keluhan utamanya adalah kurang dilibatkan dalam pengambilan keputusan, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda mengikuti kegiatan relawan lintas kampus. Setelah kegiatan selesai, relawan dari kampus lain menawarkan kerja sama lanjutan karena memiliki program pendampingan belajar yang sejalan dengan komunitas Anda. Sikap Anda adalah....",
+        "opsi": [
+          {
+            "teks": "Menyimpan kontaknya agar mudah dihubungi ketika komunitas membutuhkan bantuan.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena menjaga akses komunikasi, tetapi pemanfaatannya masih menunggu kebutuhan sendiri, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Mengundangnya mengikuti kegiatan komunitas agar ia mengenal anggota lainnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena memperluas hubungan dengan anggota komunitas, tetapi belum membahas kesesuaian program, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Bertukar informasi program untuk menemukan kegiatan yang dapat dikerjakan bersama.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena menanggapi tawaran dengan saling mengenali program dan mencari kegiatan yang sesuai bagi kedua pihak, sehingga mendapat skor 5."
+          },
+          {
+            "teks": "Mengikuti akun komunitasnya agar tetap mengetahui perkembangan kegiatan mereka.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena sebatas mengikuti informasi kegiatan tanpa menanggapi tawaran kerja sama secara langsung, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Meneruskan tawarannya kepada pengurus komunitas untuk dibahas kemungkinan kerja samanya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena membawa peluang kepada pengurus yang dapat menindaklanjutinya, tetapi belum menggali bentuk kerja sama yang ditawarkan, sehingga mendapat skor 4."
           }
         ]
       }
