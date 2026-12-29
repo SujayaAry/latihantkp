@@ -1,4 +1,4 @@
-// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (29 soal).
+// Bank soal TKP Sosial Budaya - Try Out SKD CASN 2027 Part 7, Part 39, Part 40 & Part 41 (36 soal, termasuk tambahan Try Out SKD 2026).
 (function () {
   window.BANK_SOAL = window.BANK_SOAL || {};
   window.BANK_SOAL['sosial-budaya'] = {
@@ -871,6 +871,216 @@
             "teks": "Menawarkan makanan ringan yang tersedia sebagai pengganti hidangan utama.",
             "bobot": 2,
             "pembahasan": "Pilihan ini kurang tepat karena menawarkan pengganti, tetapi makanan ringan belum setara dengan hidangan utama, sehingga mendapat skor 2."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru menempati rumah dinas di sebuah desa. Warga di sana terbiasa saling menyapa dan singgah sebentar di rumah tetangga sepulang beraktivitas, sedangkan Anda sering pulang kerja saat hari sudah malam. Seorang warga mulai mengira Anda tidak ingin bergaul, dan anggapan itu menyebar ke tetangga lain. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menghadiri kegiatan warga ketika jadwal kerja memungkinkan agar mereka lebih mengenal saya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena kehadiran dalam kegiatan membantu perkenalan, tetapi hanya dilakukan ketika jadwal memungkinkan, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya tetap menjalankan rutinitas karena warga lambat laun memahami kebiasaan saya setelah cukup lama bertetangga.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena membiarkan anggapan berkembang dapat memperlebar jarak dengan tetangga, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya memulai percakapan dengan tetangga dan mencari waktu yang memungkinkan saya mengikuti kebiasaan warga.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Adaptif dalam BerAKHLAK. Berinteraksi langsung memberi kesempatan untuk saling memahami kebiasaan dan jadwal yang berbeda. Mencari waktu yang memungkinkan menjaga hubungan dengan warga tanpa mengabaikan kewajiban kerja. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya menjelaskan melalui ketua RT bahwa jadwal pekerjaan saya membuat waktu berbincang dengan tetangga terbatas.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena penjelasan melalui ketua RT meluruskan keadaan, tetapi Anda tidak berinteraksi langsung dengan warga, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menjelaskan jadwal pekerjaan saya ketika berpapasan dan menyempatkan diri berbincang pada kesempatan berikutnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena penjelasan disampaikan langsung dan ada niat berbincang, tetapi masih menunggu kesempatan berpapasan, sehingga mendapat skor 4."
+          }
+        ]
+      },
+      {
+        "soal": "Anda koordinator relawan penyaluran bantuan banjir di sebuah kecamatan. Paket makanan telah disiapkan seragam, tetapi sebagian warga memiliki pantangan makanan karena keyakinan atau kondisi kesehatan. Jenis dan jumlah bahan pangan yang tersisa di gudang bervariasi. Penyaluran harus dilakukan serentak di beberapa posko pengungsian. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menyiapkan pangan alternatif di lokasi agar warga dapat memilih sesuai kebutuhan masing-masing.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena pilihan tersedia di lokasi, tetapi bahan yang sesuai dapat habis sebelum semua warga terlayani, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menyalurkan paket sesuai daftar awal karena pembagian seragam memudahkan penyaluran sesuai jadwal.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena penyaluran cepat, tetapi pantangan karena keyakinan dan kesehatan diabaikan, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya menambahkan beberapa jenis pangan pada setiap paket agar warga memiliki pilihan yang lebih beragam.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena pilihan menjadi lebih beragam, tetapi belum menjamin terpenuhinya pantangan setiap warga, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya meminta perangkat desa membantu pertukaran isi paket setelah penyaluran kepada seluruh warga di setiap posko selesai.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pertukaran setelah penyaluran membuat warga dengan pantangan terlambat memperoleh pangan yang aman, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menyesuaikan isi paket dengan kebutuhan khusus setiap warga yang didata melalui perangkat desa setempat.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Berorientasi Pelayanan dalam BerAKHLAK. Pendataan sebelum penyaluran membantu mencocokkan kebutuhan warga dengan stok yang beragam. Jika pilihan baru diberikan di lokasi, bahan yang sesuai bisa habis sebelum semua warga terlayani. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Seorang pegawai baru di unit Anda memiliki ayah yang pernah terlibat perkara pidana. Pegawai tersebut berkinerja baik, tetapi beberapa rekan enggan satu tim dengannya karena latar belakang keluarganya. Anda ditugasi menyusun kelompok untuk penugasan berikutnya, dan beberapa rekan sudah menyampaikan keberatan secara terbuka. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya bermaksud memberinya kesempatan, namun masih mempertimbangkan kenyamanan anggota lain saat bekerja dengannya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena kesempatan ingin diberikan, tetapi keberatan yang berdasar pada latar keluarga masih dibiarkan memengaruhi keputusan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya mempertimbangkan kemampuannya dengan kriteria yang sama seperti calon anggota kelompok lainnya.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena penilaian dilakukan dengan kriteria yang sama, tetapi penempatannya belum diputuskan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya tetap berinteraksi dengannya secara wajar dan menyarankan rekan lain mempertimbangkan kemampuannya dalam bekerja.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena sikap wajar dan saran kepada rekan sudah positif, tetapi Anda belum menggunakan wewenang untuk menempatkannya, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menempatkan pegawai tersebut sesuai kompetensinya setelah menilai kemampuan setiap calon anggota tim.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Kolaboratif dalam BerAKHLAK. Pegawai tersebut berkinerja baik. Melibatkannya berdasarkan kompetensi dan kebutuhan tim menunjukkan penghargaan terhadap individu tanpa menjadikan riwayat keluarganya sebagai pertimbangan penugasan. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya memilih pegawai lain yang kemampuannya sebanding agar suasana kelompok sejak awal tetap nyaman.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena menyingkirkannya demi kenyamanan merupakan diskriminasi atas hal yang bukan perbuatannya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam acara kebersamaan kantor akhir tahun, setiap pegawai membawa makanan khas daerahnya. Seorang rekan dengan bangga menyodorkan masakan yang ia buat sendiri dan meminta Anda mencicipinya di depan rekan lain. Masakan itu mengandung bahan yang membuat Anda alergi. Ia tampak sangat berharap Anda menyukainya. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya menerima masakan itu dengan senang hati dan menyimpannya untuk dibawa pulang bagi keluarga di rumah.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena masakan diterima dengan hangat, tetapi alasan alergi tidak disampaikan secara terbuka, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya mencicipi masakan itu dengan senang hati untuk menghargai jerih payahnya meskipun berisiko bagi saya.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mencicipi bahan pemicu alergi membahayakan kesehatan Anda, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya mengatakan sudah kenyang agar ia tidak merasa tersinggung oleh penolakan saya itu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena alasan yang tidak jujur dapat memunculkan tawaran serupa dan tidak membantu rekan memahami kondisi Anda, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menyampaikan dengan jujur bahwa saya tidak dapat memakannya karena alergi bahan tertentu.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena kejujuran melindungi kesehatan Anda, tetapi belum disertai upaya menjaga perasaan rekan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menanyakan cerita di balik masakan itu setelah berterus terang bahwa saya alergi bahannya.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Akuntabel dalam BerAKHLAK. Menolak makanan khasnya dapat terasa seperti menolak budayanya, tetapi alasan Anda nyata. Dengan jujur soal alergi sambil menunjukkan minat pada masakannya, Anda menolak makanannya tanpa menolak budayanya. Jujur saja memang benar, tetapi belum cukup menjaga perasaannya. Jadi, pilihan ini mendapat skor 5."
+          }
+        ]
+      },
+      {
+        "soal": "Anda kepala unit di sebuah kantor pelayanan. Seorang pegawai mengajukan izin untuk mengikuti rangkaian ibadah keagamaan selama beberapa hari. Rekan lain khawatir menerima tambahan pekerjaan karena waktu izin itu bertepatan dengan masa penyelesaian laporan tahunan unit. Pegawai tersebut selama ini dikenal rajin dan jarang mengambil cuti. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya menyarankan pegawai mempertimbangkan pengajuan izin pada periode lain karena tim sedang mengejar tenggat.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena meminta menunda ibadah dapat mengabaikan hak pegawai sebelum pilihan pengaturan tugas dibahas, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya membahas pengaturan tugas dengannya dan mengatur penyesuaian sejauh jadwal serta kapasitas tim memungkinkan.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Kolaboratif dalam BerAKHLAK. Pembahasan bersama memungkinkan pengaturan yang menghormati kegiatan ibadah serta beban kerja rekan. Penyesuaian perlu mempertimbangkan ketentuan izin dan kapasitas tim. Menyerahkan seluruh penyesuaian kepada pegawai belum tentu menyelesaikan kebutuhan koordinasi. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya membicarakan kebutuhan izin dan meminta ia menyiapkan rencana penyelesaian pekerjaannya sebelum jadwal ibadah.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena rencana penyelesaian menjaga tanggung jawab, tetapi beban penyesuaian lebih banyak diletakkan pada pegawai, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya meminta pegawai mengatur sendiri waktu kegiatan ibadah agar tenggat laporan tim tidak terganggu.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena pegawai dibiarkan menyesuaikan ibadahnya sendiri tanpa dukungan pimpinan, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya menawarkan penyesuaian jadwal tim berdasarkan perkiraan beban kerja ketika pegawai itu mengambil izin.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena jadwal tim disesuaikan, tetapi hanya berdasarkan perkiraan tanpa membahas pengaturan tugas dengan pegawai tersebut, sehingga mendapat skor 3."
+          }
+        ]
+      },
+      {
+        "soal": "Dalam kelompok kerja Anda, seorang rekan berasal dari wilayah dengan akses pelatihan yang terbatas. Ia mampu mengolah data sederhana, tetapi belum terbiasa dengan istilah teknis yang dipakai tim. Beberapa rekan mulai enggan melibatkannya dalam pembahasan, dan ia sendiri tampak semakin jarang berpendapat dalam rapat. Apa yang Anda lakukan?",
+        "opsi": [
+          {
+            "teks": "Saya membantunya memahami istilah teknis dan mengajaknya menyampaikan hasil pekerjaannya dalam pembahasan tim.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Kompeten dalam BerAKHLAK. Penjelasan yang sesuai kebutuhan membantu rekan mengikuti pembahasan. Membuka ruang untuk menyampaikan pekerjaannya menjaga partisipasi dan kesempatan berkembang tanpa memandang latar belakang wilayahnya. Jadi, pilihan ini mendapat skor 5."
+          },
+          {
+            "teks": "Saya mengusulkan kepadanya untuk mengikuti pembelajaran mandiri sebelum pembahasan teknis tim yang berikutnya.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena belajar mandiri dapat membantu, tetapi ia tidak didampingi dan tetap berisiko tersisih, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menjelaskan kembali istilah yang belum dipahami dan memberikan contoh pekerjaan agar dapat dipelajari.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena penjelasan dan contoh membantu pemahaman, tetapi partisipasinya dalam rapat belum didorong, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya menempatkannya pada bagian pekerjaan sederhana sampai kemampuan teknisnya mendekati kemampuan anggota tim yang lain.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena membatasinya pada pekerjaan sederhana mengurangi kesempatan untuk berkembang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya meminta ketua tim memindahkannya ke kelompok dengan tuntutan teknis lebih rendah.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena memindahkannya berarti mengucilkan rekan alih-alih membantunya, sehingga mendapat skor 1."
+          }
+        ]
+      },
+      {
+        "soal": "Anda baru pindah ke sebuah desa dan berencana mengundang tetangga untuk merayakan kepindahan. Di tempat tinggal sebelumnya, Anda biasa mengadakan acara dengan hiburan musik hingga malam. Sejak tinggal di desa itu, beberapa kali Anda melihat tetangga mengadakan syukuran sederhana dengan doa bersama. Bagaimana sikap Anda?",
+        "opsi": [
+          {
+            "teks": "Saya mengadakan syukuran sederhana dengan mengundang tetangga agar kami memiliki kesempatan untuk saling mengenal lebih dekat.",
+            "bobot": 4,
+            "pembahasan": "Pilihan ini juga baik karena acara sederhana selaras dengan pengamatan Anda, tetapi kebiasaan warga belum dipastikan, sehingga mendapat skor 4."
+          },
+          {
+            "teks": "Saya mengadakan acara seperti kebiasaan saya dengan mengajak warga yang tertarik untuk datang.",
+            "bobot": 1,
+            "pembahasan": "Pilihan ini paling tidak tepat karena mempertahankan hiburan hingga malam dapat mengganggu lingkungan meskipun undangan bersifat sukarela, sehingga mendapat skor 1."
+          },
+          {
+            "teks": "Saya membatalkan rencana acara dan menyampaikan salam kepada warga ketika bertemu pada kesempatan berikutnya.",
+            "bobot": 2,
+            "pembahasan": "Pilihan ini kurang tepat karena konflik terhindar, tetapi kesempatan mempererat hubungan dengan tetangga hilang, sehingga mendapat skor 2."
+          },
+          {
+            "teks": "Saya mempertahankan sebagian rencana awal dan menyesuaikan waktu acara dengan kebiasaan warga sekitar.",
+            "bobot": 3,
+            "pembahasan": "Pilihan ini cukup baik karena waktu acara disesuaikan, tetapi bentuk hiburannya belum tentu diterima warga, sehingga mendapat skor 3."
+          },
+          {
+            "teks": "Saya menyesuaikan bentuk acara dengan kebiasaan warga yang saya tanyakan lebih dulu kepada ketua RT.",
+            "bobot": 5,
+            "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Adaptif dalam BerAKHLAK. Pengamatan awal belum tentu menggambarkan semua kebiasaan masyarakat. Mencari pemahaman dari pengurus lingkungan membantu menyesuaikan kegiatan tanpa harus meninggalkan seluruh kebiasaan pribadi. Jadi, pilihan ini mendapat skor 5."
           }
         ]
       }
