@@ -25,7 +25,7 @@
           {
             "teks": "Mengadakan pertunjukan seni di tempat umum.",
             "bobot": 3,
-            "pembahasan": "Pilihan ini cukup baik karena mengadakan pertunjukan di tempat umum dapat menarik perhatian masyarakat, tetapi kurang memiliki aspek edukasi dan keberlanjutan sehingga mendapat skor 3."
+            "pembahasan": "Pilihan ini cukup baik karena mengadakan pertunjukan di tempat umum dapat menarik perhatian masyarakat tetapi kurang memiliki aspek edukatif dan berkelanjutan, sehingga mendapat skor 3."
           },
           {
             "teks": "Berkolaborasi dengan komunitas seni untuk mengadakan festival seni tradisional.",
@@ -65,7 +65,7 @@
         ]
       },
       {
-        "soal": "Anda adalah kepala departemen di kementerian yang menerima banyak pegawai baru dari berbagai daerah dengan latar budaya dan bahasa berbeda. Langkah terbaik untuk mengelola keberagaman dan membangun keharmonisan kerja adalah ...",
+        "soal": "Anda adalah kepala departemen di kementerian yang menerima banyak pegawai baru dari berbagai daerah dengan latar budaya dan bahasa berbeda. Langkah terbaik untuk membangun keberagaman dan keharmonisan kerja adalah ...",
         "opsi": [
           {
             "teks": "Mendorong pegawai baru untuk menyesuaikan diri dengan budaya kerja yang sudah ada.",
@@ -170,7 +170,7 @@
           {
             "teks": "Mengajak anak-anak bermain permainan tradisional dari berbagai daerah.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga baik karena bermain permainan tradisional dari berbagai daerah mendorong interaksi positif dan pemahaman tentang keberagaman, tetapi pendekatannya lebih menekankan pengalaman daripada edukasi yang mendalam sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga baik karena bermain permainan tradisional dari berbagai daerah mendorong interaksi positif dan pemahaman tentang keberagaman, tetapi pendekatannya lebih bersifat pengalaman daripada edukatif mendalam, sehingga mendapat skor 4."
           },
           {
             "teks": "Menyelenggarakan pertunjukan seni dengan tema keberagaman.",
@@ -185,7 +185,7 @@
         ]
       },
       {
-        "soal": "Tim Anda kedatangan pegawai baru dari daerah lain. Ia masih kesulitan memahami beberapa kebiasaan komunikasi di kantor sehingga beberapa rekan mulai kesulitan bekerja sama dengannya. Sikap Anda adalah ...",
+        "soal": "Tim Anda kedatangan pegawai baru dari daerah lain. Ia masih kesulitan memahami beberapa kebiasaan komunikasi di kantor sehingga beberapa rekan mulai kesulitan menjalin adaptasi dengannya. Sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Mengajaknya memahami kebiasaan kerja sambil tetap menghargai gaya komunikasinya.",
@@ -315,7 +315,7 @@
           {
             "teks": "Mengingatkan secara baik bahwa candaan mengenai identitas dapat menyinggung orang lain.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena Anda mencegah candaan berkembang menjadi perilaku yang merendahkan kelompok tertentu dengan cara yang langsung, tetapi tetap santun, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena Anda secara langsung tetapi tetap santun mencegah candaan berkembang menjadi perilaku yang merendahkan kelompok tertentu, sehingga mendapat skor 5."
           },
           {
             "teks": "Mengajak rekan yang tersinggung tersebut berbicara pribadi setelah kegiatan selesai.",
@@ -500,7 +500,7 @@
           {
             "teks": "Menjelaskan batas dokumentasi dan mengarahkan pengambilan gambar pada bagian yang diizinkan.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena menjelaskan batas dokumentasi sekaligus memberikan alternatif pengambilan gambar yang diizinkan. Dengan begitu, adat dihormati dan peliputan tetap berjalan, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena menjelaskan batas dokumentasi sekaligus memberikan alternatif pengambilan gambar yang diizinkan sehingga adat dihormati dan peliputan tetap berjalan. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Mengajak pembuat konten meliput kerajinan agar tetap memperoleh bahan promosi budaya.",
@@ -520,7 +520,7 @@
           {
             "teks": "Menjelaskan bahwa isi materi tetap berlaku meskipun contoh yang digunakan berbeda dengan kondisi masyarakat setempat.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena tidak adaptif terhadap kondisi sosial peserta, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena kurang adaptif terhadap kondisi sosial peserta, sehingga mendapat skor 2."
           },
           {
             "teks": "Melanjutkan materi yang tersedia kemudian mencatat masukan warga untuk perbaikan pada kegiatan berikutnya.",
@@ -655,7 +655,7 @@
           {
             "teks": "Menggunakan dialog bahasa Indonesia sambil menyisipkan ungkapan daerah agar penonton tetap mengenalnya.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena masih mengenalkan ungkapan daerah, tetapi penggunaan bahasa daerah menjadi terbatas. Akibatnya, tujuan pelestariannya kurang optimal, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena masih mengenalkan ungkapan daerah, tetapi penggunaan bahasa daerah menjadi terbatas sehingga tujuan pelestariannya kurang optimal. Jadi, pilihan ini mendapat skor 2."
           },
           {
             "teks": "Mengawali video dengan pengantar berbahasa Indonesia agar penonton mengenal latar budaya ceritanya.",
@@ -680,7 +680,7 @@
           {
             "teks": "Mengajak perwakilan penghuni menyepakati waktu dan area bersama sehingga kebutuhan bersosialisasi dan beristirahat dapat sama-sama terakomodasi.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena melibatkan penghuni dalam menentukan aturan bersama. Dengan begitu, kebutuhan untuk bersosialisasi dan beristirahat dapat berjalan seimbang, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan penghuni dalam menentukan aturan bersama sehingga kebutuhan untuk bersosialisasi dan beristirahat dapat berjalan seimbang. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Menentukan jam tenang berdasarkan kebiasaan kelompok yang jumlah anggotanya paling banyak.",
@@ -715,7 +715,7 @@
           {
             "teks": "Menyusun aktivitas kolaboratif dengan anggota kelompok yang beragam sehingga interaksi terjadi secara alami melalui tujuan bersama.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena menciptakan kerja sama melalui aktivitas bersama. Dengan begitu, interaksi antarkelompok berkembang secara alami, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena menciptakan kerja sama melalui aktivitas bersama sehingga interaksi antarkelompok berkembang secara alami. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Meminta tokoh dari setiap kelompok memperkenalkan anggotanya kepada peserta lain sebelum kegiatan dimulai.",
@@ -1003,7 +1003,7 @@
             "pembahasan": "Pilihan ini paling tidak tepat karena meminta menunda ibadah dapat mengabaikan hak pegawai sebelum pilihan pengaturan tugas dibahas, sehingga mendapat skor 1."
           },
           {
-            "teks": "Saya membahas pengaturan tugas dengannya dan mengatur penyesuaian sejauh jadwal serta kapasitas tim memungkinkan.",
+            "teks": "Saya membahas pengaturan tugas dengannya dan mengatur penyesuaian sepanjang jadwal serta kapasitas tim memungkinkan.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Harmonis dan Kolaboratif dalam BerAKHLAK. Pembahasan bersama memungkinkan pengaturan yang menghormati kegiatan ibadah serta beban kerja rekan. Penyesuaian perlu mempertimbangkan ketentuan izin dan kapasitas tim. Menyerahkan seluruh penyesuaian kepada pegawai belum tentu menyelesaikan kebutuhan koordinasi. Jadi, pilihan ini mendapat skor 5."
           },
