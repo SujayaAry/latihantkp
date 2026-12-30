@@ -45,7 +45,7 @@
           {
             "teks": "Anda menggunakan warna-warna yang gelap dan suram untuk menimbulkan rasa prihatin dan menciptakan suasana serius.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena warna gelap dan suram bisa membuat pesan terasa negatif dan menimbulkan kecemasan berlebihan sehingga kurang efektif dalam kampanye publik sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena warna gelap dan suram bisa membuat pesan terasa negatif dan menimbulkan kecemasan berlebihan, tetapi kurang efektif dalam kampanye publik, sehingga mendapat skor 2."
           },
           {
             "teks": "Anda menggunakan gambar-gambar yang simbolis dan artistik untuk menyampaikan pesan dan menciptakan suasana estetis.",
@@ -340,7 +340,7 @@
           {
             "teks": "Mengajak rekan berdiskusi secara terbuka untuk memahami alasan dan konteks bacaannya.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena membaca buku tentang ideologi radikal tidak otomatis berarti menganut paham tersebut, sehingga dialog terbuka untuk memahami konteksnya tanpa menghakimi adalah langkah yang tepat. Jadi, pilihan ini mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena Anda memilih dialog terbuka untuk memahami konteks tanpa langsung menghakimi, sehingga mendapat skor 5."
           },
           {
             "teks": "Mengingatkan teman lain agar tidak memberi label hanya berdasarkan jenis buku yang dibaca.",
@@ -425,7 +425,7 @@
         ]
       },
       {
-        "soal": "Sebuah organisasi menyalurkan bantuan dengan syarat mengikuti kegiatannya serta mengajak penerima menjauhi warga yang berbeda pandangan. Sebagai ketua lingkungan, sikap Anda adalah ...",
+        "soal": "Sebuah organisasi menyalurkan bantuan dengan syarat mengikuti kegiatannya serta mengajak penerima menjauhi warga berbeda pandangan. Sebagai ketua lingkungan, sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Membatasi kegiatan organisasi sampai tujuan dan mekanisme kegiatannya dapat diperiksa.",
@@ -595,7 +595,7 @@
           {
             "teks": "Mendokumentasikan indikasi yang ditemukan, mengedukasi peserta, dan melaporkannya melalui kanal resmi yang berwenang untuk ditindaklanjuti.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena menggabungkan dokumentasi, edukasi pencegahan, dan pelaporan kepada pihak yang berwenang. Dengan begitu, risiko dapat ditangani secara tepat, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena menggabungkan dokumentasi, edukasi pencegahan, dan pelaporan kepada pihak yang berwenang sehingga risiko dapat ditangani secara tepat. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Bergabung ke grup tertutup tersebut agar dapat mengetahui seluruh aktivitasnya secara langsung.",
@@ -833,7 +833,7 @@
             "pembahasan": "Pilihan ini paling tidak tepat karena menghapus tautan dari grup tanpa menindaklanjuti akun atau memberi penjelasan kepada anggota, sehingga mendapat skor 1."
           },
           {
-            "teks": "Meminta penyebaran tautan dihentikan, menyimpan bukti untuk dilaporkan, dan mengarahkan donasi ke lembaga tepercaya.",
+            "teks": "Meminta tautan dihentikan dan mengarahkan donasi ke lembaga tepercaya.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena menghentikan penyebaran di grup, menyimpan bukti kanal bermasalah untuk dilaporkan, dan tetap memberi jalan aman bagi teman yang ingin membantu korban, sehingga mendapat skor 5."
           },
@@ -870,7 +870,7 @@
           {
             "teks": "Saya mengajak komunitas melonggarkan persyaratannya supaya keluarga tersebut masih bisa hadir sebagai pengunjung.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena keluarga tersebut tetap dibatasi sebagai pengunjung sehingga perlakuannya tidak setara, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena keluarga tersebut tetap dibatasi sebagai pengunjung sehingga perlakuannya tidak setara. Jadi, pilihan ini mendapat skor 2."
           }
         ]
       },
