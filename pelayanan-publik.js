@@ -73,7 +73,7 @@
             "pembahasan": "Pilihan ini juga baik karena meminta bukti bisa memperjelas laporan, tetapi dapat membuat warga merasa terbebani atau enggan melapor sehingga mendapat skor 4."
           },
           {
-            "teks": "Mengabaikan laporan warga karena Anda tidak ingin masalahnya menjadi rumit.",
+            "teks": "Mengabaikan laporan warga karena Anda tidak ingin masalah rumit.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena mengabaikan laporan berarti menghindari tanggung jawab sebagai pegawai pelayanan publik sehingga mendapat skor 1."
           },
@@ -95,7 +95,7 @@
         ]
       },
       {
-        "soal": "Anda bekerja di bagian kasir dan pemesanan sebuah restoran cepat saji. Seorang pelanggan tampak terburu-buru dan ingin memesan makanan dengan cepat. Tindakan Anda ...",
+        "soal": "Anda bekerja di sebuah restoran cepat saji di bagian kasir dan pemesanan. Seorang pelanggan tampak terburu-buru dan ingin memesan makanan dengan cepat. Tindakan Anda ...",
         "opsi": [
           {
             "teks": "Menyapa dengan ramah dan bertanya apa yang ingin dipesan.",
@@ -133,7 +133,7 @@
             "pembahasan": "Pilihan ini kurang tepat karena mengarahkan ibu hamil ke fasilitas lain bisa menyulitkan mereka, terutama jika akses transportasi menjadi kendala utama sehingga mendapat skor 2."
           },
           {
-            "teks": "Menyarankan ibu hamil datang lebih awal agar bisa mendapatkan nomor antrean lebih awal.",
+            "teks": "Menyarankan ibu hamil datang lebih awal agar bisa mendapatkan antrean lebih awal.",
             "bobot": 3,
             "pembahasan": "Pilihan ini cukup baik karena anjuran datang lebih awal bisa menjadi solusi sederhana, tetapi tidak mengatasi permasalahan antrean panjang secara sistematis sehingga mendapat skor 3."
           },
@@ -245,7 +245,7 @@
         ]
       },
       {
-        "soal": "Digitalisasi layanan publik masih menyulitkan sebagian lansia, seperti disoroti Ombudsman RI. Saat bertugas, Anda menemui lansia yang kesulitan mendaftar melalui aplikasi, sehingga Anda akan ...",
+        "soal": "Digitalisasi layanan publik masih menyulitkan sebagian lansia, seperti disoroti Ombudsman RI. Saat bertugas, Anda menemui lansia yang kesulitan mendaftar melalui aplikasi, sehingga Anda ...",
         "opsi": [
           {
             "teks": "Menjelaskan tahapan pendaftaran secara perlahan agar mudah dipahami.",
@@ -395,7 +395,7 @@
         ]
       },
       {
-        "soal": "Sebagai ketua RT, Anda menerima keluhan mengenai sampah yang sering menumpuk. Petugas pengangkut beberapa kali terlambat, tetapi sebagian warga juga sering membuang sampah di luar jadwal. Sikap Anda adalah ...",
+        "soal": "Anda sebagai ketua RT menerima keluhan mengenai sampah yang sering menumpuk. Petugas pengangkut beberapa kali terlambat, tetapi sebagian warga juga sering membuang sampah di luar jadwal. Sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Mengingatkan petugas dan warga agar sama-sama menaati jadwal yang berlaku.",
@@ -435,7 +435,7 @@
           {
             "teks": "Menjelaskan bagian yang salah agar pemohon memahami cara pengisiannya.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga baik karena memberikan edukasi tentang bagian yang salah membantu pemohon, tetapi belum disertai pendampingan sampai perbaikan selesai, sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga baik karena memberikan edukasi terhadap bagian yang salah, tetapi belum cukup kuat dalam mendampingi proses penyelesaian, sehingga mendapat skor 4."
           },
           {
             "teks": "Mengarahkannya menggunakan fasilitas bantuan daring yang tersedia.",
@@ -525,7 +525,7 @@
           {
             "teks": "Menjelaskan persyaratan dengan bahasa yang lebih sederhana kepada masyarakat.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena menyederhanakan bahasa tanpa mengubah substansi persyaratan. Dengan begitu, masyarakat lebih mudah memahami ketentuan dan kesalahan dokumen dapat dikurangi, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena menyederhanakan bahasa tanpa mengubah substansi persyaratan sehingga masyarakat lebih mudah memahami ketentuan dan kesalahan dokumen dapat dikurangi. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Mengusulkan penyederhanaan istilah pada dokumen persyaratan resmi.",
@@ -545,7 +545,7 @@
         ]
       },
       {
-        "soal": "Anda bertugas di bagian pelayanan akademik. Seorang mahasiswa tidak dapat melampirkan sertifikat orientasi mahasiswa baru sebagai syarat wisuda karena hilang saat rumahnya terdampak banjir, meskipun ia telah mengikuti kegiatan tersebut. Sikap Anda adalah ...",
+        "soal": "Anda bertugas di bagian pelayanan akademik. Seorang mahasiswa tidak dapat melampirkan sertifikat orientasi mahasiswa baru sebagai syarat wisuda karena hilang saat rumahnya terdampak banjir, meski ia telah mengikuti kegiatan tersebut. Sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Meminta mahasiswa mengikuti kembali kegiatan orientasi mahasiswa agar dapat memperoleh sertifikat baru sebagai persyaratan wisuda.",
@@ -555,7 +555,7 @@
           {
             "teks": "Memeriksa data kepesertaan orientasi pada arsip kampus lalu membantu mahasiswa memperoleh bukti pengganti sesuai prosedur yang berlaku.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena petugas terlebih dahulu memverifikasi kepesertaan mahasiswa melalui arsip kampus lalu membantu memperoleh bukti pengganti sesuai prosedur. Dengan begitu, hak mahasiswa tetap terlayani dan persyaratan administrasi tetap terpenuhi, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena petugas terlebih dahulu memverifikasi kepesertaan mahasiswa melalui arsip kampus lalu membantu memperoleh bukti pengganti sesuai prosedur sehingga hak mahasiswa tetap terlayani dan persyaratan administrasi tetap terpenuhi. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Menerima pendaftaran wisuda terlebih dahulu lalu meminta mahasiswa melengkapi sertifikat setelah proses wisuda selesai.",
@@ -635,7 +635,7 @@
         ]
       },
       {
-        "soal": "Anda adalah kepala layanan masyarakat. Sebagian warga tetap datang langsung meskipun keperluannya dapat diselesaikan secara daring karena merasa lebih mudah mendapat penjelasan. Sikap Anda adalah ...",
+        "soal": "Anda adalah kepala layanan masyarakat. Sebagian warga tetap datang langsung meski keperluannya dapat diselesaikan secara daring karena merasa lebih mudah mendapat penjelasan. Sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Mengarahkan masyarakat untuk menggunakan layanan daring.",
@@ -655,7 +655,7 @@
           {
             "teks": "Mengevaluasi kemudahan penggunaan layanan daring bagi masyarakat.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena mengevaluasi kemudahan penggunaan layanan daring dapat membantu menemukan bagian layanan yang masih menyulitkan masyarakat. Hasilnya dapat menjadi dasar agar perbaikan dapat dilakukan secara menyeluruh, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena mengevaluasi kemudahan penggunaan layanan daring dapat membantu menemukan bagian layanan yang masih menyulitkan masyarakat sehingga perbaikan dapat dilakukan secara menyeluruh. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Menyesuaikan layanan daring berdasarkan kebutuhan masyarakat.",
@@ -665,7 +665,7 @@
         ]
       },
       {
-        "soal": "Anda bertugas di pendaftaran poli rumah sakit. Seorang pasien menduga antrean tidak adil karena meskipun mendapat nomor pertama, pasien lain dipanggil lebih dahulu. Langkah pertama Anda adalah ...",
+        "soal": "Anda bertugas di pendaftaran poli rumah sakit. Seorang pasien menduga antrean tidak adil karena meski mendapat nomor pertama, pasien lain dipanggil lebih dahulu. Langkah pertama Anda adalah ...",
         "opsi": [
           {
             "teks": "Menjelaskan bahwa urutan pemanggilan pasien dapat menyesuaikan kondisi pelayanan.",
@@ -680,7 +680,7 @@
           {
             "teks": "Memeriksa kembali urutan pemanggilan pasien pada sistem antrean.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena petugas perlu memeriksa kembali data dan urutan pemanggilan pada sistem sebelum memberikan penjelasan. Dengan begitu, informasi yang disampaikan kepada pasien didasarkan pada kondisi yang sebenarnya, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena petugas perlu memeriksa kembali data dan urutan pemanggilan pada sistem sebelum memberikan penjelasan, sehingga informasi yang disampaikan kepada pasien berdasarkan kondisi yang sebenarnya. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Menjelaskan alasan pemanggilan pasien berdasarkan informasi yang tersedia.",
@@ -943,7 +943,7 @@
             "pembahasan": "Pilihan ini paling tidak tepat karena tanggal aktivasi belum membuktikan adanya persetujuan pelanggan dan penjelasan ini berisiko memperkeruh keluhan, sehingga mendapat skor 1."
           },
           {
-            "teks": "Saya mengajukan penelusuran tagihan dengan nomor pengaduan berdasarkan kronologi keluhan yang saya catat.",
+            "teks": "Saya mengajukan penelusuran tagihan bernomor pengaduan berdasarkan kronologi keluhan yang saya catat.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena mencerminkan nilai Berorientasi Pelayanan dan Akuntabel dalam BerAKHLAK. Bukti mengenai cara aktivasi belum tersedia. Penelusuran yang terdokumentasi membantu memastikan penyebab tagihan dan memberi pelanggan jalur pemantauan. Penghentian layanan hanya mencegah biaya lanjutan; sengketa tagihan sebelumnya belum terselesaikan. Jadi, pilihan ini mendapat skor 5."
           },
@@ -975,7 +975,7 @@
           {
             "teks": "Saya memberikan alat kepada klub tersebut karena mereka selama ini tertib mengembalikan barang pinjaman.",
             "bobot": 1,
-            "pembahasan": "Pilihan ini paling tidak tepat karena ketertiban mengembalikan alat tidak membenarkan pelanggaran urutan, sehingga hak klub lain terabaikan, sehingga mendapat skor 1."
+            "pembahasan": "Pilihan ini paling tidak tepat karena ketertiban mengembalikan alat tidak membenarkan pelanggaran urutan, sehingga hak klub lain terabaikan. Jadi, pilihan ini mendapat skor 1."
           },
           {
             "teks": "Saya memeriksa kembali jadwal pengembalian alat untuk memberikan perkiraan waktu peminjaman yang lebih pasti kepadanya.",
@@ -1093,9 +1093,9 @@
             "pembahasan": "Pilihan ini paling tidak tepat karena warga yang sudah datang diminta kembali lagi, padahal bantuan dapat diberikan saat itu juga, sehingga mendapat skor 1."
           },
           {
-            "teks": "Saya menawarkan bantuan berdasarkan panduan yang tersedia sejauh tahapan pengisiannya dapat saya pahami sendiri.",
+            "teks": "Saya menawarkan bantuan berdasarkan panduan yang tersedia sepanjang tahapan pengisiannya dapat saya pahami sendiri.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga baik karena bantuan segera diberikan, tetapi hanya sebatas pemahaman Anda sehingga ada tahapan yang mungkin tidak terbantu, sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga baik karena bantuan segera diberikan, tetapi hanya sebatas pemahaman Anda sehingga ada tahapan yang mungkin tidak terbantu. Jadi, pilihan ini mendapat skor 4."
           },
           {
             "teks": "Saya menghubungkan warga dengan rekan yang menguasai fitur itu dan ikut mempelajari langkah-langkahnya.",
