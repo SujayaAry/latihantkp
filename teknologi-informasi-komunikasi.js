@@ -35,7 +35,7 @@
         ]
       },
       {
-        "soal": "Di era digital, banyak warga menjadi korban penipuan jual beli di media sosial. Bagaimana cara terbaik agar kita bisa lebih waspada dan tidak mudah tertipu saat bertransaksi online?",
+        "soal": "Di era digital, banyak masyarakat menjadi korban penipuan jual beli di media sosial. Bagaimana cara terbaik agar kita bisa lebih waspada dan tidak mudah tertipu saat bertransaksi online?",
         "opsi": [
           {
             "teks": "Selalu memastikan penjual memiliki identitas yang jelas dan dapat diverifikasi sebelum bertransaksi.",
@@ -50,7 +50,7 @@
           {
             "teks": "Bertanya kepada teman atau keluarga sebelum membeli sesuatu dari toko online yang belum dikenal.",
             "bobot": 3,
-            "pembahasan": "Pilihan ini cukup baik karena meminta pendapat orang lain bisa membantu menghindari penipuan, tetapi tetap perlu diperiksa secara mandiri sehingga mendapat skor 3."
+            "pembahasan": "Pilihan ini cukup baik karena meminta pendapat orang lain bisa membantu menghindari penipuan, tetapi tetap perlu dicek secara mandiri, sehingga mendapat skor 3."
           },
           {
             "teks": "Mengandalkan insting dan perasaan saat menentukan apakah suatu toko online dapat dipercaya.",
@@ -95,7 +95,7 @@
         ]
       },
       {
-        "soal": "Anda adalah seorang pekerja jarak jauh (remote) yang harus berkoordinasi dengan tim yang tersebar di berbagai kota dan menghadapi perbedaan zona waktu yang sering menghambat komunikasi. Langkah terbaik Anda adalah ...",
+        "soal": "Anda adalah seorang pekerja remote yang harus berkoordinasi dengan tim yang tersebar di berbagai kota dan menghadapi perbedaan zona waktu yang sering menghambat komunikasi. Langkah terbaik Anda adalah ...",
         "opsi": [
           {
             "teks": "Menentukan waktu komunikasi yang disepakati bersama agar koordinasi tetap lancar.",
@@ -233,9 +233,9 @@
             "pembahasan": "Pilihan ini cukup baik karena alat otomatis membantu validasi, tetapi tetap memerlukan standar input agar efektif sehingga mendapat skor 3."
           },
           {
-            "teks": "Membuat cadangan (backup) data secara berkala.",
+            "teks": "Membuat backup data secara berkala.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena pencadangan data hanya berfungsi sebagai salinan pengaman, bukan untuk menjaga keakuratan atau keteraturan data sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena backup data hanya berfungsi sebagai cadangan, bukan untuk menjaga keakuratan atau keteraturan data, sehingga mendapat skor 2."
           },
           {
             "teks": "Mengabaikan masalah data karena merasa tidak relevan.",
@@ -468,9 +468,9 @@
             "pembahasan": "Pilihan ini kurang tepat karena hanya menjadi solusi sementara dan dapat mengganggu pekerjaan rekan, sehingga mendapat skor 2."
           },
           {
-            "teks": "Berkonsultasi dengan perusahaan mengenai solusi yang tersedia, lalu menyiapkan perangkat yang sesuai spesifikasi.",
+            "teks": "Membeli perangkat baru yang sesuai spesifikasi agar pekerjaan dapat dilakukan secara optimal.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena berkonsultasi lebih dahulu memastikan kebutuhan dan kemungkinan solusi dari perusahaan sebelum mengeluarkan biaya, sedangkan kesiapan menyediakan perangkat yang sesuai menunjukkan tanggung jawab, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena membeli perangkat yang sesuai spesifikasi menunjukkan kesiapan, tanggung jawab, dan komitmen untuk memenuhi kebutuhan pekerjaan secara optimal, sehingga mendapat skor 5."
           },
           {
             "teks": "Mencoba meningkatkan spesifikasi perangkat agar mampu menjalankan aplikasi kerja.",
@@ -535,7 +535,7 @@
           {
             "teks": "Beralih ke koneksi cadangan yang telah diuji lalu berkoordinasi dengan tim teknis sambil tetap memantau kestabilan acara.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena memanfaatkan koneksi cadangan sekaligus tetap berkoordinasi dengan tim teknis. Dengan begitu, kegiatan dapat berjalan dengan risiko gangguan yang lebih kecil, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena memanfaatkan koneksi cadangan sekaligus tetap berkoordinasi dengan tim teknis sehingga kegiatan dapat berjalan dengan risiko gangguan yang lebih kecil. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Mematikan kamera selama acara agar penggunaan jaringan lebih ringan dan kegiatan tetap dapat berlangsung.",
