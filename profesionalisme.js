@@ -85,7 +85,7 @@
           {
             "teks": "Membicarakan dampak penyalahgunaan data dengan rekan dan mendorongnya mengakui tindakan tersebut kepada pihak yang berwenang.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga baik karena membicarakan dampak penyalahgunaan data dan mendorong rekan mengakui tindakannya kepada pihak berwenang memberi kesempatan memperbaiki kesalahan secara sukarela, tetapi tindak lanjut masih bergantung pada kesediaan rekan untuk melapor sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga baik karena mendorong rekan mengakui kesalahannya, tetapi tindak lanjut masih bergantung pada kesediaan rekan untuk melapor, sehingga mendapat skor 4."
           },
           {
             "teks": "Menyalin data yang digunakan rekan ke perangkat pribadi sebagai bukti cadangan sebelum menentukan langkah penanganan selanjutnya.",
@@ -135,7 +135,7 @@
           {
             "teks": "Menyelenggarakan kompetisi antartim untuk mendorong kerja sama dan semangat kompetitif yang sehat.",
             "bobot": 1,
-            "pembahasan": "Pilihan ini adalah pilihan paling tidak tepat karena kompetisi antartim bisa memperkuat perbedaan, bukan menyatukan karyawan sehingga mendapat skor 1."
+            "pembahasan": "Pilihan ini adalah pilihan paling tidak tepat karena kompetisi antar tim bisa memperkuat perbedaan daripada menyatukan karyawan, sehingga mendapat skor 1."
           },
           {
             "teks": "Membuat program apresiasi karyawan bulanan untuk mengakui kontribusi individu dan tim.",
@@ -290,7 +290,7 @@
           {
             "teks": "Menghubungi atasan menjelaskan keadaan lalu mengatur pengalihan tugas sebelum pergi.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena Anda tetap bertanggung jawab dengan memberi tahu atasan tentang kondisi tersebut dan memastikan pekerjaan dialihkan sebelum meninggalkan tempat kerja, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena Anda tetap menunjukkan tanggung jawab dengan menginformasikan kondisi kepada atasan dan memastikan pekerjaan dapat dialihkan sebelum meninggalkan tempat kerja, sehingga mendapat skor 5."
           },
           {
             "teks": "Meminta rekan menjaga pekerjaan sementara sambil menunggu kabar kondisi ayah.",
@@ -445,7 +445,7 @@
           {
             "teks": "Mencoba mempelajari aplikasi secara mandiri terlebih dahulu dan meminta bantuan hanya apabila menemukan kendala yang tidak dapat diselesaikan.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga sangat baik karena menunjukkan kemandirian dan kemauan belajar, tetapi bantuan baru dicari setelah mengalami kesulitan. Akibatnya, prosesnya berpotensi kurang efisien, sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga sangat baik karena menunjukkan kemandirian dan kemauan belajar, tetapi bantuan baru dicari setelah mengalami kesulitan sehingga prosesnya berpotensi kurang efisien. Jadi, pilihan ini mendapat skor 4."
           },
           {
             "teks": "Meminta rekan yang menguasai aplikasi mengerjakan bagian teknis sementara Anda mempelajari hasil pekerjaannya.",
@@ -475,7 +475,7 @@
           {
             "teks": "Menilai tingkat urgensi setiap pekerjaan lalu mengatur ulang prioritas dan mengomunikasikan pekerjaan yang perlu disesuaikan waktunya.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena menilai prioritas secara objektif sekaligus mengomunikasikan penyesuaian pekerjaan. Dengan begitu, seluruh tanggung jawab tetap terkendali, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena menilai prioritas secara objektif sekaligus mengomunikasikan penyesuaian pekerjaan sehingga seluruh tanggung jawab tetap terkendali. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Menyelesaikan pekerjaan yang paling mudah terlebih dahulu agar jumlah tugas yang tersisa semakin sedikit.",
@@ -578,7 +578,7 @@
         "soal": "Anda memakai AI untuk merangkum bahan tugas. Menjelang pengumpulan, Anda menemukan satu kutipan yang ternyata tidak ada dalam sumber aslinya. Sikap Anda adalah ....",
         "opsi": [
           {
-            "teks": "Memeriksa sumber asli, memperbaiki kutipan yang keliru, dan mencantumkan penggunaan AI sesuai ketentuan.",
+            "teks": "Memeriksa sumber asli dan mencantumkan penggunaan AI sesuai ketentuan.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena memastikan isi tugas benar sekaligus mengikuti ketentuan penggunaan AI, sehingga mendapat skor 5."
           },
@@ -620,7 +620,7 @@
           {
             "teks": "Mencatat kehadiran manual kemudian menghubungi operator sekolah.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena kehadiran tetap tercatat saat itu juga dan kendala segera diketahui operator, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena kehadiran tetap tercatat saat itu juga, kendala diketahui operator, dan data akan dilengkapi setelah sistem pulih, sehingga mendapat skor 5."
           },
           {
             "teks": "Meminta ketua kelas mencatat kehadiran untuk Anda periksa esok hari.",
@@ -665,7 +665,7 @@
         ]
       },
       {
-        "soal": "Anda adalah anggota tim operator yang membantu pendaftaran kegiatan sekolah dan melihat tautan formulir membuat data pribadi pendaftar dapat dilihat siapa pun yang membukanya. Pendaftaran masih berlangsung. Sikap Anda adalah ....",
+        "soal": "Anda tim operator yang membantu pendaftaran kegiatan sekolah dan melihat tautan formulir membuat data pribadi pendaftar dapat dilihat siapa pun yang membukanya. Pendaftaran masih berlangsung. Sikap Anda adalah ....",
         "opsi": [
           {
             "teks": "Membatasi akses formulir dan segera memberi tahu koordinator.",
@@ -795,7 +795,7 @@
           {
             "teks": "Saya menyadari kelemahan saya, tetapi pekerjaan administratif sehari-hari membuat waktu belajar saya sangat terbatas.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena kelemahan sudah disadari, tetapi kesibukan dijadikan alasan sehingga belum ada rencana perbaikan, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena kelemahan sudah disadari, tetapi kesibukan dijadikan alasan sehingga belum ada rencana perbaikan. Jadi, pilihan ini mendapat skor 2."
           },
           {
             "teks": "Saya mengikuti uji berikutnya dengan lebih bersemangat karena kegagalan pertama itu hal yang wajar.",
@@ -875,7 +875,7 @@
         ]
       },
       {
-        "soal": "Anda baru terpilih menjadi ketua karang taruna di desa Anda dan harus menyusun pengurus masa bakti tiga tahun dalam waktu satu bulan. Seorang donatur yang banyak membantu saat pemilihan meminta keponakannya dijadikan bendahara dan menjanjikan bantuan dana kegiatan setiap tahun. Keponakannya belum pernah aktif di karang taruna. Apa yang Anda lakukan?",
+        "soal": "Anda baru terpilih menjadi ketua karang taruna di desa Anda dan harus menyusun pengurus untuk masa bakti tiga tahun dalam sebulan. Seorang donatur yang banyak membantu saat pemilihan meminta keponakannya dijadikan bendahara dan menjanjikan bantuan dana kegiatan setiap tahun. Keponakannya belum pernah aktif di karang taruna. Apa yang Anda lakukan?",
         "opsi": [
           {
             "teks": "Saya menjelaskan bahwa pengurus dipilih terbuka dan mempersilakan keponakannya mendaftar seperti anggota lain.",
@@ -890,7 +890,7 @@
           {
             "teks": "Saya menjadikannya pengurus sebagai wakil bendahara agar bantuan dana donatur tetap dapat dipakai oleh karang taruna kami.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena jabatan tetap diberikan demi dana sehingga keputusan masih dipengaruhi titipan, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena jabatan tetap diberikan demi dana sehingga keputusan masih dipengaruhi titipan. Jadi, pilihan ini mendapat skor 2."
           },
           {
             "teks": "Saya menolak permintaan itu dengan sopan dan menetapkan bendahara lewat musyawarah para anggota.",
