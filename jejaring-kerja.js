@@ -238,7 +238,7 @@
             "pembahasan": "Pilihan ini juga baik karena mendelegasikan tugas membantu manajer fokus pada pekerjaan yang lebih strategis, tetapi tetap memerlukan pengawasan agar tugas berjalan dengan baik sehingga mendapat skor 4."
           },
           {
-            "teks": "Membuat daftar tugas berdasarkan urgensi dan tingkat kepentingan, lalu mengikutinya secara sistematis.",
+            "teks": "Membuat daftar tugas berdasarkan urgensi dan pentingnya, lalu mengikutinya secara sistematis.",
             "bobot": 5,
             "pembahasan": "Pilihan ini paling tepat karena membuat daftar tugas berdasarkan urgensi dan tingkat kepentingan membantu mengelola waktu secara sistematis, memastikan semua tugas tertangani sesuai prioritas tanpa mengabaikan hal penting, mencerminkan nilai Kompeten dan Akuntabel sehingga mendapat skor 5."
           }
@@ -295,7 +295,7 @@
           {
             "teks": "Mengajak anggota lain berbagi pengalaman agar ia lebih cepat memahami pola kerja tim.",
             "bobot": 4,
-            "pembahasan": "Pilihan ini juga baik karena melibatkan anggota lain dapat mempercepat proses adaptasi, tetapi belum membangun cara koordinasi yang jelas dan efektif, sehingga mendapat skor 4."
+            "pembahasan": "Pilihan ini juga baik karena melibatkan anggota lain dapat mempercepat proses adaptasi, tetapi belum cukup jelas dalam membangun sistem kerja yang lebih efektif, sehingga mendapat skor 4."
           },
           {
             "teks": "Menyampaikan kendala tersebut kepada ketua tim agar pembagian tugas dapat disesuaikan.",
@@ -325,7 +325,7 @@
           {
             "teks": "Membangun komunikasi secara bertahap lalu mengajak berbagi pengalaman dalam konteks pekerjaan.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena pendekatan yang bertahap dan berorientasi pada pekerjaan memungkinkan hubungan terbentuk secara alami tanpa paksaan, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena Anda menggunakan pendekatan bertahap dan berorientasi pada pekerjaan sehingga hubungan dapat terbentuk secara alami tanpa memaksa. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Mengajak anggota lain mendekatinya bersama agar komunikasi dalam tim lebih terbuka.",
@@ -425,7 +425,7 @@
         ]
       },
       {
-        "soal": "Anda adalah koordinator tim bakti sosial. Seorang staf sering tidak dapat ikut kegiatan karena menjalani pemeriksaan rutin terkait kondisi kronis sehingga anggota lain merasa pembagian tugas kurang seimbang. Sikap Anda adalah ...",
+        "soal": "Anda adalah koordinator tim bakti sosial. Seorang staf sering tidak dapat ikut karena menjalani pemeriksaan rutin terkait kondisi kronis sehingga anggota lain merasa pembagian tugas kurang seimbang. Sikap Anda adalah ...",
         "opsi": [
           {
             "teks": "Mengajak tim mengevaluasi pembagian tugas lalu menyesuaikan peran staf tersebut pada pekerjaan yang dapat dilakukan di luar waktu kegiatan.",
@@ -600,7 +600,7 @@
           {
             "teks": "Menyampaikan kondisi tersebut kepada atasan apabila kebiasaan tersebut kembali terjadi.",
             "bobot": 1,
-            "pembahasan": "Pilihan ini paling tidak tepat karena kondisi dalam soal baru terjadi dan belum menunjukkan bahwa kesalahan tersebut telah berulang. Karena itu, pelaporan kepada atasan belum menjadi langkah yang proporsional pada tahap ini, sehingga mendapat skor 1."
+            "pembahasan": "Pilihan ini paling tidak tepat karena kondisi dalam soal baru terjadi dan belum menunjukkan bahwa kesalahan tersebut telah berulang, sehingga pelaporan kepada atasan belum menjadi langkah yang proporsional pada tahap ini. Jadi, pilihan ini mendapat skor 1."
           }
         ]
       },
@@ -658,7 +658,7 @@
             "pembahasan": "Pilihan ini cukup baik karena membuka komunikasi melalui proposal, tetapi bentuk keterlibatan belum dibahas bersama, sehingga mendapat skor 3."
           },
           {
-            "teks": "Memulai kegiatan dengan anggota tim agar calon pendukung dapat melihat hasilnya terlebih dahulu.",
+            "teks": "Memulai kegiatan dengan anggota tim agar calon pendukung dapat melihat hasilnya dahulu.",
             "bobot": 1,
             "pembahasan": "Pilihan ini paling tidak tepat karena berfokus memulai kegiatan sendiri, sedangkan tugas membangun jejaring belum dilakukan, sehingga mendapat skor 1."
           }
@@ -690,7 +690,7 @@
           {
             "teks": "Menunggu mitra menyampaikan keluhan secara resmi sebelum melakukan perubahan terhadap pola komunikasi yang berjalan.",
             "bobot": 1,
-            "pembahasan": "Pilihan ini paling tidak tepat karena bersikap pasif dan menunggu keluhan resmi. Sikap ini berisiko membuat hubungan dengan mitra semakin memburuk, sehingga mendapat skor 1."
+            "pembahasan": "Pilihan ini paling tidak tepat karena bersikap pasif dan menunggu keluhan resmi sehingga berisiko membuat hubungan dengan mitra semakin memburuk. Jadi, pilihan ini mendapat skor 1."
           }
         ]
       },
@@ -700,7 +700,7 @@
           {
             "teks": "Mengusulkan pencatatan kontak, peran, dan riwayat kerja sama mitra dalam sistem yang dapat diakses oleh tim terkait.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena membangun sistem informasi jejaring yang memuat kontak, peran, dan riwayat kerja sama. Dengan begitu, hubungan dengan mitra tidak bergantung pada individu tertentu, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena membangun sistem informasi jejaring yang memuat kontak, peran, dan riwayat kerja sama sehingga hubungan dengan mitra tidak bergantung pada individu tertentu. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Meminta setiap pegawai menyimpan kontak mitra masing-masing agar hubungan profesional tetap dikelola oleh orang yang mengenalnya.",
@@ -715,7 +715,7 @@
           {
             "teks": "Menunjuk satu orang sebagai pusat informasi yang bertugas menjelaskan hubungan kerja sama kepada anggota tim lain.",
             "bobot": 2,
-            "pembahasan": "Pilihan ini kurang tepat karena kembali memusatkan informasi pada satu orang. Akibatnya, ketergantungan tetap terjadi, sehingga mendapat skor 2."
+            "pembahasan": "Pilihan ini kurang tepat karena kembali memusatkan informasi pada satu orang sehingga ketergantungan tetap terjadi. Jadi, pilihan ini mendapat skor 2."
           },
           {
             "teks": "Meminta pegawai yang mengenal mitra membuat catatan singkat jika sewaktu-waktu tidak dapat menjalankan tugas.",
@@ -760,7 +760,7 @@
           {
             "teks": "Menjelaskan bahwa perencanaan memang menjadi kewenangan instansi, sedangkan kelompok masyarakat berperan membantu pelaksanaan.",
             "bobot": 1,
-            "pembahasan": "Pilihan ini paling tidak tepat karena mempertahankan pembatasan peran masyarakat pada pelaksanaan dan belum menanggapi kebutuhan mereka untuk terlibat lebih bermakna dalam kemitraan, sehingga mendapat skor 1."
+            "pembahasan": "Pilihan ini paling tidak tepat karena mempertahankan pembatasan peran masyarakat pada pelaksanaan sehingga belum menanggapi kebutuhan mereka untuk terlibat lebih bermakna dalam kemitraan. Jadi, pilihan ini mendapat skor 1."
           },
           {
             "teks": "Menyampaikan masukan tersebut kepada pimpinan agar pada kegiatan berikutnya masyarakat dapat dilibatkan lebih banyak.",
@@ -775,7 +775,7 @@
           {
             "teks": "Melibatkan perwakilan kelompok dalam pembahasan kegiatan berikutnya sesuai peran dan pengalaman yang mereka miliki.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena melibatkan perwakilan kelompok dalam pembahasan kegiatan berikutnya sesuai kemampuan dan pengalaman mereka. Dengan begitu, masyarakat turut berkontribusi sejak perencanaan, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena melibatkan perwakilan kelompok dalam pembahasan kegiatan berikutnya sesuai kemampuan dan pengalaman mereka sehingga masyarakat turut berkontribusi sejak perencanaan. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Memberikan kesempatan kepada kelompok masyarakat menentukan salah satu kegiatan secara mandiri agar mereka merasa lebih dilibatkan.",
@@ -800,7 +800,7 @@
           {
             "teks": "Mengusulkan pola koordinasi yang memadukan jadwal pertemuan yang disepakati dengan pembaruan informasi melalui media bersama.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena mengombinasikan pertemuan yang disepakati bersama dengan pembaruan melalui media bersama. Dengan begitu, komunikasi tetap berlangsung meskipun jadwal anggota berbeda, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena mengombinasikan pertemuan yang disepakati bersama dengan pembaruan melalui media bersama sehingga komunikasi tetap berlangsung meskipun jadwal anggota berbeda. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Membagi anggota menjadi beberapa kelompok kecil berdasarkan kesamaan waktu kerja agar koordinasi lebih mudah dilakukan.",
@@ -860,7 +860,7 @@
           {
             "teks": "Mengajak vendor membahas kendala yang terjadi lalu menyusun alternatif pemenuhan kebutuhan yang tetap memungkinkan kegiatan berjalan baik.",
             "bobot": 5,
-            "pembahasan": "Pilihan ini paling tepat karena mengajak vendor membahas kendala sekaligus mencari alternatif pemenuhan kebutuhan bersama. Dengan begitu, kegiatan tetap berjalan dan hubungan kerja tetap terjaga, sehingga mendapat skor 5."
+            "pembahasan": "Pilihan ini paling tepat karena mengajak vendor membahas kendala sekaligus mencari alternatif pemenuhan kebutuhan bersama sehingga kegiatan tetap berjalan dan hubungan kerja tetap terjaga. Jadi, pilihan ini mendapat skor 5."
           },
           {
             "teks": "Melaporkan kondisi tersebut kepada pimpinan lalu menunggu keputusan mengenai kelanjutan kerja sama dengan vendor.",
