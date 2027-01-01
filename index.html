@@ -172,6 +172,13 @@
   .durasi-wrap{flex:1;display:flex;align-items:center;gap:6px;background:#f6f6f6;padding:6px 10px}
   .durasi-wrap .lbl{font-size:14px;font-weight:400;letter-spacing:normal;color:#757575;margin-right:auto;padding-left:6px;font-family:inherit}
   .durasi-wrap select{border:1px solid #d6d6d6;background:#fff;border-radius:5px;padding:9px 6px;font-size:14px;color:#333;outline:none;font-family:inherit;cursor:pointer}
+  .info-durasi{font-size:12px;font-weight:600;color:#3a2a06;text-align:left;margin:-8px 2px 8px}
+  .info-durasi.salah{color:#8f1414}
+  @media (max-width:400px){
+    .login-card{padding-left:16px;padding-right:16px}
+    .durasi-wrap{gap:4px;padding:6px}
+    .durasi-wrap .lbl{font-size:12px;padding-left:0}
+  }
   /* seragamkan font semua kolom login */
   .field input{font-family:inherit;font-size:14px;font-weight:400;letter-spacing:normal}
   .field input::placeholder{color:#757575;opacity:1}
@@ -244,13 +251,22 @@
       <div class="field"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v14H3V5zm3 3v8h12V8H6zm2 2h4v3H8v-3z"/></svg></span><input id="inNama" placeholder="NAMA" required></div>
       <div class="field"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-4 0-7 2-7 5v1h14v-1c0-3-3-5-7-5z"/></svg></span><input id="inPeserta" placeholder="NO PESERTA" required></div>
       <div class="field durasi"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.2 3.1.8-1.2-4.5-2.7z"/></svg></span>
-        <div class="durasi-wrap" role="group" aria-label="Durasi (jam:menit:detik)">
-          <span class="lbl">DURASI</span>
-          <select id="selJam" aria-label="Jam"><option value="0" selected>00</option><option value="1">01</option><option value="2">02</option><option value="3">03</option><option value="4">04</option><option value="5">05</option></select><span class="sep">:</span>
-          <select id="selMenit" aria-label="Menit"><option value="0">00</option><option value="1">01</option><option value="2">02</option><option value="3">03</option><option value="4">04</option><option value="5">05</option><option value="6">06</option><option value="7">07</option><option value="8">08</option><option value="9">09</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option><option value="32">32</option><option value="33">33</option><option value="34">34</option><option value="35">35</option><option value="36">36</option><option value="37">37</option><option value="38">38</option><option value="39">39</option><option value="40">40</option><option value="41">41</option><option value="42">42</option><option value="43">43</option><option value="44">44</option><option value="45" selected>45</option><option value="46">46</option><option value="47">47</option><option value="48">48</option><option value="49">49</option><option value="50">50</option><option value="51">51</option><option value="52">52</option><option value="53">53</option><option value="54">54</option><option value="55">55</option><option value="56">56</option><option value="57">57</option><option value="58">58</option><option value="59">59</option></select><span class="sep">:</span>
-          <select id="selDetik" aria-label="Detik"><option value="0" selected>00</option><option value="1">01</option><option value="2">02</option><option value="3">03</option><option value="4">04</option><option value="5">05</option><option value="6">06</option><option value="7">07</option><option value="8">08</option><option value="9">09</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option><option value="32">32</option><option value="33">33</option><option value="34">34</option><option value="35">35</option><option value="36">36</option><option value="37">37</option><option value="38">38</option><option value="39">39</option><option value="40">40</option><option value="41">41</option><option value="42">42</option><option value="43">43</option><option value="44">44</option><option value="45">45</option><option value="46">46</option><option value="47">47</option><option value="48">48</option><option value="49">49</option><option value="50">50</option><option value="51">51</option><option value="52">52</option><option value="53">53</option><option value="54">54</option><option value="55">55</option><option value="56">56</option><option value="57">57</option><option value="58">58</option><option value="59">59</option></select>
+        <div class="durasi-wrap" role="group" aria-label="Waktu mulai (jam:menit:detik)">
+          <span class="lbl">MULAI</span>
+          <select id="mulaiJam" aria-label="Jam mulai"></select><span class="sep">:</span>
+          <select id="mulaiMenit" aria-label="Menit mulai"></select><span class="sep">:</span>
+          <select id="mulaiDetik" aria-label="Detik mulai"></select>
         </div>
       </div>
+      <div class="field durasi"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.2 3.1.8-1.2-4.5-2.7z"/></svg></span>
+        <div class="durasi-wrap" role="group" aria-label="Waktu berakhir (jam:menit:detik)">
+          <span class="lbl">BERAKHIR</span>
+          <select id="akhirJam" aria-label="Jam berakhir"></select><span class="sep">:</span>
+          <select id="akhirMenit" aria-label="Menit berakhir"></select><span class="sep">:</span>
+          <select id="akhirDetik" aria-label="Detik berakhir"></select>
+        </div>
+      </div>
+      <div id="infoDurasi" class="info-durasi" aria-live="polite"></div>
       <button class="btn-login" type="submit">Login</button>
     </form>
   </div>
@@ -393,7 +409,7 @@
   }
 
   var bankSoal = [], TOTAL = 0, answers = [], current = 0, tempAnswer = null;
-  var durasiDetik = 0, endTime = 0, timerId = null, finished = false;
+  var durasiDetik = 0, akhirDetik = 0, endTime = 0, timerId = null, finished = false;
   const $ = id => document.getElementById(id);
 
   function showPage(id){
@@ -438,11 +454,47 @@
     return Math.floor(t/3600) + ' jam ' + Math.floor(t%3600/60) + ' menit ' + (t%60) + ' detik';
   }
 
+  // ===== WAKTU MULAI & BERAKHIR (hitung mundur dari MULAI sampai BERAKHIR) =====
+  const MAKS_DETIK = 1 * 3600 + 40 * 60;   // 01:40:00
+
+  function bacaWaktu(id){
+    return (+$(id + 'Jam').value) * 3600 + (+$(id + 'Menit').value) * 60 + (+$(id + 'Detik').value);
+  }
+  // Pilihan yang membuat waktu melebihi 01:40:00 dinonaktifkan
+  function batasiWaktu(id){
+    const jam = $(id + 'Jam'), menit = $(id + 'Menit'), detik = $(id + 'Detik');
+    const sisaMenit = (MAKS_DETIK - jam.value * 3600) / 60;
+    Array.from(menit.options).forEach(o => o.disabled = +o.value > sisaMenit);
+    if (+menit.value > sisaMenit) menit.value = sisaMenit;
+    const mentok = jam.value * 3600 + menit.value * 60 >= MAKS_DETIK;
+    Array.from(detik.options).forEach(o => o.disabled = mentok && +o.value > 0);
+    if (mentok) detik.value = 0;
+  }
+  function perbaruiDurasi(){
+    batasiWaktu('mulai'); batasiWaktu('akhir');
+    const selisih = bacaWaktu('mulai') - bacaWaktu('akhir');
+    const info = $('infoDurasi');
+    info.classList.toggle('salah', selisih <= 0);
+    info.textContent = selisih > 0 ? 'Durasi: ' + teksDurasi(selisih)
+                                   : 'Waktu berakhir harus lebih kecil dari waktu mulai.';
+  }
+  function siapkanWaktu(id, jam, menit, detik){
+    [['Jam', 1, jam], ['Menit', 59, menit], ['Detik', 59, detik]].forEach(([bagian, maks, awal]) => {
+      const sel = $(id + bagian);
+      for (let v = 0; v <= maks; v++) sel.add(new Option(pad(v), v, v === awal, v === awal));
+      sel.addEventListener('change', perbaruiDurasi);
+    });
+  }
+  siapkanWaktu('mulai', 1, 40, 0);   // default MULAI 01:40:00
+  siapkanWaktu('akhir', 1, 10, 0);   // default BERAKHIR 01:10:00
+  perbaruiDurasi();
+
   // ===== LOGIN =====
   $('loginForm').addEventListener('submit', e => {
     e.preventDefault();
-    durasiDetik = (+$('selJam').value) * 3600 + (+$('selMenit').value) * 60 + (+$('selDetik').value);
-    if (durasiDetik <= 0){ alert('Durasi pengerjaan harus lebih dari 00:00:00.'); return; }
+    akhirDetik = bacaWaktu('akhir');
+    durasiDetik = bacaWaktu('mulai') - akhirDetik;
+    if (durasiDetik <= 0){ alert('Waktu berakhir harus lebih kecil dari waktu mulai.'); return; }
     try { bankSoal = susunUjian(); }
     catch (err){ alert(err.message); return; }
     TOTAL = bankSoal.length;
@@ -519,7 +571,7 @@
   }
   function tick(){
     const sisa = Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
-    $('timer').textContent = fmt(sisa);
+    $('timer').textContent = fmt(akhirDetik + sisa);
     $('timer').classList.toggle('warning-flash', sisa <= 300 && sisa > 0);
     if (sisa <= 0) finish();
   }
