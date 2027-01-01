@@ -460,15 +460,17 @@
   function bacaWaktu(id){
     return (+$(id + 'Jam').value) * 3600 + (+$(id + 'Menit').value) * 60 + (+$(id + 'Detik').value);
   }
-  // Pilihan yang membuat waktu melebihi 01:40:00 dinonaktifkan
+  // Daftar pilihan diisi ulang, sehingga waktu di atas 01:40:00 tidak muncul
+  function isiPilihan(sel, maks){
+    const nilai = Math.min(+sel.value, maks);
+    sel.length = 0;
+    for (let v = 0; v <= maks; v++) sel.add(new Option(pad(v), v));
+    sel.value = nilai;
+  }
   function batasiWaktu(id){
     const jam = $(id + 'Jam'), menit = $(id + 'Menit'), detik = $(id + 'Detik');
-    const sisaMenit = (MAKS_DETIK - jam.value * 3600) / 60;
-    Array.from(menit.options).forEach(o => o.disabled = +o.value > sisaMenit);
-    if (+menit.value > sisaMenit) menit.value = sisaMenit;
-    const mentok = jam.value * 3600 + menit.value * 60 >= MAKS_DETIK;
-    Array.from(detik.options).forEach(o => o.disabled = mentok && +o.value > 0);
-    if (mentok) detik.value = 0;
+    isiPilihan(menit, Math.min(59, (MAKS_DETIK - jam.value * 3600) / 60));
+    isiPilihan(detik, jam.value * 3600 + menit.value * 60 >= MAKS_DETIK ? 0 : 59);
   }
   function perbaruiDurasi(){
     batasiWaktu('mulai'); batasiWaktu('akhir');
