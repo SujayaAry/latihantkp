@@ -94,6 +94,7 @@
   input:checked + .slider { background-color: var(--green); border-color: var(--green); }
   input:checked + .slider:before { transform: translateX(18px); }
   
+  .q-content, .rv-soal, .opt-text, .rv-txt, .rv-pemb {white-space: pre-line}
   .q-content {font-size: 16px; color: #222; margin-bottom: 24px; line-height: 1.6; padding-left: 12px;}
   
   /* REVISI: Opsi Jawaban Vertikal & Horizontal */
@@ -105,6 +106,15 @@
   .option.selected .radio{background:#fff;border:3px solid var(--green)}
   .dot{width:12px;height:12px;background:var(--green);border-radius:50%}
   .opt-text{font-size:15px}
+  /* Gambar pada soal & opsi (kemampuan figural) */
+  .q-content img, .opt-text img, .rv-soal img, .rv-txt img{max-width:100%;vertical-align:middle;background:#fff}
+  .q-content img, .rv-soal img{max-height:260px;display:block;margin:10px 0}
+  .opt-text img, .rv-txt img{max-height:110px;display:inline-block;border:1px solid #dfe5ee;border-radius:4px;padding:2px}
+  .rv-pemb img{max-width:100%;max-height:200px;vertical-align:middle;background:#fff;margin:4px 0}
+  /* Tabel pada soal & pembahasan */
+  table.tbl{border-collapse:collapse;margin:8px 0;font-size:14px;background:#fff;max-width:100%}
+  table.tbl th, table.tbl td{border:1px solid #9aa5b8;padding:5px 16px;text-align:center}
+  table.tbl th{background:#e8eefb;font-weight:700}
   
   /* Tambahan Class Horizontal */
   #options.horizontal { flex-direction: row; flex-wrap: wrap; column-gap: 20px; }
@@ -172,22 +182,55 @@
   .durasi-wrap{flex:1;display:flex;align-items:center;gap:6px;background:#f6f6f6;padding:6px 10px}
   .durasi-wrap .lbl{font-size:14px;font-weight:400;letter-spacing:normal;color:#757575;margin-right:auto;padding-left:6px;font-family:inherit}
   .durasi-wrap select{border:1px solid #d6d6d6;background:#fff;border-radius:5px;padding:9px 6px;font-size:14px;color:#333;outline:none;font-family:inherit;cursor:pointer}
-  .info-durasi{font-size:12px;font-weight:400;color:#3a2a06;text-align:left;margin:-8px 2px 8px}
-  .info-durasi.salah{color:#8f1414}
-  @media (max-width:400px){
-    .login-card{padding-left:16px;padding-right:16px}
-    .durasi-wrap{gap:3px;padding:6px}
-    .durasi-wrap .lbl{padding-left:10px}
-    .durasi-wrap select{width:45px;padding-left:4px;padding-right:0}
-  }
   /* seragamkan font semua kolom login */
   .field input{font-family:inherit;font-size:14px;font-weight:400;letter-spacing:normal}
   .field input::placeholder{color:#757575;opacity:1}
   .durasi-wrap .sep{font-weight:700;color:#555}
-  
+  .ket-durasi,.info-durasi{margin:-6px 0 8px;padding-left:2px;font-size:12.5px;font-weight:400;text-align:left;color:#222;line-height:1.4}
+  .ket-durasi.salah,.info-durasi.salah{color:#8b1a1a}
+
+  /* ============ HP ============ */
+  @media (max-width:480px){
+    #page-login{padding-left:15px;padding-right:15px}
+    .login-card{max-width:100%;padding:91px 14px 31px}
+    .logo-wrap{width:145px;height:145px;top:-72px}
+    .field .icon{width:48px}
+    .field input{padding-left:14px;min-width:0}
+    .durasi-wrap{column-gap:4px;padding:5px 5px 5px 8px;min-width:0}
+    .durasi-wrap select{-webkit-appearance:none;appearance:none;width:40px;height:34px;padding:0;text-align:center;text-align-last:center}
+    .ket-durasi,.info-durasi{margin-bottom:4px;padding-left:0}
+    .header-bar{padding:12px 14px;font-size:16px}
+    .score-head{flex-wrap:wrap}
+    .title-chip{font-size:13px;padding:5px 10px}
+    .profile-body{padding:24px 16px;gap:24px}
+    .profile-left{width:100%;align-items:center}
+    .profile-right{min-width:0;flex-basis:100%}
+    .exam-top{gap:8px;padding:10px}
+    .photo-small{width:56px;font-size:11px;padding:4px}
+    .exam-head{min-width:0}
+    .exam-title{font-size:12px;padding:5px 8px;text-align:center}
+    .timer{font-size:17px;padding:7px 8px}
+    .btn-selesai{font-size:11px;padding:8px}
+    .question-area{padding:0 14px 20px}
+    .section-header{margin:0 -14px 18px;padding:10px 14px;gap:10px}
+    .q-content{padding-left:0}
+    .score-body{padding:24px 14px}
+    .rv-card{padding:14px 12px}
+    .rv-tags,.rv-pemb{padding-left:0}
+    .rv-soal,.rv-pemb,.q-content{overflow-x:auto}
+    .rv-txt,.opt-text{min-width:0;overflow-wrap:anywhere}
+    table.tbl{font-size:12px}
+    table.tbl th,table.tbl td{padding:4px 5px;overflow-wrap:normal}
+    table.tbl{display:block;overflow-x:auto;width:fit-content}
+  }
+  @media (max-width:340px){
+    .durasi-wrap{column-gap:2px;padding:5px 4px}
+    .durasi-wrap .lbl{padding-left:0;font-size:12.5px}
+    .durasi-wrap select{width:35px}
+  }
 
   /* ============ PEMBAHASAN ============ */
-  .rv-title{font-size:20px;font-weight:700;margin-bottom:6px}
+  .rv-title{font-size:20px;font-weight:700;color:#222;margin-bottom:6px}
   .rv-sub{font-size:13px;color:#667;margin-bottom:22px;line-height:1.5}
   .rv-card{background:#fff;border:1px solid #dfe5ee;border-radius:10px;padding:18px 20px;margin-bottom:18px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
   .rv-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
